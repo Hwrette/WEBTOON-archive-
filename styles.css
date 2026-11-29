@@ -234,7 +234,6 @@ html { scroll-padding-top: 180px; scrollbar-gutter: stable; }
 #cover-count { margin-left: auto; font-size: .8125rem; }
 .results-meta { gap: 12px; margin-block: 18px; }
 .results-left { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; }
-.reset-filters { min-height: 40px; border: 0; background: transparent; padding: 6px 4px; color: #7166b7; font-size: .8125rem; text-decoration: underline; text-underline-offset: 3px; }
 .sort-select { min-height: 40px; max-width: 210px; padding: 7px 30px 7px 10px; font-size: .875rem; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m2 2 4 4 4-4' fill='none' stroke='%23687083' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-position: right 10px center; background-repeat: no-repeat; }
 .sort-select:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
 .card-button { transition: opacity .2s; }

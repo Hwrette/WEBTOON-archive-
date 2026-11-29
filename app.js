@@ -460,12 +460,10 @@
     savePreferences();
     render();
   });
-  for (const id of ['#reset-search', '#reset-filters']) {
-    document.querySelector(id)?.addEventListener('click', () => {
-      resetFilters();
-      search.focus({ preventScroll: true });
-    });
-  }
+  document.querySelector('#reset-search')?.addEventListener('click', () => {
+    resetFilters();
+    search.focus({ preventScroll: true });
+  });
   sortOrder.addEventListener('change', event => {
     if (!allowedSorts.has(event.target.value)) return;
     state.sort = event.target.value;
