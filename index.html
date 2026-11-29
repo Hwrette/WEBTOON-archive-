@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="description" content="읽어온 웹툰을 한눈에 둘러보는 나의 작은 책장." />
+    <title>책갈피 · 나의 웹툰 책장</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
+    <header class="site-header page-width">
+      <a class="brand" href="./index.html" aria-label="책갈피 홈">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.5h10v17L12 17l-5 3.5v-17Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        <span>책갈피<span class="brand-caption">MY WEBTOON SHELF</span></span>
+      </a>
+      <span class="header-note">취향이 쌓이는 작은 공간</span>
+    </header>
+
+    <main class="page-width">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">나의 이야기 수집함</p>
+          <h1 id="page-title">읽어온 이야기,<br /><span>여기에 모아두기.</span></h1>
+          <p class="intro-description">그때까지 읽었던 작품부터, 잠깐 들러본 이야기까지.<br class="desktop-break" /> 스크롤하며 나의 책장을 천천히 둘러보세요.</p>
+        </div>
+        <div class="intro-art" aria-hidden="true">
+          <div class="art-circle"></div>
+          <div class="mini-book book-back"><span>ONE<br />MORE<br />CHAPTER.</span></div>
+          <div class="mini-book book-front"><span class="mini-book-top">MY LITTLE ARCHIVE</span><span class="book-flower">✳</span><span class="mini-book-bottom">이야기가<br />머무는 곳</span></div>
+          <span class="art-spark">✦</span>
+        </div>
+      </section>
+
+      <section id="collection" class="collection" aria-labelledby="collection-title">
+        <div class="collection-heading">
+          <div class="collection-title-wrap"><h2 id="collection-title">모아둔 작품</h2><span id="total-count" class="total-count"></span></div>
+          <p class="collection-hint"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m11 3 5 5M9 17l-5-5M16 3v5h-5M4 17v-5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>카드를 누르면 크게 볼 수 있어요</p>
+        </div>
+        <div class="toolbar">
+          <div id="filters" class="filters" role="group" aria-label="읽기 기록 필터"></div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <label class="sr-only" for="search">작품 제목 검색</label>
+            <input type="search" id="search" placeholder="어떤 작품을 찾고 있나요?" autocomplete="off" spellcheck="false" />
+          </div>
+        </div>
+        <div class="results-meta"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p><span>내가 적어둔 순서</span></div>
+        <div id="shelf" class="shelf"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <span class="empty-symbol" aria-hidden="true">⌕</span>
+          <h3>아직 이 책장에는 없어요</h3>
+          <p>다른 제목으로 검색하거나 전체 작품을 확인해보세요.</p>
+          <button class="reset-button" id="reset-search" type="button">전체 작품 보기</button>
+        </div>
+        <noscript><p class="noscript-notice">책장을 보려면 브라우저에서 JavaScript를 켜주세요.</p></noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width"><a class="footer-brand" href="./index.html">책갈피</a><p>좋아했던 이야기를 잊지 않도록.</p><span>MY PERSONAL COLLECTION</span></footer>
+
+    <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title">
+      <div class="detail-content">
+        <button class="close-button" id="close-dialog" aria-label="크게 보기 닫기" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <div id="detail-art" class="detail-art" aria-hidden="true"></div>
+        <div class="detail-info"><p class="eyebrow">나의 책장에 담긴 이야기</p><h2 id="detail-title"></h2><div id="detail-groups" class="detail-groups"></div><p id="detail-note" class="detail-note" hidden></p><p class="detail-footnote">지금은 제목 카드로 모아두었어요.</p></div>
+      </div>
+    </dialog>
+  </body>
+</html>
