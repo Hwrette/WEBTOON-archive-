@@ -770,5 +770,37 @@ window.SHELF_COVERS = Object.freeze({
     "width": 840,
     "height": 1120,
     "revision": "c59313dd82d7"
+  },
+  "나만의 계약천사": {
+    "url": "./covers/book-110.jpg",
+    "source": "미스터블루 공식 모바일 웹툰 표지",
+    "type": "webtoon",
+    "width": 720,
+    "height": 1073,
+    "revision": "4e28f7a747f7"
+  },
+  "비상! 청춘기록부": {
+    "url": "./covers/book-111.jpg",
+    "source": "리디 공식 본편 시리즈 표지",
+    "type": "webtoon",
+    "width": 960,
+    "height": 1392,
+    "revision": "f0d4cf95e69e"
+  },
+  "더티 하이": {
+    "url": "./covers/book-112.jpg",
+    "source": "웹툰가이드 · 더티 하이 웹툰/만화 작품 표지, 리디 공식 웹툰 메타데이터 대조",
+    "type": "webtoon",
+    "width": 480,
+    "height": 696,
+    "revision": "37ae9d9a502f"
+  },
+  "열여덟의 침대": {
+    "url": "./covers/book-113.jpg",
+    "source": "미스터블루 · 열여덟의 침대 [개정판] 공식 웹툰 표지",
+    "type": "webtoon",
+    "width": 720,
+    "height": 1073,
+    "revision": "3249cb140904"
   }
 });

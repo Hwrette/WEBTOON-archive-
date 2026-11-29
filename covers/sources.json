@@ -1317,5 +1317,61 @@
     "revision": "c59313dd82d7",
     "format": "portrait",
     "verification": "레진 공식 한국어 작품 메타데이터의 그놈은 공이었다 / 용도 / 웹툰 표기와 공식 해외판 Topsy-Turvy / yongdo를 대조. 공개 이미지 검색에 같은 작품명·작가명으로 연결된 공식 CDN tall 원본 파일. 실제 이미지 확인: 흰 셔츠를 입은 인물의 일반적인 초상화. 원본 비율과 바이트를 유지했으며 임의로 자르지 않음."
+  },
+  {
+    "id": "book-110",
+    "title": "나만의 계약천사",
+    "canonicalTitle": "나만의 계약천사",
+    "url": "./covers/book-110.jpg",
+    "source": "미스터블루 공식 모바일 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/wt_myangel_wz/visual_w720.jpg",
+    "width": 720,
+    "height": 1073,
+    "verification": "Official MRBlue mobile og:title identifies 나만의 계약천사 as a webtoon; og:image and both title images directly identify the original visual_w720.jpg series cover. Official MRBlue desktop and KakaoPage metadata name 한소영 as story/art creator and classify it as all ages.",
+    "revision": "4e28f7a747f7",
+    "format": "portrait"
+  },
+  {
+    "id": "book-111",
+    "title": "비상! 청춘기록부",
+    "canonicalTitle": "비상! 청춘기록부",
+    "url": "./covers/book-111.jpg",
+    "source": "리디 공식 본편 시리즈 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/120097302/xxlarge?dpi=xxhdpi#1",
+    "width": 960,
+    "height": 1392,
+    "verification": "Public official Ridi main-series page (cached 111-ridi.html) has og:title 비상! 청춘기록부 and og:image pointing to cover/120097302, with listed responsive 960px xxlarge variant used here. Official Bomtoon title is 비상! 청춘기록부 - 이삼호 - 웹툰 - 봄툰, with structured isAdult:false and contentsType:COMIC. The cover itself prints 글 그림 이삼호. This is the main-series cover, not the distinct adult 외전.",
+    "revision": "f0d4cf95e69e",
+    "format": "portrait"
+  },
+  {
+    "id": "book-112",
+    "canonicalTitle": "더티 하이",
+    "source": "웹툰가이드 · 더티 하이 웹툰/만화 작품 표지, 리디 공식 웹툰 메타데이터 대조",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/7b/b3/6931e018088c3f8fca4788aa6e3f",
+    "width": 480,
+    "height": 696,
+    "verification": "리디 공식 작품 5440000006의 더티 하이·차력·BL 웹툰 표기를 웹툰가이드 웹툰/만화 작품 2498503 및 표지의 글·그림 차력 크레딧과 대조. 원본 세로 표지 480×696. 직접 확인: 옷을 입은 두 성인 인물의 일반적인 표지 일러스트이며 성적 묘사 없음. 표지의 연령 표기는 그대로 보존.",
+    "title": "더티 하이",
+    "url": "./covers/book-112.jpg",
+    "revision": "37ae9d9a502f",
+    "format": "portrait"
+  },
+  {
+    "id": "book-113",
+    "canonicalTitle": "열여덟의 침대",
+    "source": "미스터블루 · 열여덟의 침대 [개정판] 공식 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/wt_000079853/visual_w720.jpg",
+    "width": 720,
+    "height": 1073,
+    "verification": "미스터블루 공식 웹툰 개정판 wt_000079853의 og:image 및 작품 썸네일 이미지. 자태·청담, 원작 문슬로의 웹툰 판본으로 동명 소설과 구분. 원본 세로 표지 720×1073. 직접 확인: 교복을 입고 이어폰을 나누는 두 인물의 일반적인 비성적 일러스트.",
+    "title": "열여덟의 침대",
+    "url": "./covers/book-113.jpg",
+    "revision": "3249cb140904",
+    "format": "portrait"
   }
 ]

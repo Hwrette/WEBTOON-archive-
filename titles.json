@@ -1274,5 +1274,64 @@
     ],
     "proof": "레진코믹스 공식 한국어 작품 메타데이터에서 그놈은 공이었다 / 용도 / 웹툰으로 대조. 공식 해외판 제목 Topsy-Turvy 및 Yongdo 표기와 일치.",
     "additionReason": "사용자가 새 작품 추가를 요청함. 읽기 상태는 지정하지 않아 미분류로 보존."
+  },
+  {
+    "id": "book-110",
+    "originalTitle": "나만의계약천사",
+    "canonicalTitle": "나만의 계약천사",
+    "displayTitle": "나만의 계약천사",
+    "confirmed": true,
+    "creator": "한소영",
+    "aliases": [
+      "나만의계약천사",
+      "나만의 계약천사"
+    ],
+    "proof": "미스터블루와 카카오페이지 공식 작품 정보의 나만의 계약천사 / 한소영 / 웹툰 표기를 대조.",
+    "additionReason": "사용자가 목록 대조 후 없는 작품 추가를 요청함. 읽기 상태는 지정하지 않아 미분류로 보존."
+  },
+  {
+    "id": "book-111",
+    "originalTitle": "비상청춘기록부",
+    "canonicalTitle": "비상! 청춘기록부",
+    "displayTitle": "비상! 청춘기록부",
+    "confirmed": true,
+    "creator": "이삼호",
+    "aliases": [
+      "비상청춘기록부",
+      "비상 청춘기록부",
+      "비상! 청춘기록부"
+    ],
+    "proof": "봄툰 공식 작품 메타데이터에서 비상! 청춘기록부 / 이삼호 / 웹툰 표기를 확인. 느낌표와 띄어쓰기를 유지하고 별도 외전 판본과 구분.",
+    "additionReason": "사용자가 목록 대조 후 없는 작품 추가를 요청함. 읽기 상태는 지정하지 않아 미분류로 보존."
+  },
+  {
+    "id": "book-112",
+    "originalTitle": "더티하이",
+    "canonicalTitle": "더티 하이",
+    "displayTitle": "더티 하이",
+    "confirmed": true,
+    "creator": "차력",
+    "aliases": [
+      "더티하이",
+      "더티 하이",
+      "Dirty High"
+    ],
+    "proof": "리디 공식 작품 메타데이터의 더티 하이 / 차력 / 웹툰 표기를 확인. 소설판과 구분.",
+    "additionReason": "사용자가 목록 대조 후 없는 작품 추가를 요청함. 읽기 상태는 지정하지 않아 미분류로 보존."
+  },
+  {
+    "id": "book-113",
+    "originalTitle": "열여덟의침대",
+    "canonicalTitle": "열여덟의 침대",
+    "displayTitle": "열여덟의 침대",
+    "confirmed": true,
+    "creator": "자태·청담 (원작 문슬로)",
+    "aliases": [
+      "열여덟의침대",
+      "열여덟의 침대",
+      "열침"
+    ],
+    "proof": "미스터블루 공식 웹툰 정보의 열여덟의 침대 / 자태·청담 / 원작 문슬로 표기를 대조. 웹툰 개정판 wt_000079853과 기존 웹툰판 wt_000063186을 확인하고 동명 소설판과 구분.",
+    "additionReason": "사용자가 목록 대조 후 없는 작품 추가를 요청함. 읽기 상태는 지정하지 않아 미분류로 보존."
   }
 ]
