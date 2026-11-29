@@ -9,6 +9,7 @@
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
     <script src="./data.js" defer></script>
+    <script src="./covers.js" defer></script>
     <script src="./app.js" defer></script>
   </head>
   <body>
@@ -26,7 +27,7 @@
         <div class="intro-copy">
           <p class="eyebrow">나의 이야기 수집함</p>
           <h1 id="page-title">읽어온 이야기,<br /><span>여기에 모아두기.</span></h1>
-          <p class="intro-description">그때까지 읽었던 작품부터, 잠깐 들러본 이야기까지.<br class="desktop-break" /> 스크롤하며 나의 책장을 천천히 둘러보세요.</p>
+          <p class="intro-description">그때까지 읽었던 작품부터, 잠깐 들러본 이야기까지.<br class="desktop-break" /> 확인된 표지를 모아 한눈에 둘러보세요.</p>
         </div>
         <div class="intro-art" aria-hidden="true">
           <div class="art-circle"></div>
@@ -49,6 +50,7 @@
             <input type="search" id="search" placeholder="어떤 작품을 찾고 있나요?" autocomplete="off" spellcheck="false" />
           </div>
         </div>
+        <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 표지 있는 작품만 보기</label><span id="cover-count" aria-live="polite"></span></div>
         <div class="results-meta"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p><span>내가 적어둔 순서</span></div>
         <div id="shelf" class="shelf"></div>
         <div id="empty-state" class="empty-state" hidden>
@@ -67,7 +69,7 @@
       <div class="detail-content">
         <button class="close-button" id="close-dialog" aria-label="크게 보기 닫기" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
         <div id="detail-art" class="detail-art" aria-hidden="true"></div>
-        <div class="detail-info"><p class="eyebrow">나의 책장에 담긴 이야기</p><h2 id="detail-title"></h2><div id="detail-groups" class="detail-groups"></div><p id="detail-note" class="detail-note" hidden></p><p class="detail-footnote">지금은 제목 카드로 모아두었어요.</p></div>
+        <div class="detail-info"><p class="eyebrow">나의 책장에 담긴 이야기</p><h2 id="detail-title"></h2><div id="detail-groups" class="detail-groups"></div><p id="detail-note" class="detail-note" hidden></p><p id="cover-source" class="detail-footnote" aria-live="polite">표지 확인 중</p><div class="detail-cover-actions"><label class="upload-label">내 이미지 선택<input id="cover-upload" type="file" accept="image/*" /></label><button id="clear-cover" class="clear-cover" type="button" hidden>내 이미지 지우기</button></div><p class="detail-storage-hint">선택한 사진은 이 브라우저에만 저장돼요. GitHub 저장소에는 자동 업로드되지 않아요.</p></div>
       </div>
     </dialog>
   </body>
