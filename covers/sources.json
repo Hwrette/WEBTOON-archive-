@@ -1123,6 +1123,22 @@
     "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
   },
   {
+    "id": "book-094",
+    "title": "부서진 소년",
+    "canonicalTitle": "부서진 소년",
+    "url": "./covers/book-094.jpg",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
+    "type": "webtoon",
+    "width": 480,
+    "height": 696,
+    "revision": "e2abbd1b71fc",
+    "shared": true,
+    "format": "portrait",
+    "userSelected": true,
+    "protected": true,
+    "verification": "사용자가 작품명을 지정해 첨부한 첫 번째 원본 JPEG를 변형 없이 복사했습니다. 표지의 작품명과 도야·리을 표기를 기존 웹툰 제목 기록과 대조했습니다. 원본 비율과 표기를 보존합니다."
+  },
+  {
     "id": "book-096",
     "title": "러브레미디",
     "canonicalTitle": "러브레미디",

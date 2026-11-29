@@ -17,6 +17,14 @@
       "sha256": "39f5b97d2befe4b91e4bd92f353a352459dbbb250c357290866574eac243648d",
       "width": 1280,
       "height": 1092
+    },
+    {
+      "id": "book-094",
+      "title": "부서진 소년",
+      "url": "./covers/book-094.jpg",
+      "sha256": "e2abbd1b71fc368112f382ac07f7b22dadf5664e5a2bbfb55311cfc87514b087",
+      "width": 480,
+      "height": 696
     }
   ]
 }

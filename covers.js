@@ -626,6 +626,15 @@ window.SHELF_COVERS = Object.freeze({
     "height": 1120,
     "revision": "1124c3dc1a84"
   },
+  "부서진 소년": {
+    "url": "./covers/book-094.jpg",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
+    "type": "webtoon",
+    "width": 480,
+    "height": 696,
+    "revision": "e2abbd1b71fc",
+    "shared": true
+  },
   "러브레미디": {
     "url": "./covers/book-096.jpg",
     "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
