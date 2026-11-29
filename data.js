@@ -743,7 +743,7 @@
     {
       id: 'book-110',
       title: '나만의 계약천사',
-      groups: ['unclassified'],
+      groups: ['sampled'],
       sourceTitles: ['나만의계약천사'],
       aliases: ['나만의계약천사', '나만의 계약천사'],
       titleVerified: true,
@@ -751,7 +751,7 @@
     {
       id: 'book-111',
       title: '비상! 청춘기록부',
-      groups: ['unclassified'],
+      groups: ['sampled'],
       sourceTitles: ['비상청춘기록부'],
       aliases: ['비상청춘기록부', '비상 청춘기록부', '비상! 청춘기록부'],
       titleVerified: true,
@@ -759,7 +759,7 @@
     {
       id: 'book-112',
       title: '더티 하이',
-      groups: ['unclassified'],
+      groups: ['sampled'],
       sourceTitles: ['더티하이'],
       aliases: ['더티하이', '더티 하이', 'Dirty High'],
       titleVerified: true,
@@ -767,7 +767,7 @@
     {
       id: 'book-113',
       title: '열여덟의 침대',
-      groups: ['unclassified'],
+      groups: ['sampled'],
       sourceTitles: ['열여덟의침대'],
       aliases: ['열여덟의침대', '열여덟의 침대', '열침'],
       titleVerified: true,
