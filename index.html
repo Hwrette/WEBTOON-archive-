@@ -7,10 +7,10 @@
     <meta name="description" content="읽어온 웹툰을 한눈에 둘러보는 나의 작은 책장." />
     <title>책갈피 · 나의 웹툰 책장</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./styles.css?v=local-covers-2" />
-    <script src="./data.js?v=local-covers-2" defer></script>
-    <script src="./covers.js?v=local-covers-2" defer></script>
-    <script src="./app.js?v=local-covers-2" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=portrait-covers-3" />
+    <script src="./data.js?v=portrait-covers-3" defer></script>
+    <script src="./covers.js?v=portrait-covers-3" defer></script>
+    <script src="./app.js?v=portrait-covers-3" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
@@ -52,7 +52,7 @@
             <button id="clear-search" class="clear-search" type="button" aria-label="검색어 지우기" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 6 8 8M14 6l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
           </div>
         </div>
-        <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 표지 있는 작품만</label><div class="density-control" role="group" aria-label="카드 표시 크기"><button type="button" data-density="comfortable" aria-pressed="true">기본</button><button type="button" data-density="compact" aria-pressed="false">촘촘</button></div><span id="cover-count" aria-live="polite"></span></div>
+        <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 이미지 있는 작품만</label><div class="density-control" role="group" aria-label="카드 표시 크기"><button type="button" data-density="comfortable" aria-pressed="true">기본</button><button type="button" data-density="compact" aria-pressed="false">촘촘</button></div><span id="cover-count" aria-live="polite"></span></div>
         </div>
         <div class="results-meta"><div class="results-left"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p><button type="button" id="reset-filters" class="reset-filters">초기화</button></div><label class="sort-label" for="sort-order"><span class="sr-only">작품 정렬</span><select id="sort-order" class="sort-select"><option value="covers">표지 있는 작품 먼저</option><option value="source">내가 적은 순서</option><option value="title">제목 가나다순</option></select></label></div>
         <div id="shelf" class="shelf"></div>

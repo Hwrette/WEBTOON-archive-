@@ -2,6 +2,7 @@ import { readFile, readdir, realpath } from 'node:fs/promises';
 import { resolve, sep } from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 
 const root = new URL('../', import.meta.url);
 const context = vm.createContext({ window: {} });
@@ -31,6 +32,8 @@ for (const [title, cover] of Object.entries(covers)) {
   assert(!files.has(path), `Duplicate cover path: ${title}`);
   files.add(path);
   const bytes = await readFile(path);
+  assert(Number.isInteger(cover.width) && cover.width > 0 && Number.isInteger(cover.height) && cover.height > 0, `Missing image dimensions: ${title}`);
+  assert.equal(cover.revision, createHash('sha256').update(bytes).digest('hex').slice(0, 12), `Stale image revision: ${title}`);
   assert(bytes.length >= 100 && bytes.length < 12 * 1024 * 1024, `Invalid image size: ${title}`);
   const extension = cover.url.split('.').at(-1);
   const signatures = {
@@ -46,4 +49,4 @@ for (const [title, cover] of Object.entries(covers)) {
 for (const name of await readdir(coverRoot)) {
   if (/^book-\d{3}\./.test(name)) assert(files.has(resolve(coverRoot, name)), `Unreferenced image: ${name}`);
 }
-console.log(`Content verified: ${data.items.length} titles; ${files.size} local webtoon covers; no external image URLs.`);
+console.log(`Content verified: ${data.items.length} titles; ${files.size} local webtoon images with original dimensions; no external image URLs.`);

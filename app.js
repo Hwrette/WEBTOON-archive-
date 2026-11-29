@@ -93,7 +93,7 @@
     const cover = currentCover(selectedItem);
     document.querySelector('#cover-source').textContent = cover
       ? '표지: ' + cover.source
-      : '아직 확인된 표지가 없는 작품이에요.';
+      : '아직 표지를 등록하지 않은 작품이에요.';
     document.querySelector('#clear-cover').hidden = !customCoverUrls.has(selectedItem.id);
   }
 
@@ -133,7 +133,11 @@
       image.loading = detail ? 'eager' : 'lazy';
       image.decoding = 'async';
       image.dataset.coverUrl = cover.url;
-      image.src = cover.url;
+      if (Number.isFinite(cover.width) && cover.width > 0 && Number.isFinite(cover.height) && cover.height > 0) {
+        image.width = cover.width;
+        image.height = cover.height;
+      }
+      image.src = cover.revision ? `${cover.url}?v=${encodeURIComponent(cover.revision)}` : cover.url;
       art.classList.add('has-cover');
       art.append(image);
     }
@@ -213,7 +217,7 @@
     const label = state.group === 'all' ? '전체' : groupById.get(state.group).label;
     resultCount.replaceChildren(document.createTextNode(`${label} `), make('strong', '', `${visibleItems.length}편`));
     if (state.query.trim()) resultCount.append(document.createTextNode(' · 검색 결과'));
-    document.querySelector('#cover-count').textContent = '등록된 표지 ' + data.items.filter(item => Boolean(currentCover(item))).length + ' / ' + data.items.length + '편';
+    document.querySelector('#cover-count').textContent = '이미지 등록 ' + data.items.filter(item => Boolean(currentCover(item))).length + ' / ' + data.items.length + '편';
     for (const button of filters.children) button.setAttribute('aria-pressed', String(button.dataset.group === state.group));
     if (clearSearch) clearSearch.hidden = !state.query;
   }

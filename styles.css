@@ -344,3 +344,9 @@ html { scroll-padding-top: 180px; scrollbar-gutter: stable; }
 .detail-art .card-art .card-title { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.5; }
 .detail-art .card-art.long-title .card-title { font-size: 1.4rem; }
 @media (max-width: 480px) { html { scroll-padding-top: 220px; } }
+
+/* Gallery images determine their own height; the viewer keeps its separate sizing. */
+.shelf { align-items: start; }
+.shelf .card-art.has-cover { aspect-ratio: auto; min-height: 0; display: block; }
+.shelf .cover-img { position: static; inset: auto; width: 100%; height: auto; object-fit: contain; }
+.shelf .cover-img:not([width]) { aspect-ratio: auto 3 / 4; }
