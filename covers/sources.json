@@ -1167,6 +1167,22 @@
     "format": "portrait"
   },
   {
+    "id": "book-099",
+    "title": "Mr.A's Farm",
+    "canonicalTitle": "Mr.A's Farm",
+    "url": "./covers/book-099.jpg",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
+    "type": "webtoon",
+    "width": 312,
+    "height": 312,
+    "revision": "794dbe6e4f45",
+    "shared": true,
+    "format": "square",
+    "userSelected": true,
+    "protected": true,
+    "verification": "사용자가 Mrasfarm으로 작품을 지정해 첨부한 원본 JPEG입니다. 작업복을 입은 인물이 우유통을 들고 있는 정사각형 이미지를 변형 없이 복사하고 원본 비율을 보존했습니다."
+  },
+  {
     "id": "book-101",
     "title": "최애가 소꿉친구라 덕질 난이도 최악",
     "canonicalTitle": "최애가 소꿉친구라 덕질 난이도 최악",

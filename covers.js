@@ -651,6 +651,15 @@ window.SHELF_COVERS = Object.freeze({
     "height": 1120,
     "revision": "6aae0f907b73"
   },
+  "Mr.A's Farm": {
+    "url": "./covers/book-099.jpg",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
+    "type": "webtoon",
+    "width": 312,
+    "height": 312,
+    "revision": "794dbe6e4f45",
+    "shared": true
+  },
   "최애가 소꿉친구라 덕질 난이도 최악": {
     "url": "./covers/book-101.jpg",
     "source": "미스터블루 · 웹툰 세로 대표 표지",

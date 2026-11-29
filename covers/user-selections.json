@@ -25,6 +25,14 @@
       "sha256": "e2abbd1b71fc368112f382ac07f7b22dadf5664e5a2bbfb55311cfc87514b087",
       "width": 480,
       "height": 696
+    },
+    {
+      "id": "book-099",
+      "title": "Mr.A's Farm",
+      "url": "./covers/book-099.jpg",
+      "sha256": "794dbe6e4f450db725a555bb1a97dfb24cd220db77e74ef51cd69a9a665aa388",
+      "width": 312,
+      "height": 312
     }
   ]
 }
