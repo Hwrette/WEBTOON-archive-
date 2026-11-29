@@ -11,6 +11,14 @@
       "height": 960
     },
     {
+      "id": "book-011",
+      "title": "시금치 꽃다발",
+      "url": "./covers/book-011.jpg",
+      "sha256": "bb41f39ab9302596f3ac37252c42ff8cbeeca33a17f28dc4a5287b3214da07d2",
+      "width": 736,
+      "height": 530
+    },
+    {
       "id": "book-015",
       "title": "식후경",
       "url": "./covers/book-015.jpg",

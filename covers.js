@@ -83,11 +83,12 @@ window.SHELF_COVERS = Object.freeze({
   },
   "시금치 꽃다발": {
     "url": "./covers/book-011.jpg",
-    "source": "예스24 · 시금치 꽃다발 웹툰 단행본 1권 세로 표지",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
     "type": "webtoon",
-    "width": 845,
-    "height": 1200,
-    "revision": "88dffa6a3d41"
+    "width": 736,
+    "height": 530,
+    "revision": "bb41f39ab930",
+    "shared": true
   },
   "2020": {
     "url": "./covers/book-013.jpg",
