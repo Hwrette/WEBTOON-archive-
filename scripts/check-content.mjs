@@ -14,11 +14,15 @@ assert(data && covers, 'Catalogue and cover manifest must load');
 assert.equal(new Set(data.items.map(item => item.id)).size, data.items.length, 'Duplicate item IDs');
 assert.equal(new Set(data.items.map(item => item.title)).size, data.items.length, 'Duplicate titles');
 assert.equal(data.uniqueTitleCount, data.items.length, 'Catalogue count is stale');
+assert.equal(data.sourceEntryCount - data.duplicateEntryCount + (data.splitEntryCount || 0), data.items.length, 'Raw records, duplicates, and split records must reconcile');
 const groups = new Set(data.groups.map(group => group.id));
 for (const item of data.items) {
   assert(item.title.trim(), `Missing title for ${item.id}`);
   assert(item.groups.length && item.groups.every(group => groups.has(group)), `Invalid group for ${item.id}`);
+  if (item.aliases) assert(item.aliases.every(alias => typeof alias === 'string' && alias.trim()), `Invalid title alias for ${item.id}`);
+  if (item.exactAliases) assert(item.exactAliases.every(alias => typeof alias === 'string' && alias.trim()), `Invalid combined-title alias for ${item.id}`);
 }
+for (const group of data.groups) assert.equal(data.groupCounts[group.id], data.items.filter(item => item.groups.includes(group.id)).length, `Stale group count: ${group.id}`);
 const files = new Set();
 const coverRoot = await realpath(new URL('covers/', root));
 for (const [title, cover] of Object.entries(covers)) {

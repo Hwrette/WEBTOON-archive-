@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "book-001",
+    "originalTitle": "마이크 없이도 들려",
+    "canonicalTitle": "마이크 없이도 들려",
+    "confirmed": true,
+    "displayTitle": "마이크 없이도 들려",
+    "proof": "저장된 공식 레진 HTML 보관한 원문 자료 title 및 og:title: 마이크 없이도 들려 [개정판] - 알버트/양은지 - 웹툰 - 레진코믹스. [개정판]은 판형 표기로 분리.",
+    "aliases": [
+      "마이크 없이도 들려"
+    ]
+  },
+  {
+    "id": "book-002",
+    "originalTitle": "죽이는 관계",
+    "canonicalTitle": "죽이는 관계",
+    "confirmed": true,
+    "displayTitle": "죽이는 관계",
+    "proof": "저장된 웹툰가이드 공개 메타데이터 보관한 원문 자료 [웹툰/만화] 죽이는 관계 [BL]. 장르 표시 [BL]을 제외한 작품 제목 확인.",
+    "aliases": [
+      "죽이는 관계"
+    ]
+  },
+  {
+    "id": "book-003",
+    "originalTitle": "물가의 밤",
+    "canonicalTitle": "물가의 밤",
+    "confirmed": true,
+    "displayTitle": "물가의 밤",
+    "proof": "저장된 공식 봄툰 메타데이터 보관한 원문 자료 물가의 밤 [개정판] - 으자 - 웹툰 - 봄툰. 판형 표기를 제외한 원제 확인.",
+    "aliases": [
+      "물가의 밤"
+    ]
+  },
+  {
+    "id": "book-004",
+    "originalTitle": "야화첩",
+    "canonicalTitle": "야화첩",
+    "confirmed": true,
+    "displayTitle": "야화첩",
+    "proof": "기존 검증 자료 보관한 원문 자료 웹툰가이드 공개 title: 야화첩 [개정판]. 작품 원제 야화첩 유지. 보호 대상 이미지 미변경.",
+    "aliases": [
+      "야화첩"
+    ]
+  },
+  {
+    "id": "book-005",
+    "originalTitle": "헌터는 조용히 살고 싶다",
+    "canonicalTitle": "헌터는 조용히 살고 싶다",
+    "confirmed": true,
+    "displayTitle": "헌터는 조용히 살고 싶다",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title: 헌터는 조용히 살고 싶다 - BL 웹툰. 공식 띄어쓰기 확인.",
+    "aliases": [
+      "헌터는 조용히 살고 싶다"
+    ]
+  },
+  {
+    "id": "book-006",
+    "originalTitle": "유언 때문에 죽는 건 잠깐 미뤘습니다",
+    "canonicalTitle": "유언 때문에 죽는 건 잠깐 미뤘습니다",
+    "confirmed": true,
+    "displayTitle": "유언 때문에 죽는 건 잠깐 미뤘습니다",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title: 유언 때문에 죽는 건 잠깐 미뤘습니다 [일반판] - BL 웹툰. 판형 표기 제외.",
+    "aliases": [
+      "유언 때문에 죽는 건 잠깐 미뤘습니다"
+    ]
+  },
+  {
+    "id": "book-007",
+    "originalTitle": "꿈자리가 이상한데요",
+    "canonicalTitle": "꿈자리가 이상한데요?!",
+    "confirmed": true,
+    "displayTitle": "꿈자리가 이상한데요?!",
+    "proof": "이번 공개 검색에서 공식 교보ebook 상품 E000000151111 제목이 꿈자리가 이상한데요?!, 저자 흰귀, 출판 북극여우로 확인됨. 공식 레진 검색 제목 및 교보문고 웹툰연구소 행사 제목도 꿈자리가 이상한데요?!로 일치. ?!는 실제 제목 일부로 복원.",
+    "aliases": [
+      "꿈자리가 이상한데요",
+      "꿈자리가 이상한데요?!"
+    ]
+  },
+  {
+    "id": "book-008",
+    "originalTitle": "해의 흔적",
+    "canonicalTitle": "해의 흔적",
+    "confirmed": true,
+    "displayTitle": "해의 흔적",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title: 해의 흔적 - BL 웹툰. 현재 표기 유지.",
+    "aliases": [
+      "해의 흔적"
+    ]
+  },
+  {
+    "id": "book-009",
+    "originalTitle": "연애지상주의구역",
+    "canonicalTitle": "연애 지상주의 구역",
+    "confirmed": true,
+    "displayTitle": "연애 지상주의 구역",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title: 연애 지상주의 구역 - BL 웹툰, og:title: 연애 지상주의 구역. 실제 공식 띄어쓰기 확인.",
+    "aliases": [
+      "연애지상주의구역",
+      "연애 지상주의 구역"
+    ]
+  },
+  {
+    "id": "book-010",
+    "originalTitle": "원룸조교님",
+    "canonicalTitle": "원룸 조교님",
+    "confirmed": true,
+    "displayTitle": "원룸 조교님",
+    "proof": "이번 공개 검색의 공식 교보문고 지붕 작가 소개(작가번호1118429801)가 원룸 조교님으로 데뷔했다고 명시. 단행본 ISBN9788966074693 서명도 원룸 조교님 1이며 대한출판문화협회 2023년11월 신간목록과 2024 한국에서 가장 재미있는 책 심사평의 작품명 원룸 조교님이 일치. 권수 제외한 공식 제목 원룸 조교님.",
+    "aliases": [
+      "원룸조교님",
+      "원룸 조교님"
+    ]
+  },
+  {
+    "id": "book-011",
+    "originalTitle": "시금치꽃다발",
+    "canonicalTitle": "시금치 꽃다발",
+    "confirmed": true,
+    "displayTitle": "시금치 꽃다발",
+    "proof": "저장된 공식 봄툰 HTML 보관한 원문 자료 title 및 og:title: 시금치 꽃다발 - TERRA - 웹툰 - 봄툰. 정식 단행본 메타데이터와도 동일.",
+    "aliases": [
+      "시금치꽃다발",
+      "시금치 꽃다발"
+    ]
+  },
+  {
+    "id": "book-012",
+    "originalTitle": "광란열차",
+    "canonicalTitle": "광란열차",
+    "confirmed": true,
+    "displayTitle": "광란열차",
+    "proof": "기존 웹툰 검증 자료 보관한 원문 자료 및 저장 리디 HTML 보관한 원문 자료 title/og:title 광란열차. 므화과 공개 작가 목록과 웹툰판 대조 기록. 띄어쓰기를 임의 추가하지 않음.",
+    "aliases": [
+      "광란열차"
+    ]
+  },
+  {
+    "id": "book-013",
+    "originalTitle": "2020",
+    "canonicalTitle": "2020",
+    "confirmed": true,
+    "displayTitle": "2020",
+    "proof": "공식 공개 레진 Introduction판 자료 보관한 원문 자료 og:title 2020 (Introduction) - Ryuha - Webtoons - Lezhin Comics, 류하 웹툰으로 확인. 숫자 원제2020 유지.",
+    "aliases": [
+      "2020"
+    ]
+  },
+  {
+    "id": "book-014",
+    "originalTitle": "해피투게더",
+    "canonicalTitle": "해피투게더",
+    "confirmed": true,
+    "displayTitle": "해피투게더",
+    "proof": "저장 리디 HTML 보관한 원문 자료 title 해피투게더 - 리디 및 웹툰가이드 날파리헌터 공개 작가목록. 이번 공식 리디 검색 제목도 해피투게더 - BL 웹툰, 날파리헌터 글·그림으로 일치. 임의 띄어쓰기 추가하지 않음.",
+    "aliases": [
+      "해피투게더"
+    ]
+  },
+  {
+    "id": "book-015",
+    "originalTitle": "식후경",
+    "canonicalTitle": "식후경",
+    "confirmed": true,
+    "displayTitle": "식후경",
+    "proof": "기존 공식 봄툰 검증 자료 보관한 원문 자료 제목 식후경 - 수마 - 웹툰 - 봄툰 및 저장 보관한 원문 자료 제목 식후경 확인. 보호 대상 제목·이미지 유지.",
+    "aliases": [
+      "식후경"
+    ]
+  },
+  {
+    "id": "book-016",
+    "originalTitle": "심연에서는 양을 따라가세요",
+    "canonicalTitle": "심연에서는 양을 따라가세요",
+    "confirmed": true,
+    "displayTitle": "심연에서는 양을 따라가세요",
+    "proof": "저장된 리디 HTML 보관한 원문 자료 및 웹툰가이드 보관한 원문 자료 title이 심연에서는 양을 따라가세요로 일치. 웹툰판 제목 유지.",
+    "aliases": [
+      "심연에서는 양을 따라가세요"
+    ]
+  },
+  {
+    "id": "book-017",
+    "originalTitle": "강아지는 건드리지마세요",
+    "canonicalTitle": "강아지는 건드리지 마라",
+    "proposedCanonicalTitle": "강아지는 건드리지 마라",
+    "confirmed": true,
+    "parentMatchBasis": "공식 제작사 표기와 원문을 대조해 제시한 뒤 사용자가 이 방식의 제목 교정을 승인함. 원문은 별칭으로 보존.",
+    "displayTitle": "강아지는 건드리지 마라",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"투유드림 공식 제작사 작품 소개 및 뉴스\", \"sourceDocumentIds\": [\"work_no712\", \"tn_no350\"], \"canonicalWorkTitle\": \"강아지는 건드리지 마라 시즌1\", \"credits\": \"일주, 두햄(악어스튜디오), 원작 마린코드\", \"facts\": \"공식 제작사 페이지의 og:title이 웹툰임을 명시하며, 뉴스에 실린 작품 이미지에 동일 제목과 크레딧이 인쇄되어 있음. 동명의 원작 소설도 존재하므로 소설 표지와 구분했음.\", \"matchLimitation\": \"입력한 강아지는 건드리지마세요라는 제목을 공식 별칭으로 확인한 자료는 없으므로 유력 후보로만 제시함.\"}",
+    "aliases": [
+      "강아지는 건드리지마세요",
+      "강아지는 건드리지 마라"
+    ]
+  },
+  {
+    "id": "book-018",
+    "originalTitle": "남주와 침대에서 뒹굴었다",
+    "canonicalTitle": "남주와 침대에서 뒹굴었다",
+    "confirmed": true,
+    "displayTitle": "남주와 침대에서 뒹굴었다",
+    "proof": "저장된 공식 카카오웹툰 HTML 보관한 원문 자료 title 및 og:title: 남주와 침대에서 뒹굴었다 | 카카오웹툰. 웹툰가이드 공개 메타데이터도 일치.",
+    "aliases": [
+      "남주와 침대에서 뒹굴었다"
+    ]
+  },
+  {
+    "id": "book-019",
+    "originalTitle": "좋아하는 강아지 있어?",
+    "canonicalTitle": "좋아하는 강아지 있어?",
+    "confirmed": true,
+    "displayTitle": "좋아하는 강아지 있어?",
+    "proof": "기존 시저 작가 공개 작품목록 검증 자료 보관한 원문 자료 및 covers/sources.json의 content-info4823803이 좋아하는 강아지 있어?를 카카오페이지/카카오웹툰 작품으로 대조. 물음표를 실제 제목 일부로 보존.",
+    "aliases": [
+      "좋아하는 강아지 있어?"
+    ]
+  },
+  {
+    "id": "book-020",
+    "originalTitle": "알파트라우마",
+    "canonicalTitle": "알파 트라우마",
+    "confirmed": true,
+    "displayTitle": "알파 트라우마",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title: 알파 트라우마(개정판) - BL 웹툰. 판형 표기를 제외한 정식 제목은 알파 트라우마.",
+    "aliases": [
+      "알파트라우마",
+      "알파 트라우마",
+      "알파트라우마(보다말앗나?)"
+    ]
+  },
+  {
+    "id": "book-021",
+    "originalTitle": "수화",
+    "canonicalTitle": "수화",
+    "confirmed": true,
+    "displayTitle": "수화",
+    "proof": "기존 커 작가 공개 작품목록 검증 자료 보관한 원문 자료 및 covers/sources.json의 웹툰가이드 content-info298431: 수화 [제3회 세계만화공모전 수상작]. 수상 홍보문구를 제외한 원제 수화 유지.",
+    "aliases": [
+      "수화"
+    ]
+  },
+  {
+    "id": "book-022",
+    "originalTitle": "방 건너 방",
+    "canonicalTitle": "방 건너 방",
+    "confirmed": true,
+    "displayTitle": "방 건너 방",
+    "proof": "저장된 리디 보관한 원문 자료 및 웹툰가이드 보관한 원문 자료 title이 방 건너 방으로 일치. 이아루 웹툰 검증 기록과 대조.",
+    "aliases": [
+      "방 건너 방"
+    ]
+  },
+  {
+    "id": "book-023",
+    "originalTitle": "아기 삵을 낳아줘",
+    "canonicalTitle": "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!",
+    "confirmed": true,
+    "displayTitle": "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"봄툰 공개 작품 메타데이터\", \"sourceDocumentId\": \"babycat\", \"creator\": \"니나노\", \"contentType\": \"COMIC\", \"facts\": \"공식 제목 및 니나노 크레딧, contentsType COMIC, 회차 목록으로 웹툰판을 확인함. 간장팩토리의 같은 제목 원작 소설과 구분됨. 이전에 소설 자료만 찾았다는 것은 웹툰이 없다는 뜻이 아니었음.\", \"accessNote\": \"로그인 없이 보이는 메타데이터만 사용. 이 페이지 자체의 thumbnail은 null이어서 별도 공개 작가 서지에 이미 노출된 대표 이미지를 대조함.\"}",
+    "aliases": [
+      "아기 삵을 낳아줘",
+      "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!"
+    ]
+  },
+  {
+    "id": "book-024",
+    "originalTitle": "범을 길들이는 요령",
+    "canonicalTitle": "범을 길들이는 요령",
+    "confirmed": true,
+    "displayTitle": "범을 길들이는 요령",
+    "proof": "저장된 공식 봄툰 HTML 보관한 원문 자료 title 및 og:title: 범을 길들이는 요령 - 콤 - 웹툰 - 봄툰.",
+    "aliases": [
+      "범을 길들이는 요령"
+    ]
+  },
+  {
+    "id": "book-025",
+    "originalTitle": "플레이어로 살아남는 방법",
+    "canonicalTitle": "플레이어로 살아남는 방법",
+    "confirmed": true,
+    "displayTitle": "플레이어로 살아남는 방법",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title: 플레이어로 살아남는 방법 [개정판] - BL 웹툰. 판형 표기를 제외한 원제 유지.",
+    "aliases": [
+      "플레이어로 살아남는 방법"
+    ]
+  },
+  {
+    "id": "book-026",
+    "originalTitle": "내 쥐는 s급 각성자",
+    "canonicalTitle": "내 쥐는 S급 각성자",
+    "confirmed": true,
+    "displayTitle": "내 쥐는 S급 각성자",
+    "proof": "저장된 공식 리디 HTML 보관한 원문 자료 title 및 og:title: 내 쥐는 S급 각성자(일반판). S 대문자와 공식 띄어쓰기 확인. 판형 표기 제외.",
+    "aliases": [
+      "내 쥐는 s급 각성자",
+      "내 쥐는 S급 각성자"
+    ]
+  },
+  {
+    "id": "book-027",
+    "originalTitle": "스테이지비하인드",
+    "canonicalTitle": "스테이지 비하인드",
+    "confirmed": true,
+    "displayTitle": "스테이지 비하인드",
+    "proof": "저장된 웹툰가이드 HTML 보관한 원문 자료 title 및 og:title: [웹툰/만화] 스테이지 비하인드. content-info2860922, 김건수 웹툰으로 확인.",
+    "aliases": [
+      "스테이지비하인드",
+      "스테이지 비하인드"
+    ]
+  },
+  {
+    "id": "book-028",
+    "originalTitle": "홍실퀘스트",
+    "canonicalTitle": "홍실퀘스트",
+    "confirmed": true,
+    "displayTitle": "홍실퀘스트",
+    "proof": "봄툰 작품 표제와 웹툰가이드2663487의 제목·작가 숲이랑 표기가 일치함.",
+    "aliases": [
+      "홍실퀘스트"
+    ]
+  },
+  {
+    "id": "book-029",
+    "originalTitle": "하이펄스",
+    "canonicalTitle": "하이펄스",
+    "confirmed": true,
+    "displayTitle": "하이펄스",
+    "proof": "리디 웹툰120084996의 og:title 및 레진 공식 작품 표제와 일치함.",
+    "aliases": [
+      "하이펄스"
+    ]
+  },
+  {
+    "id": "book-030",
+    "originalTitle": "바할의 짐승은 멋익감을 놓치지 않는다",
+    "canonicalTitle": "바할의 짐승은 먹잇감을 놓치지 않는다",
+    "confirmed": true,
+    "displayTitle": "바할의 짐승은 먹잇감을 놓치지 않는다",
+    "proof": "봄툰 공식 작품 표제와 웹툰가이드2812545에 ‘먹잇감을’로 명시됨. ‘멋익감’은 오기.",
+    "aliases": [
+      "바할의 짐승은 멋익감을 놓치지 않는다",
+      "바할의 짐승은 먹잇감을 놓치지 않는다"
+    ]
+  },
+  {
+    "id": "book-031",
+    "originalTitle": "망령이부르는저택",
+    "canonicalTitle": "망령이 부르는 저택",
+    "confirmed": true,
+    "displayTitle": "망령이 부르는 저택",
+    "proof": "미스터블루 웹툰wt_000069987의 og:title에서 띄어쓰기를 확인함.",
+    "aliases": [
+      "망령이부르는저택",
+      "망령이 부르는 저택"
+    ]
+  },
+  {
+    "id": "book-032",
+    "originalTitle": "드라이버스 하이",
+    "canonicalTitle": "드라이버스 하이",
+    "confirmed": true,
+    "displayTitle": "드라이버스 하이",
+    "proof": "레진코믹스 공식 웹툰 작품명과 대표 표지의 작품명이 일치함.",
+    "aliases": [
+      "드라이버스 하이"
+    ]
+  },
+  {
+    "id": "book-033",
+    "originalTitle": "그 귀족가 형제들의 사정",
+    "canonicalTitle": "그 귀족가 형제들의 사정",
+    "confirmed": true,
+    "displayTitle": "그 귀족가 형제들의 사정",
+    "proof": "리디4946000484가 BL 웹툰으로 분류되며 이 표제와 웹툰 각색 사실을 명시함.",
+    "aliases": [
+      "그 귀족가 형제들의 사정"
+    ]
+  },
+  {
+    "id": "book-034",
+    "originalTitle": "진비서감금일지",
+    "canonicalTitle": "진비서 감금일지",
+    "confirmed": true,
+    "displayTitle": "진비서 감금일지",
+    "proof": "레진 공식 웹툰 표제와 리디845036989의 웹툰 제목에서 ‘진비서 감금일지’ 표기를 확인함.",
+    "aliases": [
+      "진비서감금일지",
+      "진비서 감금일지"
+    ]
+  },
+  {
+    "id": "book-035",
+    "originalTitle": "비누줍지마세요",
+    "canonicalTitle": "비누 줍지 마세요",
+    "confirmed": true,
+    "displayTitle": "비누 줍지 마세요",
+    "proof": "레진 공식 웹툰 표제 및 웹툰가이드2163521의 웹툰/만화 제목에서 띄어쓰기를 확인함.",
+    "aliases": [
+      "비누줍지마세요",
+      "비누 줍지 마세요"
+    ]
+  },
+  {
+    "id": "book-036",
+    "originalTitle": "안티피티",
+    "canonicalTitle": "안티피티",
+    "confirmed": true,
+    "displayTitle": "안티피티",
+    "proof": "레진 공식 웹툰 개정판 표제 ‘안티피티[개정판]’의 기본 작품명과 일치함.",
+    "aliases": [
+      "안티피티"
+    ]
+  },
+  {
+    "id": "book-037",
+    "originalTitle": "도깨비도 수풀이 있어야 모인다",
+    "canonicalTitle": "도깨비도 수풀이 있어야 모인다",
+    "confirmed": true,
+    "displayTitle": "도깨비도 수풀이 있어야 모인다",
+    "proof": "레진 공식 개정판 웹툰의 표제에서 기본 작품명과 띄어쓰기를 확인함.",
+    "aliases": [
+      "도깨비도 수풀이 있어야 모인다"
+    ]
+  },
+  {
+    "id": "book-038",
+    "originalTitle": "곽하준 관찰일지",
+    "canonicalTitle": "곽하준 관찰일지",
+    "confirmed": true,
+    "displayTitle": "곽하준 관찰일지",
+    "proof": "리디 BL 웹툰5981000001의 공식 작품 표제와 표지 제목이 일치함.",
+    "aliases": [
+      "곽하준 관찰일지"
+    ]
+  },
+  {
+    "id": "book-039",
+    "originalTitle": "다이러브",
+    "canonicalTitle": "DIE LOVE(다이 러브)",
+    "confirmed": true,
+    "displayTitle": "DIE LOVE(다이 러브)",
+    "proof": "리디 BL 웹툰6004000002의 공식 표제는 ‘DIE LOVE(다이 러브)’임.",
+    "aliases": [
+      "다이러브",
+      "DIE LOVE(다이 러브)",
+      "다이 러브",
+      "DIE LOVE",
+      "다이 러브(DIE LOVE)"
+    ]
+  },
+  {
+    "id": "book-040",
+    "originalTitle": "서버1위 힐러지만 힐은 못합니다",
+    "canonicalTitle": "서버 1위 힐러지만 힐은 못합니다",
+    "confirmed": true,
+    "displayTitle": "서버 1위 힐러지만 힐은 못합니다",
+    "proof": "레진 공식 웹툰 표제와 리디845043844의 웹툰 제목에서 ‘서버 1위’ 띄어쓰기를 확인함.",
+    "aliases": [
+      "서버1위 힐러지만 힐은 못합니다",
+      "서버 1위 힐러지만 힐은 못합니다"
+    ]
+  },
+  {
+    "id": "book-041",
+    "originalTitle": "징크스",
+    "canonicalTitle": "징크스",
+    "confirmed": true,
+    "displayTitle": "징크스",
+    "proof": "레진 공식 웹툰 ‘징크스 [개정판]’의 기본 작품명과 일치함.",
+    "aliases": [
+      "징크스"
+    ]
+  },
+  {
+    "id": "book-042",
+    "originalTitle": "채귀",
+    "canonicalTitle": "채귀",
+    "confirmed": true,
+    "displayTitle": "채귀",
+    "proof": "리디1434021659가 듀치·문무진의 BL 웹툰으로 명시한 작품 표제와 일치함.",
+    "aliases": [
+      "채귀"
+    ]
+  },
+  {
+    "id": "book-043",
+    "originalTitle": "해빙곡선",
+    "canonicalTitle": "해빙곡선",
+    "confirmed": true,
+    "displayTitle": "해빙곡선",
+    "proof": "레진 공식 웹툰 표제와 표지의 ‘해빙곡선 / By 피비’ 표기를 대조함.",
+    "aliases": [
+      "해빙곡선"
+    ]
+  },
+  {
+    "id": "book-044",
+    "originalTitle": "옆집 동생이 뱀파이어면 어떡하죠?",
+    "canonicalTitle": "옆집 동생이 뱀파이어면 어떡하죠?!",
+    "confirmed": true,
+    "displayTitle": "옆집 동생이 뱀파이어면 어떡하죠?!",
+    "proof": "웹툰가이드620405의 웹툰/만화 제목·이미지alt와 Tapas의 한국어 원제에 ‘?!’로 명시됨.",
+    "aliases": [
+      "옆집 동생이 뱀파이어면 어떡하죠?",
+      "옆집 동생이 뱀파이어면 어떡하죠?!"
+    ]
+  },
+  {
+    "id": "book-045",
+    "originalTitle": "그놈이 그놈이다",
+    "canonicalTitle": "그놈이 그놈이다",
+    "confirmed": true,
+    "displayTitle": "그놈이 그놈이다",
+    "proof": "리디1746027081의 BL 웹툰 작품 표제 및 공식 cover 제목과 일치함.",
+    "aliases": [
+      "그놈이 그놈이다"
+    ]
+  },
+  {
+    "id": "book-046",
+    "originalTitle": "창건너창",
+    "canonicalTitle": "창 너머 창",
+    "confirmed": true,
+    "displayTitle": "창 너머 창",
+    "proof": "네이버 시리즈8051641의 웹툰 ‘창 너머 창 [개정판][BL]’ 및 실제 표지 제목을 확인함. ‘건너’가 아니라 ‘너머’임.",
+    "aliases": [
+      "창건너창",
+      "창 너머 창",
+      "창 건너 창",
+      "창너머창"
+    ]
+  },
+  {
+    "id": "book-047",
+    "originalTitle": "오류탐구영역",
+    "canonicalTitle": "오류탐구영역",
+    "confirmed": true,
+    "displayTitle": "오류탐구영역",
+    "proof": "웹툰가이드2735378이 웹툰/만화 표제로 ‘오류탐구영역’을 명시함.",
+    "aliases": [
+      "오류탐구영역"
+    ]
+  },
+  {
+    "id": "book-048",
+    "originalTitle": "피옌피옌",
+    "canonicalTitle": "피옌피옌",
+    "confirmed": true,
+    "displayTitle": "피옌피옌",
+    "proof": "레진 공식 한국어 웹툰 표제가 ‘피옌피옌’이며 작가 영해신의 해외 소개판과 대조함.",
+    "aliases": [
+      "피옌피옌",
+      "Pian Pian"
+    ]
+  },
+  {
+    "id": "book-049",
+    "originalTitle": "멍멍냥냥",
+    "canonicalTitle": "멍멍냥냥",
+    "confirmed": true,
+    "displayTitle": "멍멍냥냥",
+    "proof": "웹툰가이드4489217의 웹툰/만화 제목 및 개정판 자료에서 기본 작품명을 확인함.",
+    "aliases": [
+      "멍멍냥냥"
+    ]
+  },
+  {
+    "id": "book-050",
+    "originalTitle": "우렁강도",
+    "canonicalTitle": "우렁강도",
+    "confirmed": true,
+    "displayTitle": "우렁강도",
+    "proof": "리디505016140이 펭키의 BL 웹툰으로 명시한 공식 작품명과 일치함.",
+    "aliases": [
+      "우렁강도"
+    ]
+  },
+  {
+    "id": "book-051",
+    "originalTitle": "조개소년",
+    "canonicalTitle": "조개소년",
+    "confirmed": true,
+    "displayTitle": "조개소년",
+    "proof": "레진 공식 웹툰 및 웹툰가이드215839의 개정판에서 기본 작품명 ‘조개소년’을 확인함.",
+    "aliases": [
+      "조개소년"
+    ]
+  },
+  {
+    "id": "book-052",
+    "originalTitle": "4주애인",
+    "canonicalTitle": "4주애인",
+    "confirmed": true,
+    "displayTitle": "4주애인",
+    "proof": "리디 공식 만화 출간 이벤트22561의 표제가 ‘마로론 <4주애인>’임. 웹툰 본래 표기는 붙여 씀.",
+    "aliases": [
+      "4주애인",
+      "4주 애인"
+    ]
+  },
+  {
+    "id": "book-053",
+    "originalTitle": "남의BL 만화",
+    "canonicalTitle": "남의 BL 만화",
+    "confirmed": true,
+    "displayTitle": "남의 BL 만화",
+    "proof": "리디120044082의 공개 og:title이 정확히 ‘남의 BL 만화’이며 BL 웹툰 분류를 확인함.",
+    "aliases": [
+      "남의BL 만화",
+      "남의 BL 만화",
+      "남의BL만화",
+      "남의 BL만화"
+    ]
+  },
+  {
+    "id": "book-054",
+    "originalTitle": "허상의 관계",
+    "canonicalTitle": "허상의 관계",
+    "confirmed": true,
+    "displayTitle": "허상의 관계",
+    "proof": "봄툰 공식 웹툰 표제와 네이버 시리즈8667330의 웹툰 표지가 일치함.",
+    "aliases": [
+      "허상의 관계"
+    ]
+  },
+  {
+    "id": "book-055",
+    "originalTitle": "소꿉친구의 가이드가되었다",
+    "canonicalTitle": "소꿉친구의 가이드가 되었다",
+    "confirmed": true,
+    "displayTitle": "소꿉친구의 가이드가 되었다",
+    "proof": "리디 공식 웹툰 페이지 제목이 ‘소꿉친구의 가이드가 되었다’; 레진 공개 공식 웹툰 메타데이터도 같은 본제 뒤에 판본 표기 [연재]를 붙임.",
+    "aliases": [
+      "소꿉친구의 가이드가되었다",
+      "소꿉친구의 가이드가 되었다"
+    ]
+  },
+  {
+    "id": "book-056",
+    "originalTitle": "위아영",
+    "canonicalTitle": "위아영",
+    "confirmed": true,
+    "displayTitle": "위아영",
+    "proof": "카카오웹툰 공개 __NEXT_DATA__의 contentMap 4229 title 및 공식 페이지 제목이 ‘위아영’.",
+    "aliases": [
+      "위아영"
+    ]
+  },
+  {
+    "id": "book-057",
+    "originalTitle": "비엘로 빌런탈출",
+    "canonicalTitle": "비엘로 빌런 탈출",
+    "confirmed": true,
+    "displayTitle": "비엘로 빌런 탈출",
+    "proof": "카카오웹툰 공개 __NEXT_DATA__의 contentMap 4899 title이 ‘비엘로 빌런 탈출’.",
+    "aliases": [
+      "비엘로 빌런탈출",
+      "비엘로 빌런 탈출"
+    ]
+  },
+  {
+    "id": "book-058",
+    "originalTitle": "피그말리온",
+    "canonicalTitle": "피그말리온",
+    "confirmed": true,
+    "displayTitle": "피그말리온",
+    "proof": "네이버 시리즈 웹툰 개정판 표지 원본에 인쇄된 작품명이 ‘피그말리온’.",
+    "aliases": [
+      "피그말리온"
+    ]
+  },
+  {
+    "id": "book-059",
+    "originalTitle": "빙의한소설의분위기가위기",
+    "canonicalTitle": "빙의한 소설의 분위기가 위기",
+    "confirmed": true,
+    "displayTitle": "빙의한 소설의 분위기가 위기",
+    "proof": "리디 공식 웹툰 페이지 title과 og 메타데이터가 ‘빙의한 소설의 분위기가 위기’.",
+    "aliases": [
+      "빙의한소설의분위기가위기",
+      "빙의한 소설의 분위기가 위기"
+    ]
+  },
+  {
+    "id": "book-060",
+    "originalTitle": "오컬트로맨틱코미디!",
+    "canonicalTitle": "오컬트 로맨틱 코미디!",
+    "confirmed": true,
+    "displayTitle": "오컬트 로맨틱 코미디!",
+    "proof": "공식 Tapas 웹툰 작품 소개의 Original Title 표기가 ‘오컬트 로맨틱 코미디!’이며 영어 본제는 Occult Romantic Comedy!.",
+    "aliases": [
+      "오컬트로맨틱코미디!",
+      "오컬트 로맨틱 코미디!",
+      "Occult Romantic Comedy!"
+    ]
+  },
+  {
+    "id": "book-061",
+    "originalTitle": "피자배달부와 골드팰리스",
+    "canonicalTitle": "피자배달부와 골드팰리스",
+    "confirmed": true,
+    "displayTitle": "피자배달부와 골드팰리스",
+    "proof": "리디 공식 웹툰 개정판 페이지 제목이 ‘[개정판] 피자배달부와 골드팰리스’; 판본 접두어를 제외한 본제 그대로.",
+    "aliases": [
+      "피자배달부와 골드팰리스"
+    ]
+  },
+  {
+    "id": "book-062",
+    "originalTitle": "여름하늘소낙비",
+    "canonicalTitle": "여름 하늘 소낙비",
+    "confirmed": true,
+    "displayTitle": "여름 하늘 소낙비",
+    "proof": "공식 레진 작품 페이지 제목의 본제가 ‘여름 하늘 소낙비’; 웹툰가이드 등록 제목과도 일치.",
+    "aliases": [
+      "여름하늘소낙비",
+      "여름 하늘 소낙비"
+    ]
+  },
+  {
+    "id": "book-063",
+    "originalTitle": "녹색전상",
+    "canonicalTitle": "녹색전상",
+    "confirmed": true,
+    "displayTitle": "녹색전상",
+    "proof": "공식 리디 웹툰 작품명과 웹툰 단행본 1권 앞표지 인쇄 본제가 모두 ‘녹색전상’.",
+    "aliases": [
+      "녹색전상"
+    ]
+  },
+  {
+    "id": "book-064",
+    "originalTitle": "패션",
+    "canonicalTitle": "패션(PASSION)",
+    "confirmed": true,
+    "displayTitle": "패션",
+    "proof": "리디 공식 웹툰 페이지 title의 본제가 ‘패션(PASSION)’. 같은 웹툰 시즌1 표지의 PASSION 표기도 대조.",
+    "aliases": [
+      "패션",
+      "패션(PASSION)",
+      "PASSION"
+    ]
+  },
+  {
+    "id": "book-065",
+    "originalTitle": "뿌리없는나무",
+    "canonicalTitle": "뿌리 없는 나무",
+    "confirmed": true,
+    "displayTitle": "뿌리 없는 나무",
+    "proof": "확보했던 웹툰가이드 작품 메타데이터 제목이 ‘뿌리 없는 나무’; 동일 웹툰을 설명하는 위키 문서명도 일치. 임의 문법 교정이 아닌 등록 제목 대조.",
+    "aliases": [
+      "뿌리없는나무",
+      "뿌리 없는 나무"
+    ]
+  },
+  {
+    "id": "book-066",
+    "originalTitle": "엔네아드",
+    "canonicalTitle": "엔네아드(ENNEAD)",
+    "confirmed": true,
+    "displayTitle": "엔네아드",
+    "proof": "미스터블루 공식 웹툰 페이지 title 본제가 ‘엔네아드(ENNEAD)’. 리디는 ‘엔네아드 (ENNEAD)’로 영문을 병기하므로 대안 표기도 별칭으로 보존.",
+    "aliases": [
+      "엔네아드",
+      "엔네아드(ENNEAD)",
+      "엔네아드 (ENNEAD)",
+      "ENNEAD"
+    ]
+  },
+  {
+    "id": "book-067",
+    "originalTitle": "플라시보",
+    "canonicalTitle": "플라시보",
+    "confirmed": true,
+    "displayTitle": "플라시보",
+    "proof": "레진 공식 공개 웹툰 개정판 페이지 title이 ‘플라시보 [개정판]’; 판본 접미어를 제외한 본제.",
+    "aliases": [
+      "플라시보"
+    ]
+  },
+  {
+    "id": "book-068",
+    "originalTitle": "개나리가 떨어진 길",
+    "canonicalTitle": "개나리가 떨어진 길",
+    "confirmed": true,
+    "displayTitle": "개나리가 떨어진 길",
+    "proof": "레진 공식 작품 페이지 제목과 확보한 웹툰가이드 작품 메타데이터의 제목이 모두 ‘개나리가 떨어진 길’.",
+    "aliases": [
+      "개나리가 떨어진 길"
+    ]
+  },
+  {
+    "id": "book-069",
+    "originalTitle": "일간알바",
+    "canonicalTitle": "일간알바",
+    "confirmed": true,
+    "displayTitle": "일간알바",
+    "proof": "리디 공식 웹툰 개정판 페이지 제목이 ‘[개정판] 일간알바’. ‘일간 알바’로 띄지 않는 실제 등록 표기를 유지.",
+    "aliases": [
+      "일간알바"
+    ]
+  },
+  {
+    "id": "book-070",
+    "originalTitle": "우애깊은형제들",
+    "canonicalTitle": null,
+    "proposedCanonicalTitle": "우애 깊은 형제",
+    "confirmed": false,
+    "displayTitle": "우애깊은형제들",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"미스터블루 및 크랙엔터테인먼트의 공개 색인 메타데이터 + 꼬냥 작가의 공개 런칭/에필로그 공지\", \"anthologyTitle\": \"[BL 단편선] 금기해방구역\", \"anthologyRecordId\": \"wt_000081151\", \"creator\": \"꼬냥\", \"candidateCanonicalTitle\": \"우애 깊은 형제\", \"facts\": \"공식 플랫폼과 제작사 자료는 금기해방구역이 웹툰 단편선이고 꼬냥이 참여 작가임을 확인함. 꼬냥의 공개 런칭 공지와 에필로그 공지에는 수록 단편 제목이 단수형 우애 깊은 형제로 기재됨. 복수형 우애 깊은 형제들이 공식 제목이라는 근거는 찾지 못함.\", \"sourceQualityLimit\": \"단편 제목 자체의 작가 공지는 검색 색인을 통해 소셜 미러에서 확인했으며, 공식 플랫폼 상세 문서는 성인 로그인 페이지로 이동해 더 진행하지 않음. 원래 메모가 이 작품을 뜻하는지는 확정하지 않음.\"}",
+    "aliases": [
+      "우애깊은형제들",
+      "우애 깊은 형제"
+    ]
+  },
+  {
+    "id": "book-071",
+    "originalTitle": "탑 알바입니다",
+    "canonicalTitle": "탑알바입니다",
+    "confirmed": true,
+    "displayTitle": "탑알바입니다",
+    "proof": "공식 제작사 CRACKENT 포트폴리오의 구조화 작품 title 값이 ‘탑알바입니다’, authors 값은 지미. 제목 인쇄된 공식 표지도 함께 확보.",
+    "aliases": [
+      "탑 알바입니다",
+      "탑알바입니다"
+    ]
+  },
+  {
+    "id": "book-072",
+    "originalTitle": "쌍방울뎐? 히기에이아?",
+    "canonicalTitle": "쌍방울뎐",
+    "confirmed": true,
+    "displayTitle": "쌍방울뎐",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"미스터블루 공식 공개 검색 색인 메타데이터 및 웹툰가이드의 수록작 상품 공지\", \"sourceDocumentId\": \"wt_000059831\", \"fullOfficialTitle\": \"[성인 BL 단편선] 쌍방울뎐\", \"format\": \"여러 작가의 웹툰 단편을 묶은 단편선\", \"facts\": \"공식 플랫폼 작품명과 웹툰 레코드를 확인함. 관련 수록작 공지는 2023년12월~2024년1월 단편선으로 판매한 후 2024년2월 별도 서비스했음을 확인함. 공식 검색 색인에는 현재 원 단편선의 서비스 종료 안내가 표시됨. 히기에이아는 다른 단편선/작가/출판사 레코드의 별도 작품임.\"}",
+    "aliases": [
+      "쌍방울뎐?"
+    ]
+  },
+  {
+    "id": "book-073",
+    "originalTitle": "자두사탕러브",
+    "canonicalTitle": "자두사탕러브",
+    "confirmed": true,
+    "displayTitle": "자두사탕러브",
+    "proof": "미스터블루 공식 웹툰 페이지 title과 레진 공식 작품 제목이 모두 ‘자두사탕러브’.",
+    "aliases": [
+      "자두사탕러브"
+    ]
+  },
+  {
+    "id": "book-074",
+    "originalTitle": "시멘틱에러",
+    "canonicalTitle": "시맨틱 에러",
+    "confirmed": true,
+    "displayTitle": "시맨틱 에러",
+    "proof": "리디 공식 웹툰 페이지 title이 ‘[개정판] 시맨틱 에러’. 실제 웹툰 표지의 한글 제목도 ‘시맨틱 에러’로 대조.",
+    "aliases": [
+      "시멘틱에러",
+      "시맨틱 에러",
+      "시맨틱에러",
+      "Semantic Error"
+    ]
+  },
+  {
+    "id": "book-075",
+    "originalTitle": "시나브로",
+    "canonicalTitle": "시나브로",
+    "confirmed": true,
+    "displayTitle": "시나브로",
+    "proof": "리디 공식 웹툰 페이지 title과 원본 웹툰 표지 인쇄 제목이 모두 ‘시나브로’.",
+    "aliases": [
+      "시나브로"
+    ]
+  },
+  {
+    "id": "book-076",
+    "originalTitle": "데드맨스위치",
+    "canonicalTitle": "데드맨 스위치",
+    "confirmed": true,
+    "displayTitle": "데드맨 스위치",
+    "proof": "리디 공식 작품 페이지 title 본제가 ‘데드맨 스위치’; 공식 제작사 투유드림의 웹툰 오픈 공지에서도 같은 띄어쓰기 사용.",
+    "aliases": [
+      "데드맨스위치",
+      "데드맨 스위치",
+      "Dead Man Switch"
+    ]
+  },
+  {
+    "id": "book-077",
+    "originalTitle": "고추실종사건",
+    "canonicalTitle": "고추실종사건",
+    "confirmed": true,
+    "displayTitle": "고추실종사건",
+    "proof": "웹툰가이드 등록 작품명이 ‘고추실종사건’. 레진 공식 영문 소개판 Lust and Found의 작가 Muhandae를 무한대와 대조하여 동일 웹툰임을 확인.",
+    "aliases": [
+      "고추실종사건",
+      "Lust and Found"
+    ]
+  },
+  {
+    "id": "book-078",
+    "originalTitle": "마왕님의이중생활",
+    "canonicalTitle": "마왕님의 이중생활",
+    "confirmed": true,
+    "displayTitle": "마왕님의 이중생활",
+    "proof": "공식 출판사 엠스토리허브 웹툰 작품소개 제목이 ‘마왕님의 이중생활’; 공식 리디 웹툰 제목 및 정권 그림/아노르이실 원작 표기와 일치.",
+    "aliases": [
+      "마왕님의이중생활",
+      "마왕님의 이중생활"
+    ]
+  },
+  {
+    "id": "book-079",
+    "originalTitle": "주의 평화",
+    "canonicalTitle": "주의 평화",
+    "confirmed": true,
+    "displayTitle": "주의 평화",
+    "proof": "확보한 웹툰가이드 등록 작품명과 공식 재이미샵 단행본 출간 공지의 본제 표기가 ‘주의 평화’로 일치.",
+    "aliases": [
+      "주의 평화"
+    ]
+  },
+  {
+    "id": "book-080",
+    "originalTitle": "체험xx의현장",
+    "canonicalTitle": "체험! XX의 현장",
+    "confirmed": true,
+    "displayTitle": "체험! XX의 현장",
+    "proof": "레진 공식 작가 목록·작품 안내에 인용된 웹툰 본제가 ‘체험! XX의 현장’. 확보한 실제 웹툰 표지의 제목과도 대조. [개정판]·[19세 완전판]은 판본 표기여서 본제에서 제외.",
+    "aliases": [
+      "체험xx의현장",
+      "체험! XX의 현장",
+      "체험 XX의 현장"
+    ]
+  },
+  {
+    "id": "book-081",
+    "originalTitle": "악역 나 못하겠어",
+    "canonicalTitle": "악역, 나 못 하겠어",
+    "confirmed": true,
+    "displayTitle": "악역, 나 못 하겠어",
+    "proof": "공식 리디 웹툰 페이지 title과 한국만화영상진흥원 만화규장각 작품명이 모두 ‘악역, 나 못 하겠어’. 확인되지 않은 느낌표는 추가하지 않음.",
+    "aliases": [
+      "악역 나 못하겠어",
+      "악역, 나 못 하겠어",
+      "악역, 나 못하겠어"
+    ]
+  },
+  {
+    "id": "book-082",
+    "originalTitle": "등처먹는 연애",
+    "canonicalTitle": "등쳐먹는 연애",
+    "confirmed": true,
+    "displayTitle": "등쳐먹는 연애",
+    "proof": "봄툰 공식 공개 신작 소개(멩곰)의 작품명 등쳐먹는 연애 및 공개 웹툰 메타데이터를 대조. 영문 공식 작가 목록의 Scammed and Rammed와도 같은 작가·인물임을 확인.",
+    "aliases": [
+      "등처먹는 연애",
+      "등쳐먹는 연애"
+    ]
+  },
+  {
+    "id": "book-083",
+    "originalTitle": "풀북",
+    "canonicalTitle": "풀북",
+    "confirmed": true,
+    "displayTitle": "풀북",
+    "proof": "레진코믹스 공식 한국어 작품 메타데이터: 풀북 - 케케 - 웹툰. 공개 영문 Introduction의 Full Book / Keke와 같은 작품.",
+    "aliases": [
+      "풀북",
+      "풀북?"
+    ]
+  },
+  {
+    "id": "book-084",
+    "originalTitle": "소꿉친구와 감금당했다",
+    "canonicalTitle": "소꿉친구와 감금당했다",
+    "confirmed": true,
+    "displayTitle": "소꿉친구와 감금당했다",
+    "proof": "투유드림 공식 제작사 웹툰 소개의 og:title: 소꿉친구와 감금당했다 - 웹툰 | 투유드림. 레진 공식 공개 작품명도 동일.",
+    "aliases": [
+      "소꿉친구와 감금당했다"
+    ]
+  },
+  {
+    "id": "book-085",
+    "originalTitle": "그래서 누가 깔린건데",
+    "canonicalTitle": "그래서 누가 깔린건데?",
+    "confirmed": true,
+    "displayTitle": "그래서 누가 깔린건데?",
+    "proof": "봄툰 공식 공개 신작 소개(이현) 및 레진/봄툰 작품 메타데이터의 등록 제목은 그래서 누가 깔린건데?이다. 물음표는 원제 일부이며 깔린건데는 등록 표기를 유지.",
+    "aliases": [
+      "그래서 누가 깔린건데",
+      "그래서 누가 깔린건데?"
+    ]
+  },
+  {
+    "id": "book-086",
+    "originalTitle": "집사랑",
+    "canonicalTitle": "집사랑",
+    "confirmed": true,
+    "displayTitle": "집사랑",
+    "proof": "캐시한 레진코믹스 공식 작품 페이지 og:title: 집사랑 - 김첨지 - 웹툰 - 레진코믹스.",
+    "aliases": [
+      "집사랑"
+    ]
+  },
+  {
+    "id": "book-087",
+    "originalTitle": "스미르나앤카프리",
+    "canonicalTitle": "스미르나 앤 카프리",
+    "confirmed": true,
+    "displayTitle": "스미르나 앤 카프리",
+    "proof": "레진코믹스·봄툰 공식 작품명: 스미르나 앤 카프리 / 오늘만 사는 형제. 공개 영문 Introduction도 동일 작가의 Smyrna and Capri로 확인.",
+    "aliases": [
+      "스미르나앤카프리",
+      "스미르나 앤 카프리"
+    ]
+  },
+  {
+    "id": "book-088",
+    "originalTitle": "피보다 진한 가이드",
+    "canonicalTitle": "피보다 진한 가이드",
+    "confirmed": true,
+    "displayTitle": "피보다 진한 가이드",
+    "proof": "레진코믹스·봄툰 공식 작품명: 피보다 진한 가이드 / 비천. 작가별 해외 연재 목록에서 Bloodbound가 같은 웹툰임을 대조.",
+    "aliases": [
+      "피보다 진한 가이드"
+    ]
+  },
+  {
+    "id": "book-089",
+    "originalTitle": "골드콤플렉스",
+    "canonicalTitle": null,
+    "proposedCanonicalTitle": "골든 콤플렉스",
+    "confirmed": false,
+    "displayTitle": "골드콤플렉스",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"레진코믹스 공식 공개 검색 색인 및 웹툰가이드 웹툰 레코드\", \"sourceDocumentIds\": [\"goldencomplex\", \"content-info2051831\"], \"creator\": \"김대천\", \"canonicalWorkTitle\": \"골든 콤플렉스\", \"facts\": \"김대천 작가의 골든 콤플렉스라는 웹툰이 실제로 존재함을 공식 제목과 웹툰 분류로 확인함. 입력의 골드콤플렉스라는 정확한 제목은 공신력 있는 웹툰 자료에서 찾지 못함.\", \"matchLimitation\": \"골드와 골든의 오기 가능성은 높지만 공식 별칭 또는 사용자 동일 작품 확인이 없어 유력 후보로만 제시함.\"}",
+    "aliases": [
+      "골드콤플렉스",
+      "골든 콤플렉스"
+    ]
+  },
+  {
+    "id": "book-090",
+    "originalTitle": "오싹한베이비",
+    "canonicalTitle": "오싹한 베이비",
+    "confirmed": true,
+    "displayTitle": "오싹한 베이비",
+    "proof": "캐시한 리디 웹툰 공식 작품 페이지 og:title: 오싹한 베이비 - 리디. 웹소설판과 구분하여 웹툰 ID의 등록 제목을 대조.",
+    "aliases": [
+      "오싹한베이비",
+      "오싹한 베이비"
+    ]
+  },
+  {
+    "id": "book-091",
+    "originalTitle": "위험한 편의점",
+    "canonicalTitle": "위험한 편의점",
+    "confirmed": true,
+    "displayTitle": "위험한 편의점",
+    "proof": "캐시한 리디 BL 웹툰 공식 작품 페이지 og:title: 위험한 편의점 - 리디.",
+    "aliases": [
+      "위험한 편의점"
+    ]
+  },
+  {
+    "id": "book-092",
+    "originalTitle": "킬링스토킹",
+    "canonicalTitle": "킬링 스토킹",
+    "confirmed": true,
+    "displayTitle": "킬링 스토킹",
+    "proof": "레진코믹스 한국어 공식 등록 제목은 킬링 스토킹 / 쿠기. 영문 공개 Introduction의 Killing Stalking / koogi와 같은 작품. 원문 끝 물음표는 읽기 기록의 불확실성 표기이며 제목 일부가 아님.",
+    "aliases": [
+      "킬링스토킹",
+      "킬링 스토킹",
+      "킬링스토킹?"
+    ]
+  },
+  {
+    "id": "book-093",
+    "originalTitle": "귀태",
+    "canonicalTitle": "귀태",
+    "confirmed": true,
+    "displayTitle": "귀태",
+    "proof": "봄툰 공식 작품명 귀태 / 펭귄 확인. 레진 공식 일반판 메타데이터 귀태 [개정판]은 같은 웹툰의 판본 표기이므로 본제는 귀태.",
+    "aliases": [
+      "귀태"
+    ]
+  },
+  {
+    "id": "book-094",
+    "originalTitle": "부서진 소년",
+    "canonicalTitle": "부서진 소년",
+    "confirmed": true,
+    "displayTitle": "부서진 소년",
+    "proof": "캐시한 리디 BL 웹툰 공식 작품 페이지 og:title: 부서진 소년 - 리디. 도야 그림·리을 원작의 웹툰판을 대조했으며 동명 소설판을 별도로 구분.",
+    "aliases": [
+      "부서진 소년"
+    ]
+  },
+  {
+    "id": "book-095",
+    "originalTitle": "스윗슈가캔디맨",
+    "canonicalTitle": "스윗 슈가 캔디맨",
+    "confirmed": true,
+    "displayTitle": "스윗 슈가 캔디맨",
+    "proof": "크랙엔터테인먼트 공식 WEBTOONS 목록의 제목 스윗 슈가 캔디맨, 글 KINOKO·그림 이하나·원작 아르카나를 확인. 리디 웹툰 작품 등록 제목과 동일. 소설판 표지와 구분.",
+    "aliases": [
+      "스윗슈가캔디맨",
+      "스윗 슈가 캔디맨",
+      "스윗슈가캔디맨?"
+    ]
+  },
+  {
+    "id": "book-096",
+    "originalTitle": "러브레미디",
+    "canonicalTitle": "러브레미디",
+    "confirmed": true,
+    "displayTitle": "러브레미디",
+    "proof": "레진코믹스 공식 한국어 작품/작가 목록 제목은 러브레미디 / 찜. 공식 등록 표기에 띄어쓰기가 없으므로 러브 레미디로 임의 교정하지 않음. 공개 영문 Love Remedy(Introduction) / JJIM도 대조.",
+    "aliases": [
+      "러브레미디"
+    ]
+  },
+  {
+    "id": "book-097",
+    "originalTitle": "삼팔",
+    "canonicalTitle": "삼팔",
+    "confirmed": true,
+    "displayTitle": "삼팔",
+    "proof": "캐시한 리디 BL 웹툰 공식 페이지 og:title: 삼팔 - 리디. 탄트 글·그림, 구월 원작의 웹툰판으로 동명 작가·소설과 구분.",
+    "aliases": [
+      "삼팔"
+    ]
+  },
+  {
+    "id": "book-098",
+    "originalTitle": "너무 가까운 이웃",
+    "canonicalTitle": "너무 가까운 이웃",
+    "confirmed": true,
+    "displayTitle": "너무 가까운 이웃",
+    "proof": "레진코믹스 공식 문꽈 작가 목록에 너무 가까운 이웃으로 등록. 같은 페이지의 실제 작품 데이터 alias next_door와 대조.",
+    "aliases": [
+      "너무 가까운 이웃"
+    ]
+  },
+  {
+    "id": "book-099",
+    "originalTitle": "Mr.A’s Farm",
+    "canonicalTitle": "Mr.A's Farm",
+    "confirmed": true,
+    "displayTitle": "Mr.A's Farm",
+    "proof": "다른 검토 에이전트가 캐시한 공식 공개 Introduction 페이지 og:title: Mr.A's Farm (Introduction) - NACHIOBOY - Webtoons - Lezhin Comics. 공식 표기에 따라 A 앞 공백은 추가하지 않고 ASCII apostrophe를 유지.",
+    "aliases": [
+      "Mr.A’s Farm",
+      "Mr.A's Farm"
+    ]
+  },
+  {
+    "id": "book-100",
+    "originalTitle": "칠섹팔섹",
+    "canonicalTitle": "칠섹팔섹",
+    "confirmed": true,
+    "displayTitle": "칠섹팔섹",
+    "proof": "레진코믹스 공식 한국어 작품 등록 제목 칠섹팔섹 / 뛰뛰빵빵·수림·스토리작. 영문 공식 Sulim 작가 목록의 7 Sexy Days With 8 Sexy Men과 동일 웹툰으로 대조.",
+    "aliases": [
+      "칠섹팔섹"
+    ]
+  },
+  {
+    "id": "book-101",
+    "originalTitle": "최애가 소꿉친구라 덕질 난이도 최악",
+    "canonicalTitle": "최애가 소꿉친구라 덕질 난이도 최악",
+    "confirmed": true,
+    "displayTitle": "최애가 소꿉친구라 덕질 난이도 최악",
+    "proof": "캐시한 미스터블루 공식 모바일 웹툰 페이지 og:title: 최애가 소꿉친구라 덕질 난이도 최악 - 웹툰 - 미스터블루.",
+    "aliases": [
+      "최애가 소꿉친구라 덕질 난이도 최악"
+    ]
+  },
+  {
+    "id": "book-102",
+    "originalTitle": "호랑이생일떡",
+    "canonicalTitle": "호랑이 생일 떡",
+    "confirmed": true,
+    "displayTitle": "호랑이 생일 떡",
+    "proof": "리디 공식 BL 웹툰 등록 제목 호랑이 생일 떡, 이아루 글·그림, 비욘드 출판으로 대조. 호랑이/생일/떡 사이의 공식 띄어쓰기 유지.",
+    "aliases": [
+      "호랑이생일떡",
+      "호랑이 생일 떡"
+    ]
+  },
+  {
+    "id": "book-103",
+    "originalTitle": "엔젤버디",
+    "canonicalTitle": "엔젤 버디",
+    "confirmed": true,
+    "displayTitle": "엔젤 버디",
+    "proof": "카카오페이지 공식 15세 웹툰 작품 정보의 등록 제목 엔젤 버디, 글 MasterGin·그림 청년. 리디의 엔젤 버디(외전증보판)는 같은 작품의 별도 판본 표기로 대조.",
+    "aliases": [
+      "엔젤버디",
+      "엔젤 버디"
+    ]
+  },
+  {
+    "id": "book-104",
+    "originalTitle": "하사님 비누좀주워주시겠습니까",
+    "canonicalTitle": "하사님, 비누 주워주시겠습니까?",
+    "confirmed": true,
+    "displayTitle": "하사님, 비누 주워주시겠습니까?",
+    "proof": "봄툰 공식 작품 메타데이터: 하사님, 비누 주워주시겠습니까? / 야히. 쉼표와 끝 물음표를 유지하며 원문 기록의 좀은 공식 작품명에 없음.",
+    "aliases": [
+      "하사님 비누좀주워주시겠습니까",
+      "하사님, 비누 주워주시겠습니까?"
+    ]
+  },
+  {
+    "id": "book-105",
+    "originalTitle": "농담이진담된다",
+    "canonicalTitle": "농담이 진담된다",
+    "confirmed": true,
+    "displayTitle": "농담이 진담된다",
+    "proof": "캐시한 미스터블루 공식 모바일 웹툰 페이지 og:title: 농담이 진담된다 - 웹툰 - 미스터블루. 네이버 시리즈 공식 농담이 진담된다 [BL]과도 대조.",
+    "aliases": [
+      "농담이진담된다",
+      "농담이 진담된다"
+    ]
+  },
+  {
+    "id": "book-106",
+    "originalTitle": "문제적 선도활동",
+    "canonicalTitle": "문제적 선도활동",
+    "confirmed": true,
+    "displayTitle": "문제적 선도활동",
+    "proof": "봄툰 공식 작품 페이지 og:title: 문제적 선도활동 - 랍 - 웹툰 - 봄툰. 작가 공식 링크트리의 영문 Problematic Student Patrol과 같은 작품으로 대조.",
+    "aliases": [
+      "문제적 선도활동"
+    ]
+  },
+  {
+    "id": "book-107",
+    "originalTitle": "설공찬전",
+    "canonicalTitle": "설공찬전",
+    "confirmed": true,
+    "displayTitle": "설공찬전",
+    "proof": "카카오웹툰 공식 작품 제목 설공찬전 및 리디 BL 웹툰 공식 제목 설공찬전으로 대조. YSE 작품 확인.",
+    "aliases": [
+      "설공찬전"
+    ]
+  },
+  {
+    "id": "book-108",
+    "originalTitle": "쌍방울뎐? 히기에이아?",
+    "canonicalTitle": "히기에이아",
+    "confirmed": true,
+    "displayTitle": "히기에이아",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"리디/레진 공식 공개 검색 색인 메타데이터 및 웹툰가이드 웹툰 레코드\", \"creator\": \"캐정\", \"publisher\": \"비욘드\", \"sourceDocumentIds\": [\"5445000001\", \"content-info2642527\"], \"format\": \"2023 비욘드 단편선 작품,5화 완결\", \"facts\": \"공식 메타데이터가 BL 웹툰으로 분류하고 캐정 글/그림,비욘드 출판,2023년12월 출간을 명시함. 쌍방울뎐과 동일 제목 또는 동일 작품이라는 근거가 없으며 사용자도 별도 작품임을 확인함.\"}",
+    "aliases": [
+      "히기에이아?"
+    ]
+  }
+]

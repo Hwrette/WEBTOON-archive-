@@ -3,168 +3,154 @@
     "id": "book-012",
     "title": "광란열차",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
-  },
-  {
-    "id": "book-013",
-    "title": "2020",
-    "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
-  },
-  {
-    "id": "book-017",
-    "title": "강아지는 건드리지마세요",
-    "status": "title-edition",
-    "reason": "정확한 제목·웹툰판 확인 필요"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-018",
     "title": "남주와 침대에서 뒹굴었다",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-022",
     "title": "방 건너 방",
-    "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
-  },
-  {
-    "id": "book-023",
-    "title": "아기 삵을 낳아줘",
-    "status": "title-edition",
-    "reason": "정확한 제목·웹툰판 확인 필요"
+    "status": "cover-verification",
+    "reason": "새 공개 이미지도 확인했지만 가로 그림·홍보 자료여서 실제 정식 표지로 대조하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-030",
-    "title": "바할의 짐승은 멋익감을 놓치지 않는다",
+    "title": "바할의 짐승은 먹잇감을 놓치지 않는다",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-034",
-    "title": "진비서감금일지",
+    "title": "진비서 감금일지",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-035",
-    "title": "비누줍지마세요",
+    "title": "비누 줍지 마세요",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-055",
-    "title": "소꿉친구의 가이드가되었다",
+    "title": "소꿉친구의 가이드가 되었다",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-070",
     "title": "우애깊은형제들",
-    "status": "title-edition",
-    "reason": "정확한 제목·웹툰판 확인 필요"
-  },
-  {
-    "id": "book-071",
-    "title": "탑 알바입니다",
-    "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "status": "title-match",
+    "reason": "정식 제목 후보는 있으나 원문과 같은 작품인지 확인이 필요해요.",
+    "reviewed": true
   },
   {
     "id": "book-072",
-    "title": "쌍방울뎐? 히기에이아",
-    "status": "title-edition",
-    "reason": "정확한 제목·웹툰판 확인 필요"
+    "title": "쌍방울뎐",
+    "status": "public-file",
+    "reason": "별도 작품인 쌍방울뎐으로 확인했지만, 서비스 종료 기록이 있어 공개 표지 파일 대조가 남아 있어요.",
+    "reviewed": true
   },
   {
     "id": "book-077",
     "title": "고추실종사건",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-078",
-    "title": "마왕님의이중생활",
+    "title": "마왕님의 이중생활",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-083",
     "title": "풀북",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-084",
     "title": "소꿉친구와 감금당했다",
-    "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "status": "cover-verification",
+    "reason": "새 공개 이미지도 확인했지만 가로 그림·홍보 자료여서 실제 정식 표지로 대조하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-085",
-    "title": "그래서 누가 깔린건데",
+    "title": "그래서 누가 깔린건데?",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-087",
-    "title": "스미르나앤카프리",
+    "title": "스미르나 앤 카프리",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-088",
     "title": "피보다 진한 가이드",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-089",
     "title": "골드콤플렉스",
-    "status": "title-edition",
-    "reason": "정확한 제목·웹툰판 확인 필요"
+    "status": "title-match",
+    "reason": "정식 제목 후보는 있으나 원문과 같은 작품인지 확인이 필요해요.",
+    "reviewed": true
   },
   {
     "id": "book-094",
     "title": "부서진 소년",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-095",
-    "title": "스윗슈가캔디맨",
+    "title": "스윗 슈가 캔디맨",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
-  },
-  {
-    "id": "book-096",
-    "title": "러브레미디",
-    "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-097",
     "title": "삼팔",
     "status": "public-file",
-    "reason": "공개 이미지 파일 취득·대조 필요"
-  },
-  {
-    "id": "book-098",
-    "title": "너무 가까운 이웃",
-    "status": "public-file",
-    "reason": "공개 이미지 파일 취득·대조 필요"
+    "reason": "웹툰판은 확인했지만 공개된 일반 표지 파일을 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-099",
-    "title": "Mr.A’s Farm",
-    "status": "public-file",
-    "reason": "공개 이미지 파일 취득·대조 필요"
+    "title": "Mr.A's Farm",
+    "status": "candidate-content",
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   },
   {
     "id": "book-100",
     "title": "칠섹팔섹",
     "status": "candidate-content",
-    "reason": "검토한 후보 이미지의 내용으로 보류; 일반적인 대체 표지 미확보"
+    "reason": "일반판·해외 소개판·단행본 등 새 경로도 검토했지만 이번 후보 이미지의 내용으로 보류했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
+    "reviewed": true
   }
 ]

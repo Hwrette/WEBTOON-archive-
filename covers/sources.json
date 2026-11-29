@@ -85,8 +85,8 @@
   },
   {
     "id": "book-007",
-    "title": "꿈자리가 이상한데요",
-    "canonicalTitle": "꿈자리가 이상한데요",
+    "title": "꿈자리가 이상한데요?!",
+    "canonicalTitle": "꿈자리가 이상한데요?!",
     "url": "./covers/book-007.jpg",
     "source": "교보ebook · 웹툰 표지",
     "type": "webtoon",
@@ -95,7 +95,8 @@
     "height": 664,
     "revision": "9ec3955ec3b9",
     "format": "portrait",
-    "verification": "꿈자리가 이상한데요 · 웹툰 이미지; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지"
+    "verification": "꿈자리가 이상한데요 · 웹툰 이미지; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "originalTitle": "꿈자리가 이상한데요"
   },
   {
     "id": "book-008",
@@ -113,7 +114,7 @@
   },
   {
     "id": "book-009",
-    "title": "연애지상주의구역",
+    "title": "연애 지상주의 구역",
     "canonicalTitle": "연애 지상주의 구역",
     "url": "./covers/book-009.jpg",
     "source": "리디 · 웹툰 표지",
@@ -123,12 +124,13 @@
     "height": 679,
     "revision": "5b2e0d379eb2",
     "format": "portrait",
-    "verification": "연애 지상주의 구역; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)"
+    "verification": "연애 지상주의 구역; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "originalTitle": "연애지상주의구역"
   },
   {
     "id": "book-010",
-    "title": "원룸조교님",
-    "canonicalTitle": "원룸조교님",
+    "title": "원룸 조교님",
+    "canonicalTitle": "원룸 조교님",
     "url": "./covers/book-010.jpg",
     "source": "교보문고 · 원룸 조교님 웹툰 단행본1권 세로 표지",
     "type": "webtoon",
@@ -137,11 +139,12 @@
     "height": 1260,
     "revision": "7f33527216fd",
     "format": "portrait",
-    "verification": "지붕의 원룸 조교님 웹툰 단행본1권 ISBN9788966074693와 원본 제목/작가 대조. 900×1260 실제 세로 표지, 임의 크롭 없음. 직접 시각 검토한 일반 비성적 삽화."
+    "verification": "지붕의 원룸 조교님 웹툰 단행본1권 ISBN9788966074693와 원본 제목/작가 대조. 900×1260 실제 세로 표지, 임의 크롭 없음. 직접 시각 검토한 일반 비성적 삽화.",
+    "originalTitle": "원룸조교님"
   },
   {
     "id": "book-011",
-    "title": "시금치꽃다발",
+    "title": "시금치 꽃다발",
     "canonicalTitle": "시금치 꽃다발",
     "url": "./covers/book-011.jpg",
     "source": "예스24 · 시금치 꽃다발 웹툰 단행본 1권 세로 표지",
@@ -151,7 +154,22 @@
     "height": 1200,
     "revision": "88dffa6a3d41",
     "format": "portrait",
-    "verification": "예스24 상품149674179 설명이 봄툰 연재 BL웹툰 시금치 꽃다발 시즌1 단행본이라고 명시. 표지 전체가 포함된 실제 세로 파일, 임의 크롭 없음. 성적 묘사 없는 일반 그림 직접 시각 확인."
+    "verification": "예스24 상품149674179 설명이 봄툰 연재 BL웹툰 시금치 꽃다발 시즌1 단행본이라고 명시. 표지 전체가 포함된 실제 세로 파일, 임의 크롭 없음. 성적 묘사 없는 일반 그림 직접 시각 확인.",
+    "originalTitle": "시금치꽃다발"
+  },
+  {
+    "id": "book-013",
+    "title": "2020",
+    "canonicalTitle": "2020",
+    "url": "./covers/book-013.jpg",
+    "source": "레진 공식 · 2020 공개 Introduction판 웹툰 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/4670249793421312/images/tall.jpg?updated=1742888459616&width=720",
+    "width": 720,
+    "height": 960,
+    "verification": "공식 페이지 og:title이 2020 (Introduction) - Ryuha - Webtoons - Lezhin Comics. 현재 작품 메타데이터 isAdult:false, isRevised:true, 공개 페이지 contentMode:kid. 인물 두 명이 완전히 착의한 채 서 있는 일반적인 인물 표지로 시각 확인. 기존 성인판 표지 아님, 원본 전체 세로 파일, 임의 크롭 없음.",
+    "revision": "3f928c5110da",
+    "format": "portrait"
   },
   {
     "id": "book-014",
@@ -196,6 +214,20 @@
     "verification": "리디 공개 검색 결과에 BL 웹툰 분류/북구 그림/490 글/카르페XD 원작을 명시한 만화 시리즈. 웹소설 이미지 아님. Parent가 실제 이미지를 일반적인 착의 인물 그림으로 재검토 확인. 이미지 원본 비율 보존, 임의 크롭 없음."
   },
   {
+    "id": "book-017",
+    "title": "강아지는 건드리지 마라",
+    "canonicalTitle": "강아지는 건드리지 마라",
+    "url": "./covers/book-017.jpg",
+    "source": "투유드림 · 강아지는 건드리지 마라 공식 제작사 소개 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://www.toyoudream.com/upload/imsi/editor/336/editor/88ABD545B2_20240830111506.jpg",
+    "width": 860,
+    "height": 1161,
+    "verification": "공식 제작사 뉴스 tn_no350에 사용된 이미지. 제작사 work_no712의 웹툰 작품명과 그림 속 제목 및 악어스튜디오(일주,두햄)/마린코드 크레딧 일치. 직접 시각 검토: 옷을 입은 인물이 흰 강아지를 안은 일반 표지. 사용자 입력과의 동일성은 별도 미확정.",
+    "revision": "ef5a82ddd830",
+    "format": "portrait"
+  },
+  {
     "id": "book-019",
     "title": "좋아하는 강아지 있어?",
     "canonicalTitle": "좋아하는 강아지 있어?",
@@ -211,7 +243,7 @@
   },
   {
     "id": "book-020",
-    "title": "알파트라우마",
+    "title": "알파 트라우마",
     "canonicalTitle": "알파 트라우마",
     "url": "./covers/book-020.jpg",
     "source": "리디 · 웹툰 표지 · 일반판",
@@ -221,7 +253,8 @@
     "height": 696,
     "revision": "920e0c25ca30",
     "format": "portrait",
-    "verification": "알파 트라우마(개정판) - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)"
+    "verification": "알파 트라우마(개정판) - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "originalTitle": "알파트라우마"
   },
   {
     "id": "book-021",
@@ -236,6 +269,20 @@
     "revision": "1c95292f42ff",
     "format": "portrait",
     "verification": "작가 커의 웹툰가이드 공개 작품 목록에서 레진코믹스 수화 [제3회 세계만화공모전 수상작] 일치, content-info298431; 성적 묘사 없는 일반 표지 직접 시각 확인"
+  },
+  {
+    "id": "book-023",
+    "title": "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!",
+    "canonicalTitle": "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!",
+    "url": "./covers/book-023.webp",
+    "source": "봄툰 CDN · 웹툰 대표 이미지 (공개 작가 서지에서 발견)",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/BOMTOON_COM/co_thumbnail/babycat/1756034959818.webp",
+    "width": 315,
+    "height": 415,
+    "verification": "독립적인 공개 작가 서지 페이지에 원제 전체와 니나노 이름으로 임베드된 Bomtoon CDN 이미지. 공식 Bomtoon 공개 메타데이터의 babycat alias/원제/니나노/contentsType COMIC와 일치. 직접 시각 검토: 완전히 옷을 입은 두 인물의 비성적인 기념사진 형식 그림. 성인 제한 우회 또는 숨겨진 API 호출 없음.",
+    "revision": "afa00cfea6b5",
+    "format": "portrait"
   },
   {
     "id": "book-024",
@@ -267,7 +314,7 @@
   },
   {
     "id": "book-026",
-    "title": "내 쥐는 s급 각성자",
+    "title": "내 쥐는 S급 각성자",
     "canonicalTitle": "내 쥐는 S급 각성자",
     "url": "./covers/book-026.jpg",
     "source": "리디 · 웹툰 표지 · 일반판",
@@ -277,11 +324,12 @@
     "height": 679,
     "revision": "8fa27bfdbba3",
     "format": "portrait",
-    "verification": "내 쥐는 S급 각성자(일반판) - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)"
+    "verification": "내 쥐는 S급 각성자(일반판) - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "originalTitle": "내 쥐는 s급 각성자"
   },
   {
     "id": "book-027",
-    "title": "스테이지비하인드",
+    "title": "스테이지 비하인드",
     "canonicalTitle": "스테이지 비하인드",
     "url": "./covers/book-027.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",
@@ -291,7 +339,8 @@
     "height": 720,
     "revision": "5d4c3defa77b",
     "format": "square",
-    "verification": "웹툰가이드 content-info2860922 페이지 og:title이 [웹툰/만화] 스테이지 비하인드라고 명시한 김건수 웹툰. 웹소설 이미지 아님. Parent가 실제 이미지를 일반적인 착의 인물 그림으로 재검토 확인. 이미지 원본 비율 보존, 임의 크롭 없음."
+    "verification": "웹툰가이드 content-info2860922 페이지 og:title이 [웹툰/만화] 스테이지 비하인드라고 명시한 김건수 웹툰. 웹소설 이미지 아님. Parent가 실제 이미지를 일반적인 착의 인물 그림으로 재검토 확인. 이미지 원본 비율 보존, 임의 크롭 없음.",
+    "originalTitle": "스테이지비하인드"
   },
   {
     "id": "book-028",
@@ -323,8 +372,8 @@
   },
   {
     "id": "book-031",
-    "title": "망령이부르는저택",
-    "canonicalTitle": "망령이부르는저택",
+    "title": "망령이 부르는 저택",
+    "canonicalTitle": "망령이 부르는 저택",
     "url": "./covers/book-031.jpg",
     "source": "미스터블루 · 웹툰 세로 표지",
     "type": "webtoon",
@@ -333,7 +382,8 @@
     "height": 1024,
     "revision": "e8dd3acbd7df",
     "format": "portrait",
-    "verification": "공식 모바일 웹툰 detail/wt_000069987에 연결된 visual_w720 세로 원본. 기존174×174 정사각형 대신720×1024 세로 표지"
+    "verification": "공식 모바일 웹툰 detail/wt_000069987에 연결된 visual_w720 세로 원본. 기존174×174 정사각형 대신720×1024 세로 표지",
+    "originalTitle": "망령이부르는저택"
   },
   {
     "id": "book-032",
@@ -407,8 +457,8 @@
   },
   {
     "id": "book-039",
-    "title": "다이러브",
-    "canonicalTitle": "다이러브",
+    "title": "DIE LOVE(다이 러브)",
+    "canonicalTitle": "DIE LOVE(다이 러브)",
     "url": "./covers/book-039.jpg",
     "source": "리디 · 웹툰 공식 대표 표지",
     "type": "webtoon",
@@ -417,12 +467,13 @@
     "height": 696,
     "revision": "e0a8229da70b",
     "format": "portrait",
-    "verification": "리디 BL 웹툰 작품명 및 공개 og:image 대조. 파일을 직접 시각 확인"
+    "verification": "리디 BL 웹툰 작품명 및 공개 og:image 대조. 파일을 직접 시각 확인",
+    "originalTitle": "다이러브"
   },
   {
     "id": "book-040",
-    "title": "서버1위 힐러지만 힐은 못합니다",
-    "canonicalTitle": "서버1위 힐러지만 힐은 못합니다",
+    "title": "서버 1위 힐러지만 힐은 못합니다",
+    "canonicalTitle": "서버 1위 힐러지만 힐은 못합니다",
     "url": "./covers/book-040.jpg",
     "source": "리디 · 웹툰 공식 대표 표지",
     "type": "webtoon",
@@ -431,7 +482,8 @@
     "height": 696,
     "revision": "79464b115cc1",
     "format": "portrait",
-    "verification": "리디 BL 웹툰으로 분류된 작품 ID845043844 공개 cover 이미지. 기존 회차 이미지 교체"
+    "verification": "리디 BL 웹툰으로 분류된 작품 ID845043844 공개 cover 이미지. 기존 회차 이미지 교체",
+    "originalTitle": "서버1위 힐러지만 힐은 못합니다"
   },
   {
     "id": "book-041",
@@ -477,8 +529,8 @@
   },
   {
     "id": "book-044",
-    "title": "옆집 동생이 뱀파이어면 어떡하죠?",
-    "canonicalTitle": "옆집 동생이 뱀파이어면 어떡하죠?",
+    "title": "옆집 동생이 뱀파이어면 어떡하죠?!",
+    "canonicalTitle": "옆집 동생이 뱀파이어면 어떡하죠?!",
     "url": "./covers/book-044.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -487,7 +539,8 @@
     "height": 216,
     "revision": "31dfa5d1bdf3",
     "format": "portrait",
-    "verification": "웹툰가이드 웹툰/만화 카테고리 제목과 이미지 alt 대조"
+    "verification": "웹툰가이드 웹툰/만화 카테고리 제목과 이미지 alt 대조",
+    "originalTitle": "옆집 동생이 뱀파이어면 어떡하죠?"
   },
   {
     "id": "book-045",
@@ -505,8 +558,8 @@
   },
   {
     "id": "book-046",
-    "title": "창건너창",
-    "canonicalTitle": "창건너창",
+    "title": "창 너머 창",
+    "canonicalTitle": "창 너머 창",
     "url": "./covers/book-046.jpg",
     "source": "네이버 시리즈 · 웹툰 개정판 세로 표지",
     "type": "webtoon",
@@ -515,7 +568,8 @@
     "height": 1944,
     "revision": "4f2a5972ec82",
     "format": "portrait",
-    "verification": "네이버 시리즈 comic/detail.series productNo8051641의 창 너머 창 [개정판][BL] 실제 세로 표지. 작품명/글·그림 이아루 확인; 720×330 가로 배너 대신 원본 세로 표지 사용"
+    "verification": "네이버 시리즈 comic/detail.series productNo8051641의 창 너머 창 [개정판][BL] 실제 세로 표지. 작품명/글·그림 이아루 확인; 720×330 가로 배너 대신 원본 세로 표지 사용",
+    "originalTitle": "창건너창"
   },
   {
     "id": "book-047",
@@ -603,8 +657,8 @@
   },
   {
     "id": "book-053",
-    "title": "남의BL 만화",
-    "canonicalTitle": "남의BL 만화",
+    "title": "남의 BL 만화",
+    "canonicalTitle": "남의 BL 만화",
     "url": "./covers/book-053.jpg",
     "source": "리디 · 웹툰 공식 대표 표지",
     "type": "webtoon",
@@ -613,7 +667,8 @@
     "height": 678,
     "revision": "7814689ba0fc",
     "format": "portrait",
-    "verification": "기존 웹툰 ID120044082 /thumbnail 회차 그림을 공식 /cover 대표 표지로 교체"
+    "verification": "기존 웹툰 ID120044082 /thumbnail 회차 그림을 공식 /cover 대표 표지로 교체",
+    "originalTitle": "남의BL 만화"
   },
   {
     "id": "book-054",
@@ -645,8 +700,8 @@
   },
   {
     "id": "book-057",
-    "title": "비엘로 빌런탈출",
-    "canonicalTitle": "비엘로 빌런탈출",
+    "title": "비엘로 빌런 탈출",
+    "canonicalTitle": "비엘로 빌런 탈출",
     "url": "./covers/book-057.jpg",
     "source": "위습 · 웹툰 세로 포스터",
     "type": "webtoon",
@@ -655,7 +710,8 @@
     "height": 768,
     "revision": "baeffddb9cc5",
     "format": "portrait",
-    "verification": "위습의 비엘로 빌런 탈출 웹툰 페이지에서 표지 alt와 RK 작가명을 대조. 원본 384×768 세로 포스터를 편집 없이 다운로드했으며, 소설판·배너를 임의로 자른 이미지·UI 캡처가 아님. 성적 묘사가 없는 일반 인물 삽화."
+    "verification": "위습의 비엘로 빌런 탈출 웹툰 페이지에서 표지 alt와 RK 작가명을 대조. 원본 384×768 세로 포스터를 편집 없이 다운로드했으며, 소설판·배너를 임의로 자른 이미지·UI 캡처가 아님. 성적 묘사가 없는 일반 인물 삽화.",
+    "originalTitle": "비엘로 빌런탈출"
   },
   {
     "id": "book-058",
@@ -673,8 +729,8 @@
   },
   {
     "id": "book-059",
-    "title": "빙의한소설의분위기가위기",
-    "canonicalTitle": "빙의한소설의분위기가위기",
+    "title": "빙의한 소설의 분위기가 위기",
+    "canonicalTitle": "빙의한 소설의 분위기가 위기",
     "url": "./covers/book-059.jpg",
     "source": "리디 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -683,12 +739,13 @@
     "height": 694,
     "revision": "0b6288bb4f86",
     "format": "portrait",
-    "verification": "빙의한 소설의 분위기가 위기 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+    "verification": "빙의한 소설의 분위기가 위기 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화.",
+    "originalTitle": "빙의한소설의분위기가위기"
   },
   {
     "id": "book-060",
-    "title": "오컬트로맨틱코미디!",
-    "canonicalTitle": "오컬트로맨틱코미디!",
+    "title": "오컬트 로맨틱 코미디!",
+    "canonicalTitle": "오컬트 로맨틱 코미디!",
     "url": "./covers/book-060.jpg",
     "source": "Tapas · 공식 영문 웹툰 표지",
     "type": "webtoon",
@@ -697,7 +754,8 @@
     "height": 600,
     "revision": "8f3ba7fe4f32",
     "format": "portrait",
-    "verification": "공식 Tapas Web Comics의 시리즈 대표 이미지이며 원제 오컬트 로맨틱 코미디!와 창작자 일치. 소설판 아님. 육안 검토: 성적 행위·성적 부위가 없는 비성적 인물 삽화."
+    "verification": "공식 Tapas Web Comics의 시리즈 대표 이미지이며 원제 오컬트 로맨틱 코미디!와 창작자 일치. 소설판 아님. 육안 검토: 성적 행위·성적 부위가 없는 비성적 인물 삽화.",
+    "originalTitle": "오컬트로맨틱코미디!"
   },
   {
     "id": "book-061",
@@ -715,8 +773,8 @@
   },
   {
     "id": "book-062",
-    "title": "여름하늘소낙비",
-    "canonicalTitle": "여름하늘소낙비",
+    "title": "여름 하늘 소낙비",
+    "canonicalTitle": "여름 하늘 소낙비",
     "url": "./covers/book-062.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -725,7 +783,8 @@
     "height": 800,
     "revision": "e3cb210d0788",
     "format": "portrait",
-    "verification": "[웹툰/만화] 여름 하늘 소낙비 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+    "verification": "[웹툰/만화] 여름 하늘 소낙비 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화.",
+    "originalTitle": "여름하늘소낙비"
   },
   {
     "id": "book-063",
@@ -757,8 +816,8 @@
   },
   {
     "id": "book-065",
-    "title": "뿌리없는나무",
-    "canonicalTitle": "뿌리없는나무",
+    "title": "뿌리 없는 나무",
+    "canonicalTitle": "뿌리 없는 나무",
     "url": "./covers/book-065.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -767,7 +826,8 @@
     "height": 800,
     "revision": "d112a4c9075f",
     "format": "portrait",
-    "verification": "[웹툰/만화] 뿌리 없는 나무 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+    "verification": "[웹툰/만화] 뿌리 없는 나무 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화.",
+    "originalTitle": "뿌리없는나무"
   },
   {
     "id": "book-066",
@@ -826,6 +886,20 @@
     "verification": "[개정판] 일간알바 - BL 웹툰 - 리디에만 있는 독점 작품! - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
   },
   {
+    "id": "book-071",
+    "title": "탑알바입니다",
+    "canonicalTitle": "탑알바입니다",
+    "url": "./covers/book-071.png",
+    "source": "CRACKENT · 웹툰 공식 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://cdn.imweb.me/thumbnail/20250530/060f700cec7af.png",
+    "width": 890,
+    "height": 1334,
+    "verification": "공식 제작사 CRACKENT 포트폴리오 JSON title=탑알바입니다, authors=지미, platform=미스터블루 및 동일 작품 식별자로 웹툰판 대조. 890×1334 제목이 인쇄된 원본 세로 표지이며 캡처·배너 크롭·소설 표지가 아님. 부모가 원본을 직접 재검토하여 일반적인 착의 인물·음식 삽화로 수용; 성적 행위나 성적 부위 묘사 없음.",
+    "revision": "76069ec12894",
+    "format": "portrait"
+  },
+  {
     "id": "book-073",
     "title": "자두사탕러브",
     "canonicalTitle": "자두사탕러브",
@@ -841,8 +915,8 @@
   },
   {
     "id": "book-074",
-    "title": "시멘틱에러",
-    "canonicalTitle": "시멘틱에러",
+    "title": "시맨틱 에러",
+    "canonicalTitle": "시맨틱 에러",
     "url": "./covers/book-074.jpg",
     "source": "리디 · 웹툰 개정판 표지",
     "type": "webtoon",
@@ -851,7 +925,8 @@
     "height": 685,
     "revision": "c81e9635e17d",
     "format": "portrait",
-    "verification": "[개정판] 시맨틱 에러 - BL 웹툰 - 리디에만 있는 독점 작품! - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+    "verification": "[개정판] 시맨틱 에러 - BL 웹툰 - 리디에만 있는 독점 작품! - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화.",
+    "originalTitle": "시멘틱에러"
   },
   {
     "id": "book-075",
@@ -869,8 +944,8 @@
   },
   {
     "id": "book-076",
-    "title": "데드맨스위치",
-    "canonicalTitle": "데드맨스위치",
+    "title": "데드맨 스위치",
+    "canonicalTitle": "데드맨 스위치",
     "url": "./covers/book-076.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -879,7 +954,8 @@
     "height": 216,
     "revision": "37c4123da543",
     "format": "portrait",
-    "verification": "[웹툰/만화] 데드맨 스위치 [BL] -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+    "verification": "[웹툰/만화] 데드맨 스위치 [BL] -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화.",
+    "originalTitle": "데드맨스위치"
   },
   {
     "id": "book-079",
@@ -897,8 +973,8 @@
   },
   {
     "id": "book-080",
-    "title": "체험xx의현장",
-    "canonicalTitle": "체험xx의현장",
+    "title": "체험! XX의 현장",
+    "canonicalTitle": "체험! XX의 현장",
     "url": "./covers/book-080.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -907,12 +983,13 @@
     "height": 1030,
     "revision": "451c3c505c69",
     "format": "portrait",
-    "verification": "[웹툰/만화] 체험! XX의 현장 [19세 완전판] -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+    "verification": "[웹툰/만화] 체험! XX의 현장 [19세 완전판] -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화.",
+    "originalTitle": "체험xx의현장"
   },
   {
     "id": "book-081",
-    "title": "악역 나 못하겠어",
-    "canonicalTitle": "악역 나 못하겠어",
+    "title": "악역, 나 못 하겠어",
+    "canonicalTitle": "악역, 나 못 하겠어",
     "url": "./covers/book-081.jpg",
     "source": "리디 · 웹툰 대표 표지",
     "type": "webtoon",
@@ -921,12 +998,13 @@
     "height": 696,
     "revision": "abedd4aca6a2",
     "format": "portrait",
-    "verification": "악역, 나 못 하겠어 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+    "verification": "악역, 나 못 하겠어 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화.",
+    "originalTitle": "악역 나 못하겠어"
   },
   {
     "id": "book-082",
-    "title": "등처먹는 연애",
-    "canonicalTitle": "등처먹는 연애",
+    "title": "등쳐먹는 연애",
+    "canonicalTitle": "등쳐먹는 연애",
     "url": "./covers/book-082.jpg",
     "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
     "type": "webtoon",
@@ -935,7 +1013,8 @@
     "height": 1120,
     "revision": "0a9cbc56fbbe",
     "format": "portrait",
-    "verification": "공식 작가 멩곰 작품 목록에서 Scammed and Rammed(Introduction), alias scammedintro, adult:false 및 동일 작품/작가 대조; 공식 공개 소개판 tall 원본 세로 표지. 옷을 입은 인물 중심 비성적 그림 육안 확인; 배너 크롭 아님"
+    "verification": "공식 작가 멩곰 작품 목록에서 Scammed and Rammed(Introduction), alias scammedintro, adult:false 및 동일 작품/작가 대조; 공식 공개 소개판 tall 원본 세로 표지. 옷을 입은 인물 중심 비성적 그림 육안 확인; 배너 크롭 아님",
+    "originalTitle": "등처먹는 연애"
   },
   {
     "id": "book-086",
@@ -953,8 +1032,8 @@
   },
   {
     "id": "book-090",
-    "title": "오싹한베이비",
-    "canonicalTitle": "오싹한베이비",
+    "title": "오싹한 베이비",
+    "canonicalTitle": "오싹한 베이비",
     "url": "./covers/book-090.jpg",
     "source": "웹툰가이드 · 웹툰 대표 이미지",
     "type": "webtoon",
@@ -963,7 +1042,8 @@
     "height": 696,
     "revision": "775dcb4ef5d1",
     "format": "portrait",
-    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지",
+    "originalTitle": "오싹한베이비"
   },
   {
     "id": "book-091",
@@ -981,8 +1061,8 @@
   },
   {
     "id": "book-092",
-    "title": "킬링스토킹",
-    "canonicalTitle": "킬링스토킹",
+    "title": "킬링 스토킹",
+    "canonicalTitle": "킬링 스토킹",
     "url": "./covers/book-092.jpg",
     "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
     "type": "webtoon",
@@ -991,7 +1071,8 @@
     "height": 1120,
     "revision": "f0a2acdf8e9b",
     "format": "portrait",
-    "verification": "공식 쿠기(koogi) 작가 목록의 Killing Stalking(Introduction), alias killingstalkingintro, adult:false 확인; 공개 공식 작품 페이지의 tall 원본 URL과 대조. 육안 확인: 외투/셔츠를 입은 인물의 비성적 스릴러 초상, 노출/성적 구도/유혈 없음. 배너 크롭/소설판 아님"
+    "verification": "공식 쿠기(koogi) 작가 목록의 Killing Stalking(Introduction), alias killingstalkingintro, adult:false 확인; 공개 공식 작품 페이지의 tall 원본 URL과 대조. 육안 확인: 외투/셔츠를 입은 인물의 비성적 스릴러 초상, 노출/성적 구도/유혈 없음. 배너 크롭/소설판 아님",
+    "originalTitle": "킬링스토킹"
   },
   {
     "id": "book-093",
@@ -1006,6 +1087,34 @@
     "revision": "1124c3dc1a84",
     "format": "portrait",
     "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-096",
+    "title": "러브레미디",
+    "canonicalTitle": "러브레미디",
+    "url": "./covers/book-096.jpg",
+    "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/4911460793909248/images/tall.jpg?updated=1742888444411&width=840",
+    "width": 840,
+    "height": 1120,
+    "verification": "공식 Love Remedy(Introduction) - JJIM 웹툰 작품 페이지에 All-Ages Preview 명시; 원본 tall 이미지URL 확인. 육안 확인: 옷을 입은 두 인물이 마이크를 들고 손하트를 만드는 비성적 아이돌 초상. 원작 소설/무관 인물/배너 크롭 아님",
+    "revision": "69738316a685",
+    "format": "portrait"
+  },
+  {
+    "id": "book-098",
+    "title": "너무 가까운 이웃",
+    "canonicalTitle": "너무 가까운 이웃",
+    "url": "./covers/book-098.jpg",
+    "source": "레진 공식 · Nice to See You 공개 Introduction판 웹툰 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/7011785109410899/images/tall.jpg?updated=1786324778856&width=840",
+    "width": 840,
+    "height": 1120,
+    "verification": "공식 공개 페이지 og:title이 Nice to See You (Introduction) - MunKkwa - Webtoons - Lezhin Comics. 작품 메타데이터 isAdult:false, isRevised:true, contentMode:kid 및 All-Ages Preview 표기 확인. 한국 레진 공개 문꽈 작가 목록의 원제 너무 가까운 이웃과 창작자 MunKkwa/문꽈를 대조. 창문 틀 안의 두 얼굴만 나온 비성적 세로 표지로 시각 확인. 원본 전체 파일이며 임의 크롭 없음.",
+    "revision": "6aae0f907b73",
+    "format": "portrait"
   },
   {
     "id": "book-101",
@@ -1023,8 +1132,8 @@
   },
   {
     "id": "book-102",
-    "title": "호랑이생일떡",
-    "canonicalTitle": "호랑이생일떡",
+    "title": "호랑이 생일 떡",
+    "canonicalTitle": "호랑이 생일 떡",
     "url": "./covers/book-102.jpg",
     "source": "웹툰가이드 · 웹툰 대표 이미지",
     "type": "webtoon",
@@ -1033,12 +1142,13 @@
     "height": 696,
     "revision": "52b98824dfd2",
     "format": "portrait",
-    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 로맨스 표지"
+    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 로맨스 표지",
+    "originalTitle": "호랑이생일떡"
   },
   {
     "id": "book-103",
-    "title": "엔젤버디",
-    "canonicalTitle": "엔젤버디",
+    "title": "엔젤 버디",
+    "canonicalTitle": "엔젤 버디",
     "url": "./covers/book-103.jpg",
     "source": "카카오페이지 · 웹툰 대표 이미지",
     "type": "webtoon",
@@ -1047,12 +1157,13 @@
     "height": 972,
     "revision": "efe2ea60c6b4",
     "format": "portrait",
-    "verification": "공식 작품 페이지에 웹툰으로 명시됨; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+    "verification": "공식 작품 페이지에 웹툰으로 명시됨; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지",
+    "originalTitle": "엔젤버디"
   },
   {
     "id": "book-104",
-    "title": "하사님 비누좀주워주시겠습니까",
-    "canonicalTitle": "하사님 비누좀주워주시겠습니까",
+    "title": "하사님, 비누 주워주시겠습니까?",
+    "canonicalTitle": "하사님, 비누 주워주시겠습니까?",
     "url": "./covers/book-104.jpg",
     "source": "웹툰가이드 · 웹툰 대표 이미지",
     "type": "webtoon",
@@ -1061,12 +1172,13 @@
     "height": 720,
     "revision": "e60b26f60278",
     "format": "square",
-    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지",
+    "originalTitle": "하사님 비누좀주워주시겠습니까"
   },
   {
     "id": "book-105",
-    "title": "농담이진담된다",
-    "canonicalTitle": "농담이진담된다",
+    "title": "농담이 진담된다",
+    "canonicalTitle": "농담이 진담된다",
     "url": "./covers/book-105.jpg",
     "source": "미스터블루 · 웹툰 세로 대표 표지",
     "type": "webtoon",
@@ -1075,7 +1187,8 @@
     "height": 838,
     "revision": "bbe64bf8aab4",
     "format": "portrait",
-    "verification": "공식 모바일 웹툰 작품 페이지 visual_w720 원본 세로 대표 이미지; 작품명/작가 대조 및 육안 확인: 옷을 입은 인물의 비성적 표지. 가로 배너 크롭 아님"
+    "verification": "공식 모바일 웹툰 작품 페이지 visual_w720 원본 세로 대표 이미지; 작품명/작가 대조 및 육안 확인: 옷을 입은 인물의 비성적 표지. 가로 배너 크롭 아님",
+    "originalTitle": "농담이진담된다"
   },
   {
     "id": "book-106",
@@ -1104,5 +1217,19 @@
     "revision": "46f5bcea462f",
     "format": "portrait",
     "verification": "공식 작품 페이지에 웹툰으로 명시됨; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-108",
+    "title": "히기에이아",
+    "canonicalTitle": "히기에이아",
+    "url": "./covers/book-108.jpg",
+    "source": "웹툰가이드 · 히기에이아 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/bb/5c/f2eccdcfb50e13975f98ef0f1326",
+    "width": 720,
+    "height": 720,
+    "verification": "웹툰가이드 content-info2642527의 웹툰/만화 분류와 이미지 alt 히기에이아 일치. 공식 플랫폼 메타데이터의 캐정/히기에이아와 대조. 실제 이미지 직접 시각 검토: 일반적인 두 인물의 비성적 초상화. 정사각형 이미지를 임의로 세로 표지로 자르지 않았음.",
+    "revision": "df5e31103d01",
+    "format": "square"
   }
 ]

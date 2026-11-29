@@ -204,7 +204,11 @@
     const query = normalize(state.query);
     visibleItems = data.items.filter(item =>
       (state.group === 'all' || item.groups.includes(state.group)) &&
-      (!state.onlyCovers || Boolean(currentCover(item))) && normalize(item.title).includes(query)
+      (!state.onlyCovers || Boolean(currentCover(item))) &&
+      (
+        [item.title, ...(Array.isArray(item.aliases) ? item.aliases : [])].some(title => typeof title === 'string' && normalize(title).includes(query)) ||
+        (Array.isArray(item.exactAliases) ? item.exactAliases : []).some(title => typeof title === 'string' && normalize(title) === query)
+      )
     );
     if (state.sort === 'covers') {
       visibleItems.sort((a, b) => Number(Boolean(currentCover(b))) - Number(Boolean(currentCover(a))) || originalIndex.get(a.id) - originalIndex.get(b.id));
