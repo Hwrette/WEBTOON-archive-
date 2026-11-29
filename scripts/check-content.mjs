@@ -14,7 +14,7 @@ assert(data && covers, 'Catalogue and cover manifest must load');
 assert.equal(new Set(data.items.map(item => item.id)).size, data.items.length, 'Duplicate item IDs');
 assert.equal(new Set(data.items.map(item => item.title)).size, data.items.length, 'Duplicate titles');
 assert.equal(data.uniqueTitleCount, data.items.length, 'Catalogue count is stale');
-assert.equal(data.sourceEntryCount - data.duplicateEntryCount + (data.splitEntryCount || 0), data.items.length, 'Raw records, duplicates, and split records must reconcile');
+assert.equal(data.sourceEntryCount - data.duplicateEntryCount + (data.splitEntryCount || 0) + (data.addedEntryCount || 0), data.items.length, 'Raw records, duplicates, split records, and added works must reconcile');
 const groups = new Set(data.groups.map(group => group.id));
 for (const item of data.items) {
   assert(item.title.trim(), `Missing title for ${item.id}`);

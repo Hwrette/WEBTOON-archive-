@@ -1260,5 +1260,19 @@
     "aliases": [
       "히기에이아?"
     ]
+  },
+  {
+    "id": "book-109",
+    "originalTitle": "그놈은 공이었다",
+    "canonicalTitle": "그놈은 공이었다",
+    "displayTitle": "그놈은 공이었다",
+    "confirmed": true,
+    "creator": "용도",
+    "aliases": [
+      "그놈은 공이었다",
+      "Topsy-Turvy"
+    ],
+    "proof": "레진코믹스 공식 한국어 작품 메타데이터에서 그놈은 공이었다 / 용도 / 웹툰으로 대조. 공식 해외판 제목 Topsy-Turvy 및 Yongdo 표기와 일치.",
+    "additionReason": "사용자가 새 작품 추가를 요청함. 읽기 상태는 지정하지 않아 미분류로 보존."
   }
 ]

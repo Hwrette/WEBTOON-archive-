@@ -1299,5 +1299,19 @@
     "verification": "웹툰가이드 content-info2642527의 웹툰/만화 분류와 이미지 alt 히기에이아 일치. 공식 플랫폼 메타데이터의 캐정/히기에이아와 대조. 실제 이미지 직접 시각 검토: 일반적인 두 인물의 비성적 초상화. 정사각형 이미지를 임의로 세로 표지로 자르지 않았음.",
     "revision": "df5e31103d01",
     "format": "square"
+  },
+  {
+    "id": "book-109",
+    "title": "그놈은 공이었다",
+    "canonicalTitle": "그놈은 공이었다",
+    "url": "./covers/book-109.jpg",
+    "source": "레진 글로벌 · 그놈은 공이었다(Topsy-Turvy) 웹툰 공식 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5566220200640512/images/tall.jpg?updated=1723789227243&width=840",
+    "width": 840,
+    "height": 1120,
+    "revision": "c59313dd82d7",
+    "format": "portrait",
+    "verification": "레진 공식 한국어 작품 메타데이터의 그놈은 공이었다 / 용도 / 웹툰 표기와 공식 해외판 Topsy-Turvy / yongdo를 대조. 공개 이미지 검색에 같은 작품명·작가명으로 연결된 공식 CDN tall 원본 파일. 실제 이미지 확인: 흰 셔츠를 입은 인물의 일반적인 초상화. 원본 비율과 바이트를 유지했으며 임의로 자르지 않음."
   }
 ]

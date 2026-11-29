@@ -724,5 +724,13 @@ window.SHELF_COVERS = Object.freeze({
     "width": 720,
     "height": 720,
     "revision": "df5e31103d01"
+  },
+  "그놈은 공이었다": {
+    "url": "./covers/book-109.jpg",
+    "source": "레진 글로벌 · 그놈은 공이었다(Topsy-Turvy) 웹툰 공식 세로 표지",
+    "type": "webtoon",
+    "width": 840,
+    "height": 1120,
+    "revision": "c59313dd82d7"
   }
 });

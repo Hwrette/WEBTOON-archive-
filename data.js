@@ -20,6 +20,12 @@
       label: "처음만 본 작품",
       description: "처음 부분만 읽어본 것으로 적어둔 작품이에요.",
     },
+    {
+      id: "unclassified",
+      label: "미분류",
+      shortLabel: "읽기 상태 미정",
+      description: "새로 추가한 작품으로, 읽은 정도는 아직 지정하지 않았어요.",
+    },
   ];
 
   const source = [
@@ -725,6 +731,18 @@
   items.find(item => item.id === 'book-089').note = '원문 골드콤플렉스를 정식 표기 골든 콤플렉스로 정리했어요. 사용자가 같은 작품임을 확인했고, 원래 이름도 검색 별칭으로 보존했어요.';
   items.find(item => item.id === 'book-083').note = '원문에는 제목 뒤에 물음표가 붙어 있었어요.';
   items.find(item => item.id === 'book-092').note = '원문에 물음표가 있어 당시 읽은 정도가 불확실해요.';
+  const additions = [
+    {
+      id: 'book-109',
+      title: '그놈은 공이었다',
+      groups: ['unclassified'],
+      sourceTitles: ['그놈은 공이었다'],
+      aliases: ['그놈은 공이었다', 'Topsy-Turvy'],
+      titleVerified: true,
+    },
+  ];
+  items.push(...additions);
+  const addedEntryCount = additions.length;
   const titleCorrectionCount = items.filter(item => originalDisplayTitles.has(item.id) && originalDisplayTitles.get(item.id) !== item.title).length;
 
   window.SHELF_DATA = {
@@ -734,6 +752,7 @@
     uniqueTitleCount: items.length,
     duplicateEntryCount,
     splitEntryCount,
+    addedEntryCount,
     titleCorrectionCount,
     sourceGroupCounts: Object.fromEntries(source.map(([id, titles]) => [id, titles.length])),
     groupCounts: Object.fromEntries(groups.map(({ id }) => [id, items.filter((item) => item.groups.includes(id)).length])),
