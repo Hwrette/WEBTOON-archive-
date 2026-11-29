@@ -733,7 +733,7 @@
     "originalTitle": "패션",
     "canonicalTitle": "패션(PASSION)",
     "confirmed": true,
-    "displayTitle": "패션",
+    "displayTitle": "패션(PASSION)",
     "proof": "리디 공식 웹툰 페이지 title의 본제가 ‘패션(PASSION)’. 같은 웹툰 시즌1 표지의 PASSION 표기도 대조.",
     "aliases": [
       "패션",
@@ -758,7 +758,7 @@
     "originalTitle": "엔네아드",
     "canonicalTitle": "엔네아드(ENNEAD)",
     "confirmed": true,
-    "displayTitle": "엔네아드",
+    "displayTitle": "엔네아드(ENNEAD)",
     "proof": "미스터블루 공식 웹툰 페이지 title 본제가 ‘엔네아드(ENNEAD)’. 리디는 ‘엔네아드 (ENNEAD)’로 영문을 병기하므로 대안 표기도 별칭으로 보존.",
     "aliases": [
       "엔네아드",
@@ -803,15 +803,15 @@
   {
     "id": "book-070",
     "originalTitle": "우애깊은형제들",
-    "canonicalTitle": null,
-    "proposedCanonicalTitle": "우애 깊은 형제",
-    "confirmed": false,
-    "displayTitle": "우애깊은형제들",
+    "canonicalTitle": "우애 깊은 형제",
+    "confirmed": true,
+    "displayTitle": "우애 깊은 형제",
     "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"미스터블루 및 크랙엔터테인먼트의 공개 색인 메타데이터 + 꼬냥 작가의 공개 런칭/에필로그 공지\", \"anthologyTitle\": \"[BL 단편선] 금기해방구역\", \"anthologyRecordId\": \"wt_000081151\", \"creator\": \"꼬냥\", \"candidateCanonicalTitle\": \"우애 깊은 형제\", \"facts\": \"공식 플랫폼과 제작사 자료는 금기해방구역이 웹툰 단편선이고 꼬냥이 참여 작가임을 확인함. 꼬냥의 공개 런칭 공지와 에필로그 공지에는 수록 단편 제목이 단수형 우애 깊은 형제로 기재됨. 복수형 우애 깊은 형제들이 공식 제목이라는 근거는 찾지 못함.\", \"sourceQualityLimit\": \"단편 제목 자체의 작가 공지는 검색 색인을 통해 소셜 미러에서 확인했으며, 공식 플랫폼 상세 문서는 성인 로그인 페이지로 이동해 더 진행하지 않음. 원래 메모가 이 작품을 뜻하는지는 확정하지 않음.\"}",
     "aliases": [
       "우애깊은형제들",
       "우애 깊은 형제"
-    ]
+    ],
+    "parentMatchBasis": "사용자가 원문과 이 작품이 같은 작품이라고 확인함. 작가 공개 발표의 제목·글 그림 꼬냥 표기를 추가 대조."
   },
   {
     "id": "book-071",

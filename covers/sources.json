@@ -685,6 +685,20 @@
     "verification": "네이버 시리즈 comic/detail.series productNo8667330의 허상의 관계 [BL] 실제 세로 표지. 작품명/글·그림 진근아 일치; 가로 배너 대신 원본 세로 표지 사용"
   },
   {
+    "id": "book-055",
+    "title": "소꿉친구의 가이드가 되었다",
+    "canonicalTitle": "소꿉친구의 가이드가 되었다",
+    "url": "./covers/book-055.png",
+    "source": "bilibili 만화 · 중국 원판 공식 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://i0.hdslb.com/bfs/manga-static/f22e2906eda2c333805c8adac652956ae24dbc1a.png",
+    "width": 1455,
+    "height": 1941,
+    "verification": "공식 bilibili 만화35946의 본제 小羊向导从不左右为难, 작가 脆皮你鱼/二三玖陆工作室을 공개 메타데이터로 확인. 캐시된 AniList193566 작품정보의 한국어 별칭 소꿉친구의 가이드가 되었다 및 원제·작가와 대조하여 동일 웹툰 원판임을 확인. bilibili JSON .data.seasonData.vertical_cover와 OG이미지가 일치하는 실제 세로 원본. 임의 인물화·소설·배너 크롭이 아니며, 1455×1941 원본 파일 육안 검토 결과 일반적인 착의 인물 삽화.",
+    "revision": "46098e84519c",
+    "format": "portrait"
+  },
+  {
     "id": "book-056",
     "title": "위아영",
     "canonicalTitle": "위아영",
@@ -802,8 +816,8 @@
   },
   {
     "id": "book-064",
-    "title": "패션",
-    "canonicalTitle": "패션",
+    "title": "패션(PASSION)",
+    "canonicalTitle": "패션(PASSION)",
     "url": "./covers/book-064.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지 (시즌1)",
     "type": "webtoon",
@@ -812,7 +826,8 @@
     "height": 696,
     "revision": "de27c41f8656",
     "format": "portrait",
-    "verification": "[웹툰/만화] [특별세트] 패션(PASSION) 시즌1 (프롤로그~28화) -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+    "verification": "[웹툰/만화] [특별세트] 패션(PASSION) 시즌1 (프롤로그~28화) -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화.",
+    "originalTitle": "패션"
   },
   {
     "id": "book-065",
@@ -831,8 +846,8 @@
   },
   {
     "id": "book-066",
-    "title": "엔네아드",
-    "canonicalTitle": "엔네아드",
+    "title": "엔네아드(ENNEAD)",
+    "canonicalTitle": "엔네아드(ENNEAD)",
     "url": "./covers/book-066.jpg",
     "source": "미스터블루 · 엔네아드 웹툰 개정판 표지",
     "type": "webtoon",
@@ -841,7 +856,8 @@
     "height": 1040,
     "revision": "28f8d3872dab",
     "format": "portrait",
-    "verification": "미스터블루의 웹툰 엔네아드(ENNEAD) 공개 대표 이미지이며 리디 개정판 대표 이미지와 일치. 소설판 아님. 육안 검토: 성적 행위·성적 부위가 없는 비성적 인물 삽화."
+    "verification": "미스터블루의 웹툰 엔네아드(ENNEAD) 공개 대표 이미지이며 리디 개정판 대표 이미지와 일치. 소설판 아님. 육안 검토: 성적 행위·성적 부위가 없는 비성적 인물 삽화.",
+    "originalTitle": "엔네아드"
   },
   {
     "id": "book-067",
@@ -884,6 +900,20 @@
     "revision": "5bd3daccf7af",
     "format": "portrait",
     "verification": "[개정판] 일간알바 - BL 웹툰 - 리디에만 있는 독점 작품! - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-070",
+    "title": "우애 깊은 형제",
+    "canonicalTitle": "우애 깊은 형제",
+    "url": "./covers/book-070.webp",
+    "source": "꼬냥 작가 · 웹툰 우애 깊은 형제 공개 런칭 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://pbs.twimg.com/media/HS-9974bEAAseMV.jpg?name=small&format=webp",
+    "width": 485,
+    "height": 680,
+    "verification": "작가 꼬냥(@kkonyaong32226)의 공개 런칭 공지에 첨부된 표지. 공지에 단편선 금기해방구역 수록작 우애 깊은 형제 런칭이 명시되어 있고, 표지에 우애 깊은 형제 및 글 그림 꼬냥이 인쇄되어 있음. 원문 사용자 별칭과의 동일성은 사용자가 별도로 확인함. 실제 이미지를 직접 검토: 교복을 입은 두 인물 중심의 비성적 표지이며 성적인 표현이나 노골적인 폭력 묘사가 없음.",
+    "revision": "cb3c8a060b24",
+    "format": "portrait"
   },
   {
     "id": "book-071",

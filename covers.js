@@ -384,6 +384,14 @@ window.SHELF_COVERS = Object.freeze({
     "height": 2000,
     "revision": "d1c7b7b6ff8c"
   },
+  "소꿉친구의 가이드가 되었다": {
+    "url": "./covers/book-055.png",
+    "source": "bilibili 만화 · 중국 원판 공식 세로 표지",
+    "type": "webtoon",
+    "width": 1455,
+    "height": 1941,
+    "revision": "46098e84519c"
+  },
   "위아영": {
     "url": "./covers/book-056.jpg",
     "source": "카카오웹툰 · 정사각형 대표 이미지",
@@ -448,7 +456,7 @@ window.SHELF_COVERS = Object.freeze({
     "height": 702,
     "revision": "5b1c312e685d"
   },
-  "패션": {
+  "패션(PASSION)": {
     "url": "./covers/book-064.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지 (시즌1)",
     "type": "webtoon",
@@ -464,7 +472,7 @@ window.SHELF_COVERS = Object.freeze({
     "height": 800,
     "revision": "d112a4c9075f"
   },
-  "엔네아드": {
+  "엔네아드(ENNEAD)": {
     "url": "./covers/book-066.jpg",
     "source": "미스터블루 · 엔네아드 웹툰 개정판 표지",
     "type": "webtoon",
@@ -495,6 +503,14 @@ window.SHELF_COVERS = Object.freeze({
     "width": 480,
     "height": 696,
     "revision": "5bd3daccf7af"
+  },
+  "우애 깊은 형제": {
+    "url": "./covers/book-070.webp",
+    "source": "꼬냥 작가 · 웹툰 우애 깊은 형제 공개 런칭 표지",
+    "type": "webtoon",
+    "width": 485,
+    "height": 680,
+    "revision": "cb3c8a060b24"
   },
   "탑알바입니다": {
     "url": "./covers/book-071.png",
