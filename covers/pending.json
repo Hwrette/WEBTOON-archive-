@@ -99,9 +99,9 @@
   },
   {
     "id": "book-089",
-    "title": "골드콤플렉스",
-    "status": "title-match",
-    "reason": "정식 제목 후보는 있으나 원문과 같은 작품인지 확인이 필요해요.",
+    "title": "골든 콤플렉스",
+    "status": "candidate-content",
+    "reason": "공식 작품명·작가는 확인했지만 검토한 표지 후보는 이미지의 성적 표현 때문에 제외했어요. 일반적인 대체 표지는 아직 확보하지 못했어요.",
     "reviewed": true
   },
   {

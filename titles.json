@@ -1030,15 +1030,15 @@
   {
     "id": "book-089",
     "originalTitle": "골드콤플렉스",
-    "canonicalTitle": null,
-    "proposedCanonicalTitle": "골든 콤플렉스",
-    "confirmed": false,
-    "displayTitle": "골드콤플렉스",
-    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"레진코믹스 공식 공개 검색 색인 및 웹툰가이드 웹툰 레코드\", \"sourceDocumentIds\": [\"goldencomplex\", \"content-info2051831\"], \"creator\": \"김대천\", \"canonicalWorkTitle\": \"골든 콤플렉스\", \"facts\": \"김대천 작가의 골든 콤플렉스라는 웹툰이 실제로 존재함을 공식 제목과 웹툰 분류로 확인함. 입력의 골드콤플렉스라는 정확한 제목은 공신력 있는 웹툰 자료에서 찾지 못함.\", \"matchLimitation\": \"골드와 골든의 오기 가능성은 높지만 공식 별칭 또는 사용자 동일 작품 확인이 없어 유력 후보로만 제시함.\"}",
+    "canonicalTitle": "골든 콤플렉스",
+    "confirmed": true,
+    "displayTitle": "골든 콤플렉스",
+    "proof": "{\"officialWebtoonConfirmed\": true, \"source\": \"레진코믹스 공식 공개 검색 색인 및 웹툰가이드 웹툰 레코드\", \"sourceDocumentIds\": [\"goldencomplex\", \"content-info2051831\"], \"creator\": \"김대천\", \"canonicalWorkTitle\": \"골든 콤플렉스\", \"facts\": \"김대천 작가의 골든 콤플렉스 웹툰을 공식 자료로 확인했고, 원문 별칭과 같은 작품임을 사용자가 확인함.\"}",
     "aliases": [
       "골드콤플렉스",
       "골든 콤플렉스"
-    ]
+    ],
+    "parentMatchBasis": "사용자가 골든콤플렉스라고 직접 확인함. 공식 웹툰 표기 골든 콤플렉스 및 김대천 작가 정보와 대조."
   },
   {
     "id": "book-090",

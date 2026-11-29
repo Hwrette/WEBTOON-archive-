@@ -295,7 +295,8 @@
   "book-023": "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!",
   "book-072": "쌍방울뎐",
   "book-108": "히기에이아",
-  "book-070": "우애 깊은 형제"
+  "book-070": "우애 깊은 형제",
+  "book-089": "골든 콤플렉스"
 };
   const titleAliases = {
   "book-001": [
@@ -720,7 +721,7 @@
   });
   const splitEntryCount = 1;
   items.find(item => item.id === 'book-070').note = '원문 우애깊은형제들을 정식 표기 우애 깊은 형제로 정리했어요. 같은 작품임을 확인한 뒤 원문 이름도 검색 별칭으로 보존했어요.';
-  items.find(item => item.id === 'book-089').note = '원문 골드콤플렉스를 유지했어요. 대조 후보는 김대천 작가의 골든 콤플렉스이며, 같은 작품인지 확인이 필요해요.';
+  items.find(item => item.id === 'book-089').note = '원문 골드콤플렉스를 정식 표기 골든 콤플렉스로 정리했어요. 사용자가 같은 작품임을 확인했고, 원래 이름도 검색 별칭으로 보존했어요.';
   items.find(item => item.id === 'book-083').note = '원문에는 제목 뒤에 물음표가 붙어 있었어요.';
   items.find(item => item.id === 'book-092').note = '원문에 물음표가 있어 당시 읽은 정도가 불확실해요.';
   const titleCorrectionCount = items.filter(item => originalDisplayTitles.has(item.id) && originalDisplayTitles.get(item.id) !== item.title).length;
