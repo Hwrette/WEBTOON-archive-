@@ -39,5 +39,30 @@ window.SHELF_COVERS = Object.freeze({
     "url": "https://page-images.kakaoentcdn.com/download/resource?filename=o1%2Fdims%2Fresize%2F384&kid=bDB7Er%2FhywgzCA7L1%2FtC2M5gEqQrZaXh3KYMyrQ1",
     "source": "카카오페이지 · 웹툰 작품 이미지",
     "type": "webtoon"
+  },
+  "서버1위 힐러지만 힐은 못합니다": {
+    "url": "https://image.yes24.com/goods/127194246/XL",
+    "source": "예스24 · 웹툰 회차 표지",
+    "type": "webtoon"
+  },
+  "그놈이 그놈이다": {
+    "url": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/4832303147979.jpg",
+    "source": "교보ebook · 웹툰 대표 이미지",
+    "type": "webtoon"
+  },
+  "드라이버스 하이": {
+    "url": "https://ccdn.lezhin.com/v2/comics/5155001719783424/images/tall.jpg?updated=1719911311739&width=840",
+    "source": "공식 플랫폼 · 웹툰 대표 이미지",
+    "type": "webtoon"
+  },
+  "원룸조교님": {
+    "url": "https://cdn.womennews.co.kr/news/photo/202406/249152_409420_013.jpg",
+    "source": "여성신문 · 작품 소개 이미지",
+    "type": "press"
+  },
+  "곽하준 관찰일지": {
+    "url": "https://img-cdn.theqoo.net/vdVnzY.jpg",
+    "source": "공개 소개 이미지 · 작품 제목 확인",
+    "type": "press"
   }
 });
