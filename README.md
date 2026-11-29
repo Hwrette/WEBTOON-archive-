@@ -1,5 +1,7 @@
 # 책갈피 · 나의 웹툰 책장
 
+저장소: <https://github.com/Hwrette/WEBTOON-archive->
+
 웹툰 제목을 스크롤하며 둘러보는 작은 프론트엔드입니다. HTML, CSS, 바닐라 JavaScript로 만들었으며 설치나 빌드 과정이 없습니다.
 
 - 휴대폰부터 데스크톱까지 반응형 카드 배치
@@ -44,6 +46,8 @@ python3 -m http.server 3000
 이 저장소는 정적 파일만으로 동작합니다. 저장소의 **Settings → Pages → Build and deployment**에서 **Deploy from a branch**, 브랜치 **main**, 폴더 **/(root)**를 선택하면 GitHub Pages에 배포할 수 있습니다. 모든 경로가 상대 경로여서 프로젝트 경로에서도 동작합니다.
 
 저장소 공개와 웹사이트 배포는 별개입니다. 저장소를 푸시하는 것만으로 GitHub Pages가 활성화되지는 않습니다.
+
+`.nojekyll` 파일을 포함해 Jekyll 처리 없이 정적 파일을 그대로 게시합니다.
 
 ## 확인
 
