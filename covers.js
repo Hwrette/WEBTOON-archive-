@@ -1,806 +1,138 @@
-/* 표지 파일명 입력: 아래 빈 따옴표 안에 covers 폴더에 올린 파일명만 적으세요.
- * 예: "my-cover.jpg" (폴더 경로 없이 확장자까지 입력)
- * 빈칸이면 미등록 상태를 유지합니다. 이미지 크기·해시는 입력하지 않아도 됩니다.
- * 같은 파일을 교체할 때는 새 파일명으로 올려 주세요.
+/* 표지 편집은 이 목록 하나에서만 하세요. 작품명은 ㄱㄴㄷ순입니다.
+ * 작품명 오른쪽에 covers 폴더에 올린 파일명만 적으세요. 예: "my-cover.jpg"
+ * 기존 표지는 파일명이 채워져 있고, 빈칸은 표지 미등록 상태입니다.
+ * 표지를 바꿀 때도 파일명만 바꾸면 됩니다. 크기·해시는 입력하지 마세요.
+ * 같은 파일을 덮어쓰기보다 새 파일명으로 올리면 캐시가 남지 않습니다.
  */
 window.SHELF_COVER_FILES = Object.freeze({
+  "4주애인": "book-052.jpg",
+  "2020": "book-013.jpg",
+  "강아지는 건드리지 마라": "book-017.jpg",
+  "개나리가 떨어진 길": "book-068.jpg",
   "고추실종사건": "",
   "골든 콤플렉스": "",
+  "곽하준 관찰일지": "book-038.jpg",
   "광란열차": "",
+  "귀태": "book-093.jpg",
+  "그 귀족가 형제들의 사정": "book-033.jpg",
+  "그놈은 공이었다": "book-109.jpg",
+  "그놈이 그놈이다": "book-045.jpg",
   "그래서 누가 깔린건데?": "",
+  "꿈자리가 이상한데요?!": "book-007.jpg",
+  "나만의 계약천사": "book-110.jpg",
+  "남의 BL 만화": "book-053.jpg",
   "남주와 침대에서 뒹굴었다": "",
+  "내 쥐는 S급 각성자": "book-026.jpg",
+  "너무 가까운 이웃": "book-098.jpg",
+  "녹색전상": "book-063.jpg",
+  "농담이 진담된다": "book-105.jpg",
+  "더티 하이": "book-112.jpg",
+  "데드맨 스위치": "book-076.jpg",
+  "도깨비도 수풀이 있어야 모인다": "book-037.jpg",
+  "드라이버스 하이": "book-032.jpg",
+  "등쳐먹는 연애": "book-082.jpg",
+  "러브레미디": "book-096.jpg",
   "마왕님의 이중생활": "",
+  "마이크 없이도 들려": "book-001.jpg",
+  "망령이 부르는 저택": "book-031.jpg",
+  "멍멍냥냥": "book-049.jpg",
+  "문제적 선도활동": "book-106.jpg",
+  "물가의 밤": "book-003.jpg",
   "바할의 짐승은 먹잇감을 놓치지 않는다": "",
   "방 건너 방": "",
+  "범을 길들이는 요령": "book-024.jpg",
+  "부서진 소년": "book-094.jpg",
   "비누 줍지 마세요": "",
+  "비상! 청춘기록부": "book-111.jpg",
+  "비엘로 빌런 탈출": "book-057.jpg",
+  "빙의한 소설의 분위기가 위기": "book-059.jpg",
+  "뿌리 없는 나무": "book-065.jpg",
   "삼팔": "",
+  "서버 1위 힐러지만 힐은 못합니다": "book-040.jpg",
+  "설공찬전": "book-107.jpg",
   "소꿉친구와 감금당했다": "",
+  "소꿉친구의 가이드가 되었다": "book-055.png",
+  "수화": "book-021.jpg",
   "스미르나 앤 카프리": "",
   "스윗 슈가 캔디맨": "",
+  "스테이지 비하인드": "book-027.jpg",
+  "시금치 꽃다발": "book-011.jpg",
+  "시나브로": "book-075.jpg",
+  "시맨틱 에러": "book-074.jpg",
+  "식후경": "book-015.jpg",
+  "심연에서는 양을 따라가세요": "book-016.jpg",
   "쌍방울뎐(청록연가)": "",
+  "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!": "book-023.webp",
+  "악역, 나 못 하겠어": "book-081.jpg",
+  "안티피티": "book-036.jpg",
+  "알파 트라우마": "book-020.jpg",
+  "야화첩": "book-004.jpg",
+  "엔네아드(ENNEAD)": "book-066.jpg",
+  "엔젤 버디": "book-103.jpg",
+  "여름 하늘 소낙비": "book-062.jpg",
+  "연애 지상주의 구역": "book-009.jpg",
+  "열여덟의 침대": "book-113.jpg",
+  "옆집 동생이 뱀파이어면 어떡하죠?!": "book-044.jpg",
+  "오류탐구영역": "book-047.jpg",
+  "오싹한 베이비": "book-090.jpg",
+  "오컬트 로맨틱 코미디!": "book-060.jpg",
+  "우렁강도": "book-050.jpg",
+  "우애 깊은 형제": "book-070.webp",
+  "원룸 조교님": "book-010.jpg",
+  "위아영": "book-056.jpg",
+  "위험한 편의점": "book-091.jpg",
+  "유언 때문에 죽는 건 잠깐 미뤘습니다": "book-006.jpg",
+  "일간알바": "book-069.jpg",
+  "자두사탕러브": "book-073.jpg",
+  "조개소년": "book-051.jpg",
+  "좋아하는 강아지 있어?": "book-019.jpg",
+  "주의 평화": "book-079.jpg",
+  "죽이는 관계": "book-002.jpg",
   "진비서 감금일지": "",
+  "집사랑": "book-086.jpg",
+  "징크스": "book-041.jpg",
+  "창 너머 창": "book-046.jpg",
+  "채귀": "book-042.jpg",
+  "체험! XX의 현장": "book-080.jpg",
+  "최애가 소꿉친구라 덕질 난이도 최악": "book-101.jpg",
   "칠섹팔섹": "",
+  "킬링 스토킹": "book-092.jpg",
+  "탑알바입니다": "book-071.png",
+  "패션(PASSION)": "book-064.jpg",
   "풀북": "",
-  "피보다 진한 가이드": ""
+  "플라시보": "book-067.jpg",
+  "플레이어로 살아남는 방법": "book-025.jpg",
+  "피그말리온": "book-058.jpg",
+  "피보다 진한 가이드": "",
+  "피옌피옌": "book-048.jpg",
+  "피자배달부와 골드팰리스": "book-061.jpg",
+  "하사님, 비누 주워주시겠습니까?": "book-104.jpg",
+  "하이펄스": "book-029.jpg",
+  "해빙곡선": "book-043.jpg",
+  "해의 흔적": "book-008.jpg",
+  "해피투게더": "book-014.jpg",
+  "허상의 관계": "book-054.jpg",
+  "헌터는 조용히 살고 싶다": "book-005.jpg",
+  "호랑이 생일 떡": "book-102.jpg",
+  "홍실퀘스트": "book-028.jpg",
+  "히기에이아": "book-108.jpg",
+  "DIE LOVE(다이 러브)": "book-039.jpg",
+  "Mr.A's Farm": "book-099.jpg"
 });
 
-/* 로컬 웹툰 이미지. shared=true는 사용자 지정 공통 표지로 개인 선택보다 우선합니다. */
-window.SHELF_COVERS = Object.freeze({
-  // 파일명으로 등록한 표지는 원본 이미지의 실제 비율을 사용합니다.
-  ...Object.fromEntries(Object.entries(window.SHELF_COVER_FILES)
+/* 아래는 자동 처리 코드입니다. 위 목록의 파일명만 수정하세요. */
+window.SHELF_COVERS = Object.freeze(Object.fromEntries(
+  Object.entries(window.SHELF_COVER_FILES)
     .filter(([, filename]) => typeof filename === 'string' && /^[^/\\\u0000-\u001f\u007f]+\.(?:jpe?g|png|webp|gif|avif)$/i.test(filename.trim()))
-    .map(([title, filename]) => [title, {
-      url: './covers/' + encodeURIComponent(filename.trim()),
-      source: '사용자 지정 · 모든 기기 공통 표지',
-      type: 'webtoon',
-      shared: true,
-      filenameOnly: true,
-    }])),
-  "2020": {
-    "url": "./covers/book-013.jpg",
-    "source": "레진 공식 · 2020 공개 Introduction판 웹툰 세로 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 960,
-    "revision": "3f928c5110da"
-  },
-  "4주애인": {
-    "url": "./covers/book-052.jpg",
-    "source": "웹툰가이드 · 웹툰 시즌1·2 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 703,
-    "revision": "c98d0e051438"
-  },
-  "강아지는 건드리지 마라": {
-    "url": "./covers/book-017.jpg",
-    "source": "투유드림 · 강아지는 건드리지 마라 공식 제작사 소개 표지",
-    "type": "webtoon",
-    "width": 860,
-    "height": 1161,
-    "revision": "ef5a82ddd830"
-  },
-  "개나리가 떨어진 길": {
-    "url": "./covers/book-068.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "cf2fe91035f4"
-  },
-  "곽하준 관찰일지": {
-    "url": "./covers/book-038.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "40616c11ca4e"
-  },
-  "귀태": {
-    "url": "./covers/book-093.jpg",
-    "source": "레진코믹스 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "1124c3dc1a84"
-  },
-  "그 귀족가 형제들의 사정": {
-    "url": "./covers/book-033.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "fd24121055aa"
-  },
-  "그놈은 공이었다": {
-    "url": "./covers/book-109.jpg",
-    "source": "레진 글로벌 · 그놈은 공이었다(Topsy-Turvy) 웹툰 공식 세로 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "c59313dd82d7"
-  },
-  "그놈이 그놈이다": {
-    "url": "./covers/book-045.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 679,
-    "revision": "618ca879a209"
-  },
-  "꿈자리가 이상한데요?!": {
-    "url": "./covers/book-007.jpg",
-    "source": "교보ebook · 웹툰 표지",
-    "type": "webtoon",
-    "width": 458,
-    "height": 664,
-    "revision": "9ec3955ec3b9"
-  },
-  "나만의 계약천사": {
-    "url": "./covers/book-110.jpg",
-    "source": "미스터블루 공식 모바일 웹툰 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1073,
-    "revision": "4e28f7a747f7"
-  },
-  "남의 BL 만화": {
-    "url": "./covers/book-053.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 678,
-    "revision": "7814689ba0fc"
-  },
-  "내 쥐는 S급 각성자": {
-    "url": "./covers/book-026.jpg",
-    "source": "리디 · 웹툰 표지 · 일반판",
-    "type": "webtoon",
-    "width": 480,
-    "height": 679,
-    "revision": "8fa27bfdbba3"
-  },
-  "너무 가까운 이웃": {
-    "url": "./covers/book-098.jpg",
-    "source": "레진 공식 · Nice to See You 공개 Introduction판 웹툰 세로 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "6aae0f907b73"
-  },
-  "녹색전상": {
-    "url": "./covers/book-063.jpg",
-    "source": "Goodreads · 녹색전상 웹툰 단행본 1권 표지",
-    "type": "webtoon",
-    "width": 500,
-    "height": 702,
-    "revision": "5b1c312e685d"
-  },
-  "농담이 진담된다": {
-    "url": "./covers/book-105.jpg",
-    "source": "미스터블루 · 웹툰 세로 대표 표지",
-    "type": "webtoon",
-    "width": 580,
-    "height": 838,
-    "revision": "bbe64bf8aab4"
-  },
-  "더티 하이": {
-    "url": "./covers/book-112.jpg",
-    "source": "웹툰가이드 · 더티 하이 웹툰/만화 작품 표지, 리디 공식 웹툰 메타데이터 대조",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "37ae9d9a502f"
-  },
-  "데드맨 스위치": {
-    "url": "./covers/book-076.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 149,
-    "height": 216,
-    "revision": "37c4123da543"
-  },
-  "도깨비도 수풀이 있어야 모인다": {
-    "url": "./covers/book-037.jpg",
-    "source": "레진코믹스 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "7beec11c9f7f"
-  },
-  "드라이버스 하이": {
-    "url": "./covers/book-032.jpg",
-    "source": "레진코믹스 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "cec58aea7cae"
-  },
-  "등쳐먹는 연애": {
-    "url": "./covers/book-082.jpg",
-    "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "0a9cbc56fbbe"
-  },
-  "러브레미디": {
-    "url": "./covers/book-096.jpg",
-    "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "69738316a685"
-  },
-  "마이크 없이도 들려": {
-    "url": "./covers/book-001.jpg",
-    "source": "레진 · 웹툰 표지 · 일반판",
-    "type": "webtoon",
-    "width": 720,
-    "height": 960,
-    "revision": "22750db3ff41"
-  },
-  "망령이 부르는 저택": {
-    "url": "./covers/book-031.jpg",
-    "source": "미스터블루 · 웹툰 세로 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1024,
-    "revision": "e8dd3acbd7df"
-  },
-  "멍멍냥냥": {
-    "url": "./covers/book-049.jpg",
-    "source": "웹툰가이드 · 웹툰 세로 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "3cc8b870d93d"
-  },
-  "문제적 선도활동": {
-    "url": "./covers/book-106.jpg",
-    "source": "레진 글로벌 · 웹툰 세로 대표 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "ff443907cc2b"
-  },
-  "물가의 밤": {
-    "url": "./covers/book-003.jpg",
-    "source": "레진 글로벌 · 물가의 밤 공식 소개판 세로 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "4b56329b20d0"
-  },
-  "범을 길들이는 요령": {
-    "url": "./covers/book-024.jpg",
-    "source": "왓챠피디아 · 범을 길들이는 요령 원본 정사각 대표 이미지",
-    "type": "webtoon",
-    "width": 490,
-    "height": 490,
-    "revision": "be413c9a9102"
-  },
-  "부서진 소년": {
-    "url": "./covers/book-094.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "e2abbd1b71fc",
-    "shared": true
-  },
-  "비상! 청춘기록부": {
-    "url": "./covers/book-111.jpg",
-    "source": "리디 공식 본편 시리즈 표지",
-    "type": "webtoon",
-    "width": 960,
-    "height": 1392,
-    "revision": "f0d4cf95e69e"
-  },
-  "비엘로 빌런 탈출": {
-    "url": "./covers/book-057.jpg",
-    "source": "위습 · 웹툰 세로 포스터",
-    "type": "webtoon",
-    "width": 384,
-    "height": 768,
-    "revision": "baeffddb9cc5"
-  },
-  "빙의한 소설의 분위기가 위기": {
-    "url": "./covers/book-059.jpg",
-    "source": "리디 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 694,
-    "revision": "0b6288bb4f86"
-  },
-  "뿌리 없는 나무": {
-    "url": "./covers/book-065.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "d112a4c9075f"
-  },
-  "서버 1위 힐러지만 힐은 못합니다": {
-    "url": "./covers/book-040.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "79464b115cc1"
-  },
-  "설공찬전": {
-    "url": "./covers/book-107.jpg",
-    "source": "리디 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 655,
-    "revision": "46f5bcea462f"
-  },
-  "소꿉친구의 가이드가 되었다": {
-    "url": "./covers/book-055.png",
-    "source": "bilibili 만화 · 중국 원판 공식 세로 표지",
-    "type": "webtoon",
-    "width": 1455,
-    "height": 1941,
-    "revision": "46098e84519c"
-  },
-  "수화": {
-    "url": "./covers/book-021.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 972,
-    "revision": "d630ee9c2e6e",
-    "shared": true
-  },
-  "스테이지 비하인드": {
-    "url": "./covers/book-027.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 720,
-    "revision": "5d4c3defa77b"
-  },
-  "시금치 꽃다발": {
-    "url": "./covers/book-011.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 736,
-    "height": 530,
-    "revision": "bb41f39ab930",
-    "shared": true
-  },
-  "시나브로": {
-    "url": "./covers/book-075.jpg",
-    "source": "리디 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "85b18ebc8373"
-  },
-  "시맨틱 에러": {
-    "url": "./covers/book-074.jpg",
-    "source": "리디 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 685,
-    "revision": "c81e9635e17d"
-  },
-  "식후경": {
-    "url": "./covers/book-015.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 1280,
-    "height": 1092,
-    "revision": "39f5b97d2bef",
-    "shared": true
-  },
-  "심연에서는 양을 따라가세요": {
-    "url": "./covers/book-016.jpg",
-    "source": "리디 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 660,
-    "revision": "4f69d3ab6351"
-  },
-  "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!": {
-    "url": "./covers/book-023.webp",
-    "source": "봄툰 CDN · 웹툰 대표 이미지 (공개 작가 서지에서 발견)",
-    "type": "webtoon",
-    "width": 315,
-    "height": 415,
-    "revision": "afa00cfea6b5"
-  },
-  "악역, 나 못 하겠어": {
-    "url": "./covers/book-081.jpg",
-    "source": "리디 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "abedd4aca6a2"
-  },
-  "안티피티": {
-    "url": "./covers/book-036.jpg",
-    "source": "레진코믹스 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "88bcba55acff"
-  },
-  "알파 트라우마": {
-    "url": "./covers/book-020.jpg",
-    "source": "리디 · 웹툰 표지 · 일반판",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "920e0c25ca30"
-  },
-  "야화첩": {
-    "url": "./covers/book-004.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 960,
-    "revision": "cfdaa86cc20f",
-    "shared": true
-  },
-  "엔네아드(ENNEAD)": {
-    "url": "./covers/book-066.jpg",
-    "source": "미스터블루 · 엔네아드 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1040,
-    "revision": "28f8d3872dab"
-  },
-  "엔젤 버디": {
-    "url": "./covers/book-103.jpg",
-    "source": "카카오페이지 · 웹툰 대표 이미지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 972,
-    "revision": "efe2ea60c6b4"
-  },
-  "여름 하늘 소낙비": {
-    "url": "./covers/book-062.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "e3cb210d0788"
-  },
-  "연애 지상주의 구역": {
-    "url": "./covers/book-009.jpg",
-    "source": "리디 · 웹툰 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 679,
-    "revision": "5b2e0d379eb2"
-  },
-  "열여덟의 침대": {
-    "url": "./covers/book-113.jpg",
-    "source": "미스터블루 · 열여덟의 침대 [개정판] 공식 웹툰 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1073,
-    "revision": "3249cb140904"
-  },
-  "옆집 동생이 뱀파이어면 어떡하죠?!": {
-    "url": "./covers/book-044.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 144,
-    "height": 216,
-    "revision": "31dfa5d1bdf3"
-  },
-  "오류탐구영역": {
-    "url": "./covers/book-047.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "5ea87528928c"
-  },
-  "오싹한 베이비": {
-    "url": "./covers/book-090.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 이미지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "775dcb4ef5d1"
-  },
-  "오컬트 로맨틱 코미디!": {
-    "url": "./covers/book-060.jpg",
-    "source": "Tapas · 공식 영문 웹툰 표지",
-    "type": "webtoon",
-    "width": 400,
-    "height": 600,
-    "revision": "8f3ba7fe4f32"
-  },
-  "우렁강도": {
-    "url": "./covers/book-050.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 694,
-    "revision": "19b85baacef5"
-  },
-  "우애 깊은 형제": {
-    "url": "./covers/book-070.webp",
-    "source": "꼬냥 작가 · 웹툰 우애 깊은 형제 공개 런칭 표지",
-    "type": "webtoon",
-    "width": 485,
-    "height": 680,
-    "revision": "cb3c8a060b24"
-  },
-  "원룸 조교님": {
-    "url": "./covers/book-010.jpg",
-    "source": "교보문고 · 원룸 조교님 웹툰 단행본1권 세로 표지",
-    "type": "webtoon",
-    "width": 900,
-    "height": 1260,
-    "revision": "7f33527216fd"
-  },
-  "위아영": {
-    "url": "./covers/book-056.jpg",
-    "source": "카카오웹툰 · 정사각형 대표 이미지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 600,
-    "revision": "8f10e98481c8"
-  },
-  "위험한 편의점": {
-    "url": "./covers/book-091.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 이미지",
-    "type": "webtoon",
-    "width": 151,
-    "height": 216,
-    "revision": "0bfa15efacec"
-  },
-  "유언 때문에 죽는 건 잠깐 미뤘습니다": {
-    "url": "./covers/book-006.jpg",
-    "source": "리디 · 웹툰 표지 · 일반판",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "9998365ea51a"
-  },
-  "일간알바": {
-    "url": "./covers/book-069.jpg",
-    "source": "리디 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "5bd3daccf7af"
-  },
-  "자두사탕러브": {
-    "url": "./covers/book-073.jpg",
-    "source": "미스터블루 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 580,
-    "height": 838,
-    "revision": "7e61c9672752"
-  },
-  "조개소년": {
-    "url": "./covers/book-051.jpg",
-    "source": "웹툰가이드 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "aa559f575d58"
-  },
-  "좋아하는 강아지 있어?": {
-    "url": "./covers/book-019.jpg",
-    "source": "웹툰가이드 · 웹툰 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1030,
-    "revision": "c9ee14983d9b"
-  },
-  "주의 평화": {
-    "url": "./covers/book-079.jpg",
-    "source": "웹툰가이드 · 정사각형 대표 이미지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 720,
-    "revision": "a510b37c0503"
-  },
-  "죽이는 관계": {
-    "url": "./covers/book-002.jpg",
-    "source": "웹툰가이드 · 웹툰 표지",
-    "type": "webtoon",
-    "width": 152,
-    "height": 211,
-    "revision": "94eda2b7bbe8"
-  },
-  "집사랑": {
-    "url": "./covers/book-086.jpg",
-    "source": "레진코믹스 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "a850e49d6bb1"
-  },
-  "징크스": {
-    "url": "./covers/book-041.jpg",
-    "source": "레진코믹스 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "ce510bae46b2"
-  },
-  "창 너머 창": {
-    "url": "./covers/book-046.jpg",
-    "source": "네이버 시리즈 · 웹툰 개정판 세로 표지",
-    "type": "webtoon",
-    "width": 1440,
-    "height": 1944,
-    "revision": "4f2a5972ec82"
-  },
-  "채귀": {
-    "url": "./covers/book-042.jpg",
-    "source": "리디 · 웹툰 공식 세로 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 651,
-    "revision": "ab4f989e7018"
-  },
-  "체험! XX의 현장": {
-    "url": "./covers/book-080.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1030,
-    "revision": "451c3c505c69"
-  },
-  "최애가 소꿉친구라 덕질 난이도 최악": {
-    "url": "./covers/book-101.jpg",
-    "source": "미스터블루 · 웹툰 세로 대표 표지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 1024,
-    "revision": "133c71cc18e9"
-  },
-  "킬링 스토킹": {
-    "url": "./covers/book-092.jpg",
-    "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "f0a2acdf8e9b"
-  },
-  "탑알바입니다": {
-    "url": "./covers/book-071.png",
-    "source": "CRACKENT · 웹툰 공식 세로 표지",
-    "type": "webtoon",
-    "width": 890,
-    "height": 1334,
-    "revision": "76069ec12894"
-  },
-  "패션(PASSION)": {
-    "url": "./covers/book-064.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 표지 (시즌1)",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "de27c41f8656"
-  },
-  "플라시보": {
-    "url": "./covers/book-067.jpg",
-    "source": "레진코믹스 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 840,
-    "height": 1120,
-    "revision": "ee6f551879ab"
-  },
-  "플레이어로 살아남는 방법": {
-    "url": "./covers/book-025.jpg",
-    "source": "리디 · 웹툰 표지 · 일반판",
-    "type": "webtoon",
-    "width": 480,
-    "height": 679,
-    "revision": "7ccb183d06c2"
-  },
-  "피그말리온": {
-    "url": "./covers/book-058.jpg",
-    "source": "네이버 시리즈 · 웹툰 개정판 표지",
-    "type": "webtoon",
-    "width": 1440,
-    "height": 2000,
-    "revision": "35931917af99"
-  },
-  "피옌피옌": {
-    "url": "./covers/book-048.jpg",
-    "source": "레진코믹스 · 웹툰 해외 소개판 세로 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "9f2ca15a0b92"
-  },
-  "피자배달부와 골드팰리스": {
-    "url": "./covers/book-061.jpg",
-    "source": "웹툰가이드 · 웹툰 시즌1 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "515efb43e363"
-  },
-  "하사님, 비누 주워주시겠습니까?": {
-    "url": "./covers/book-104.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 이미지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 720,
-    "revision": "e60b26f60278"
-  },
-  "하이펄스": {
-    "url": "./covers/book-029.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "1b1768b3f710"
-  },
-  "해빙곡선": {
-    "url": "./covers/book-043.jpg",
-    "source": "공개 작품 소개 · 웹툰 세로 표지",
-    "type": "webtoon",
-    "width": 600,
-    "height": 1021,
-    "revision": "c8574b43cdf5"
-  },
-  "해의 흔적": {
-    "url": "./covers/book-008.jpg",
-    "source": "리디 · 웹툰 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "8dd5f3632e53"
-  },
-  "해피투게더": {
-    "url": "./covers/book-014.jpg",
-    "source": "예스24 · 해피투게더 웹툰 단행본 1권 표지",
-    "type": "webtoon",
-    "width": 845,
-    "height": 1200,
-    "revision": "d369f8ba630e"
-  },
-  "허상의 관계": {
-    "url": "./covers/book-054.jpg",
-    "source": "네이버 시리즈 · 웹툰 세로 표지",
-    "type": "webtoon",
-    "width": 1440,
-    "height": 2000,
-    "revision": "d1c7b7b6ff8c"
-  },
-  "헌터는 조용히 살고 싶다": {
-    "url": "./covers/book-005.jpg",
-    "source": "리디 · 웹툰 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "c96fb72267b8"
-  },
-  "호랑이 생일 떡": {
-    "url": "./covers/book-102.jpg",
-    "source": "웹툰가이드 · 웹툰 대표 이미지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "52b98824dfd2"
-  },
-  "홍실퀘스트": {
-    "url": "./covers/book-028.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 1024,
-    "height": 1280,
-    "revision": "9b401230329a",
-    "shared": true
-  },
-  "히기에이아": {
-    "url": "./covers/book-108.jpg",
-    "source": "웹툰가이드 · 히기에이아 웹툰 대표 이미지",
-    "type": "webtoon",
-    "width": 720,
-    "height": 720,
-    "revision": "df5e31103d01"
-  },
-  "DIE LOVE(다이 러브)": {
-    "url": "./covers/book-039.jpg",
-    "source": "리디 · 웹툰 공식 대표 표지",
-    "type": "webtoon",
-    "width": 480,
-    "height": 696,
-    "revision": "e0a8229da70b"
-  },
-  "Mr.A's Farm": {
-    "url": "./covers/book-099.jpg",
-    "source": "사용자 제공 · 모든 기기 공통 표지",
-    "type": "webtoon",
-    "width": 312,
-    "height": 312,
-    "revision": "794dbe6e4f45",
-    "shared": true
-  }
-});
+    .map(([title, filename]) => {
+      const url = './covers/' + encodeURIComponent(filename.trim());
+      const original = window.SHELF_COVER_METADATA?.[title];
+      return [title, original?.url === url ? original : {
+        url,
+        source: '사용자 지정 · 모든 기기 공통 표지',
+        type: 'webtoon',
+        shared: true,
+        filenameOnly: true,
+      }];
+    })
+));

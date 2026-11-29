@@ -4,10 +4,10 @@ import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const catalogue = vm.createContext({ window: {} });
-for (const filename of ['data.js', 'covers.js']) {
+for (const filename of ['data.js', 'cover-metadata.js', 'covers.js']) {
   vm.runInContext(await readFile(new URL(filename, root), 'utf8'), catalogue, { filename });
 }
-const { SHELF_DATA: data, SHELF_COVERS: manifest } = catalogue.window;
+const { SHELF_DATA: data, SHELF_COVERS: manifest, SHELF_COVER_METADATA: metadata, SHELF_COVER_FILES: slots } = catalogue.window;
 const selections = JSON.parse(await readFile(new URL('covers/user-selections.json', root), 'utf8')).items;
 const app = await readFile(new URL('app.js', root), 'utf8');
 const start = app.indexOf('  function currentCover(item) {');
@@ -24,30 +24,35 @@ function device(saved, covers = manifest) {
   vm.runInContext(app.slice(start, end), context, { filename: 'app.js:currentCover' });
   return context;
 }
-const phone = device(selections.map(selection => [selection.id, `blob:old-phone-${selection.id}`]));
-const tablet = device(selections.map(selection => [selection.id, `blob:old-tablet-${selection.id}`]));
-for (const selection of selections) {
-  const item = data.items.find(candidate => candidate.id === selection.id);
-  assert.equal(phone.currentCover(item).url, selection.url, 'Old phone photo replaced the shared selection');
-  assert.equal(tablet.currentCover(item).url, selection.url, 'Old tablet photo replaced the shared selection');
-  phone.failedCoverUrls.add(selection.url);
+const sharedItems = data.items.filter(item => manifest[item.title]?.shared);
+const phone = device(sharedItems.map(item => [item.id, `blob:old-phone-${item.id}`]));
+const tablet = device(sharedItems.map(item => [item.id, `blob:old-tablet-${item.id}`]));
+for (const item of sharedItems) {
+  const url = manifest[item.title].url;
+  assert.equal(phone.currentCover(item).url, url, 'Old phone photo replaced the configured shared cover');
+  assert.equal(tablet.currentCover(item).url, url, 'Old tablet photo replaced the configured shared cover');
+  phone.failedCoverUrls.add(url);
   assert.equal(phone.currentCover(item), null, 'A failed shared image must not silently revert to an old private photo');
 }
-const ordinary = data.items.find(item => !manifest[item.title]?.shared);
-const privateDevice = device([[ordinary.id, 'blob:private-image']]);
-assert.equal(privateDevice.currentCover(ordinary).url, 'blob:private-image', 'Other works must retain private image choices');
-console.log('Cover policy verified: shared choices match across devices, stale private photos cannot override them, and other private choices remain supported.');
+const ordinary = data.items.find(item => !manifest[item.title]?.shared) || data.items[0];
+const privateManifest = { ...manifest };
+delete privateManifest[ordinary.title];
+const privateDevice = device([[ordinary.id, 'blob:private-image']], privateManifest);
+assert.equal(privateDevice.currentCover(ordinary).url, 'blob:private-image', 'Works without a shared cover must retain private image choices');
+console.log('Cover policy verified: active shared choices match across devices, stale private photos cannot override them, and private choices remain supported.');
 
-// Load the real manifest with a simulated edit to its filename-only section.
+// Load the real compiler with simulated edits to the single filename list.
 const coverScript = await readFile(new URL('covers.js', root), 'utf8');
-const slots = catalogue.window.SHELF_COVER_FILES;
+const metadataSnapshot = JSON.stringify(metadata);
+for (const item of data.items) assert(Object.hasOwn(slots, item.title), `Missing editable filename slot: ${item.title}`);
+assert.equal(Object.keys(slots).length, data.items.length, 'The filename list must contain every work exactly once');
 const pending = JSON.parse(await readFile(new URL('covers/pending.json', root), 'utf8'));
-for (const item of pending) assert(Object.hasOwn(slots, item.title), `Missing editable filename slot: ${item.title}`);
-const slotTitle = Object.keys(slots)[0];
-const slotItem = data.items.find(item => item.title === slotTitle);
+const slotItem = data.items.find(item => !metadata[item.title] && pending.some(candidate => candidate.title === item.title));
+assert(slotItem, 'A previously unregistered work is needed to verify filename additions');
+const slotTitle = slotItem.title;
 function configured(files) {
   let settings;
-  const window = {};
+  const window = { SHELF_COVER_METADATA: metadata };
   Object.defineProperty(window, 'SHELF_COVER_FILES', {
     get: () => settings,
     set: defaults => { settings = { ...defaults, ...files }; },
@@ -69,6 +74,22 @@ const manualDevice = device([[slotItem.id, 'blob:old-private-cover']], manualMan
 assert.equal(manualDevice.currentCover(slotItem).url, manual.url, 'Configured cover should be shared across devices');
 manualDevice.failedCoverUrls.add(manual.url);
 assert.equal(manualDevice.currentCover(slotItem), null, 'A missing configured file should fall back to the title card');
-const protectedTitle = selections[0].title;
-assert.equal(JSON.stringify(configured({ [protectedTitle]: 'another.jpg' })[protectedTitle]), JSON.stringify(manifest[protectedTitle]), 'Filename edits must not overwrite existing registered covers');
-console.log(`Filename slots verified: ${pending.length} pending works; blanks, local filename encoding, invalid paths, shared priority, and protected covers.`);
+
+// A user can replace or clear an existing selection without modifying its preserved original.
+const selectedItem = data.items.find(item => item.title === selections[0].title);
+const original = metadata[selectedItem.title];
+const replacementManifest = configured({ [selectedItem.title]: 'replacement.JPG' });
+const replacement = replacementManifest[selectedItem.title];
+assert.equal(replacement.url, './covers/replacement.JPG');
+assert.equal(replacement.filenameOnly, true);
+assert.equal(replacement.shared, true);
+const replacementDevice = device([[selectedItem.id, 'blob:old-private-cover']], replacementManifest);
+assert.equal(replacementDevice.currentCover(selectedItem).url, replacement.url, 'An explicit filename edit must replace the old shared selection');
+const clearedManifest = configured({ [selectedItem.title]: '' });
+assert.equal(clearedManifest[selectedItem.title], undefined, 'An empty filename must clear an existing cover');
+assert.equal(device([], clearedManifest).currentCover(selectedItem), null, 'A cleared cover should show its title card');
+assert.equal(device([[selectedItem.id, 'blob:private-image']], clearedManifest).currentCover(selectedItem).url, 'blob:private-image', 'Clearing a shared cover must preserve independent private images');
+const originalFilename = decodeURIComponent(original.url.slice('./covers/'.length));
+assert.equal(JSON.stringify(configured({ [selectedItem.title]: originalFilename })[selectedItem.title]), JSON.stringify(original), 'Restoring the original filename must restore its recorded dimensions, revision, and shared policy');
+assert.equal(JSON.stringify(metadata), metadataSnapshot, 'Filename edits must never mutate stored original metadata');
+console.log(`Filename settings verified: ${data.items.length} works; additions, replacements, clearing, filename encoding, shared priority, and preserved metadata.`);

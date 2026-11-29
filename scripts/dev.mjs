@@ -20,6 +20,7 @@ const files = new Map([
   ['/app.js', ['app.js', 'text/javascript; charset=utf-8']],
   ['/data.js', ['data.js', 'text/javascript; charset=utf-8']],
   ['/covers.js', ['covers.js', 'text/javascript; charset=utf-8']],
+  ['/cover-metadata.js', ['cover-metadata.js', 'text/javascript; charset=utf-8']],
   ['/favicon.svg', ['favicon.svg', 'image/svg+xml']],
 ]);
 
