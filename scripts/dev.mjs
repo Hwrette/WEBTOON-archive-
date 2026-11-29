@@ -28,10 +28,12 @@ const server = createServer(async (request, response) => {
     response.writeHead(405, { Allow: 'GET, HEAD' }).end();
     return;
   }
-  const pathname = new URL(request.url, 'http://localhost').pathname;
-  const assetMatch = /^\/covers\/(book-\d{3}\.(jpg|jpeg|png|webp|avif|gif))$/.exec(pathname);
+  let pathname;
+  try { pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname); }
+  catch (_) { response.writeHead(400).end('Invalid URL'); return; }
+  const assetMatch = /^\/covers\/([^/\\\u0000-\u001f\u007f]+\.(jpg|jpeg|png|webp|avif|gif))$/i.exec(pathname);
   const imageTypes = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', avif: 'image/avif', gif: 'image/gif' };
-  const file = files.get(pathname) || (assetMatch ? [`covers/${assetMatch[1]}`, imageTypes[assetMatch[2]]] : null);
+  const file = files.get(pathname) || (assetMatch ? [`covers/${encodeURIComponent(assetMatch[1])}`, imageTypes[assetMatch[2].toLowerCase()]] : null);
   if (!file) { response.writeHead(404).end('Not found'); return; }
   try {
     const body = await readFile(fileURLToPath(new URL(file[0], root)));

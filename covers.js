@@ -1,5 +1,41 @@
+/* 표지 파일명 입력: 아래 빈 따옴표 안에 covers 폴더에 올린 파일명만 적으세요.
+ * 예: "my-cover.jpg" (폴더 경로 없이 확장자까지 입력)
+ * 빈칸이면 미등록 상태를 유지합니다. 이미지 크기·해시는 입력하지 않아도 됩니다.
+ * 같은 파일을 교체할 때는 새 파일명으로 올려 주세요.
+ */
+window.SHELF_COVER_FILES = Object.freeze({
+  "광란열차": "",
+  "남주와 침대에서 뒹굴었다": "",
+  "방 건너 방": "",
+  "바할의 짐승은 먹잇감을 놓치지 않는다": "",
+  "진비서 감금일지": "",
+  "비누 줍지 마세요": "",
+  "쌍방울뎐(청록연가)": "",
+  "고추실종사건": "",
+  "마왕님의 이중생활": "",
+  "풀북": "",
+  "소꿉친구와 감금당했다": "",
+  "그래서 누가 깔린건데?": "",
+  "스미르나 앤 카프리": "",
+  "피보다 진한 가이드": "",
+  "골든 콤플렉스": "",
+  "스윗 슈가 캔디맨": "",
+  "삼팔": "",
+  "칠섹팔섹": ""
+});
+
 /* 로컬 웹툰 이미지. shared=true는 사용자 지정 공통 표지로 개인 선택보다 우선합니다. */
 window.SHELF_COVERS = Object.freeze({
+  // 파일명으로 등록한 표지는 원본 이미지의 실제 비율을 사용합니다.
+  ...Object.fromEntries(Object.entries(window.SHELF_COVER_FILES)
+    .filter(([, filename]) => typeof filename === 'string' && /^[^/\\\u0000-\u001f\u007f]+\.(?:jpe?g|png|webp|gif|avif)$/i.test(filename.trim()))
+    .map(([title, filename]) => [title, {
+      url: './covers/' + encodeURIComponent(filename.trim()),
+      source: '사용자 지정 · 모든 기기 공통 표지',
+      type: 'webtoon',
+      shared: true,
+      filenameOnly: true,
+    }])),
   "마이크 없이도 들려": {
     "url": "./covers/book-001.jpg",
     "source": "레진 · 웹툰 표지 · 일반판",

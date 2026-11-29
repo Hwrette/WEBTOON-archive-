@@ -25,21 +25,36 @@ for (const item of data.items) {
 for (const group of data.groups) assert.equal(data.groupCounts[group.id], data.items.filter(item => item.groups.includes(group.id)).length, `Stale group count: ${group.id}`);
 const files = new Set();
 const coverRoot = await realpath(new URL('covers/', root));
+const filenameSlots = context.window.SHELF_COVER_FILES || {};
+for (const [title, filename] of Object.entries(filenameSlots)) {
+  assert(data.items.some(item => item.title === title), `Unknown filename slot: ${title}`);
+  assert.equal(typeof filename, 'string', `Filename must be text: ${title}`);
+  if (!filename.trim()) continue;
+  assert(/^[^/\\\u0000-\u001f\u007f]+\.(?:jpe?g|png|webp|gif|avif)$/i.test(filename.trim()), `Use only an image filename from covers/: ${title}`);
+}
 for (const [title, cover] of Object.entries(covers)) {
   const item = data.items.find(candidate => candidate.title === title);
   assert(item, `Cover title is absent from catalogue: ${title}`);
   assert.equal(cover.type, 'webtoon', `Cover must be a verified webtoon: ${title}`);
   assert(cover.source?.trim(), `Cover source is missing: ${title}`);
-  assert(new RegExp(`^\\./covers/${item.id}\\.(jpg|jpeg|png|webp|avif|gif)$`).test(cover.url), `Cover must use its local item filename: ${title}`);
+  if (cover.filenameOnly === true) {
+    assert(filenameSlots[title]?.trim(), `Missing configured filename: ${title}`);
+    assert.equal(cover.url, './covers/' + encodeURIComponent(filenameSlots[title].trim()), `Unexpected filename path: ${title}`);
+    assert.equal(cover.shared, true, `Configured cover must be shared: ${title}`);
+  } else {
+    assert(new RegExp(`^\\./covers/${item.id}\\.(jpg|jpeg|png|webp|avif|gif)$`).test(cover.url), `Cover must use its local item filename: ${title}`);
+  }
   const path = await realpath(new URL(cover.url, root));
   assert(path.startsWith(coverRoot + sep), `Cover path escapes directory: ${title}`);
   assert(!files.has(path), `Duplicate cover path: ${title}`);
   files.add(path);
   const bytes = await readFile(path);
-  assert(Number.isInteger(cover.width) && cover.width > 0 && Number.isInteger(cover.height) && cover.height > 0, `Missing image dimensions: ${title}`);
-  assert.equal(cover.revision, createHash('sha256').update(bytes).digest('hex').slice(0, 12), `Stale image revision: ${title}`);
+  if (cover.filenameOnly !== true) {
+    assert(Number.isInteger(cover.width) && cover.width > 0 && Number.isInteger(cover.height) && cover.height > 0, `Missing image dimensions: ${title}`);
+    assert.equal(cover.revision, createHash('sha256').update(bytes).digest('hex').slice(0, 12), `Stale image revision: ${title}`);
+  }
   assert(bytes.length >= 100 && bytes.length < 12 * 1024 * 1024, `Invalid image size: ${title}`);
-  const extension = cover.url.split('.').at(-1);
+  const extension = cover.url.split('.').at(-1).toLowerCase();
   const signatures = {
     jpg: bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff,
     jpeg: bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff,
@@ -68,5 +83,5 @@ for (const selection of selections.items) {
   const bytes = await readFile(new URL(selection.url, root));
   assert.equal(createHash('sha256').update(bytes).digest('hex'), selection.sha256, `User-selected original image was replaced: ${item.title}`);
 }
-console.log(`Content verified: ${data.items.length} titles; ${files.size} local webtoon images with original dimensions; no external image URLs.`);
+console.log(`Content verified: ${data.items.length} titles; ${files.size} local webtoon images; no external image URLs.`);
 console.log(`User selections verified: ${selections.items.length} unchanged original files with shared priority.`);
