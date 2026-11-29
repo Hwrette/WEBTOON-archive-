@@ -42,6 +42,11 @@
   let swipeStart = null;
 
   const normalize = value => value.normalize('NFKC').toLocaleLowerCase('ko-KR').replace(/\s+/g, '');
+  // Motion is optional: browsing and saved images remain usable if effects are unavailable.
+  function motion(method, ...args) {
+    try { return window.ShelfMotion?.[method]?.(...args); }
+    catch (_) { return null; }
+  }
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -210,6 +215,7 @@
   }
 
   function render() {
+    const motionSnapshot = motion('capture', shelf);
     const focusedId = document.activeElement?.closest('.card-button')?.dataset.itemId;
     const query = normalize(state.query);
     visibleItems = data.items.filter(item =>
@@ -226,6 +232,7 @@
       visibleItems.sort((a, b) => a.title.localeCompare(b.title, 'ko-KR', { numeric: true }) || originalIndex.get(a.id) - originalIndex.get(b.id));
     }
     shelf.replaceChildren(...visibleItems.map(createCard));
+    motion('play', shelf, motionSnapshot);
     if (focusedId) (cardForId(focusedId) || search).focus({ preventScroll: true });
     emptyState.hidden = visibleItems.length !== 0;
     const label = state.group === 'all' ? '전체' : groupById.get(state.group).label;
@@ -246,6 +253,7 @@
 
   function selectDetail(index) {
     if (index < 0 || index >= detailItems.length) return;
+    const wasOpen = dialog.open;
     detailIndex = index;
     selectedItem = detailItems[index];
     focusReturnItemId = selectedItem.id;
@@ -268,13 +276,16 @@
     const position = document.querySelector('#detail-position');
     if (position) position.textContent = `${detailIndex + 1} / ${detailItems.length}`;
     updateCoverInfo();
+    if (wasOpen) motion('detail', detailArt);
   }
 
   function showDetail(item) {
+    const origin = cardForId(item.id)?.querySelector('.card-art')?.getBoundingClientRect();
     detailItems = visibleItems.slice();
     selectDetail(detailItems.findIndex(candidate => candidate.id === item.id));
     setZoom(false);
     dialog.showModal();
+    motion('open', dialog, detailArt, origin);
     document.body.classList.add('dialog-open');
     document.querySelector('#close-dialog').focus({ preventScroll: true });
   }
@@ -291,12 +302,14 @@
 
   function setDensity(density) {
     if (!allowedDensities.has(density)) return;
+    const motionSnapshot = motion('capture', shelf);
     state.density = density;
     document.documentElement.dataset.density = density;
     for (const button of document.querySelectorAll('[data-density]')) {
       if (button === document.documentElement) continue;
       button.setAttribute('aria-pressed', String(button.dataset.density === density));
     }
+    motion('play', shelf, motionSnapshot);
   }
 
   function nextMutation(id) {

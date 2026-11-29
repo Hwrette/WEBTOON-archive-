@@ -8,10 +8,12 @@
     <title>책갈피 · 나의 웹툰 책장</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css?v=missing-works-13" />
+    <link rel="stylesheet" href="./experience.css?v=interactive-bookshelf-16" />
     <script src="./data.js?v=paused-gong-15" defer></script>
     <script src="./cover-metadata.js?v=unified-cover-list-14" defer></script>
     <script src="./covers.js?v=cover-prefix-15" defer></script>
-    <script src="./app.js?v=missing-works-13" defer></script>
+    <script src="./motion.js?v=interactive-bookshelf-16" defer></script>
+    <script src="./app.js?v=interactive-bookshelf-16" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
@@ -20,27 +22,34 @@
         <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.5h10v17L12 17l-5 3.5v-17Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
         <span>책갈피<span class="brand-caption">MY WEBTOON SHELF</span></span>
       </a>
-      <span class="header-note">취향이 쌓이는 작은 공간</span>
+      <nav class="header-links" aria-label="주요 메뉴"><a href="#collection">내 책장</a><button type="button" class="header-search" data-focus-search>작품 찾기</button></nav>
     </header>
 
     <main class="page-width">
-      <section class="intro" aria-labelledby="page-title">
-        <div class="intro-copy">
-          <p class="eyebrow">나의 이야기 수집함</p>
-          <h1 id="page-title">읽어온 이야기,<br /><span>여기에 모아두기.</span></h1>
-          <p class="intro-description">그때까지 읽었던 작품부터, 잠깐 들러본 이야기까지.<br class="desktop-break" /> 확인된 표지를 모아 한눈에 둘러보세요.</p>
+      <section class="intro motion-hero" aria-labelledby="page-title">
+        <div class="intro-copy" data-reveal>
+          <p class="eyebrow">취향이 쌓이는 작은 공간</p>
+          <h1 id="page-title">좋아한 이야기,<br /><span>오래 머물도록.</span></h1>
+          <p class="intro-description">읽어온 작품부터 잠시 머문 이야기까지.<br />나만의 책장에서 다시 만나보세요.</p>
+          <div class="hero-actions"><a class="primary-link" href="#collection">내 책장 둘러보기</a><button class="secondary-link" type="button" data-focus-search>작품 검색</button></div>
         </div>
-        <div class="intro-art" aria-hidden="true">
-          <div class="art-circle"></div>
-          <div class="mini-book book-back"><span>ONE<br />MORE<br />CHAPTER.</span></div>
-          <div class="mini-book book-front"><span class="mini-book-top">MY LITTLE ARCHIVE</span><span class="book-flower">✳</span><span class="mini-book-bottom">이야기가<br />머무는 곳</span></div>
-          <span class="art-spark">✦</span>
+        <div class="hero-showcase" aria-hidden="true">
+          <div class="showcase-glow"></div>
+          <figure class="showcase-cover showcase-left"><img src="./covers/book-021.jpg" width="720" height="972" alt="" decoding="async" /><figcaption class="showcase-caption">수화</figcaption></figure>
+          <figure class="showcase-cover showcase-center"><img src="./covers/book-028.jpg" width="1024" height="1280" alt="" decoding="async" fetchpriority="high" /><figcaption class="showcase-caption">홍실퀘스트</figcaption></figure>
+          <figure class="showcase-cover showcase-right"><img src="./covers/book-099.jpg" width="312" height="312" alt="" decoding="async" /><figcaption class="showcase-caption">Mr.A’s Farm</figcaption></figure>
         </div>
+        <div class="hero-stats" data-reveal>
+          <div class="hero-stat"><strong data-hero-total>113</strong><span>모아둔 이야기</span></div>
+          <div class="hero-stat"><strong data-hero-covered>113</strong><span>표지로 만나는 작품</span></div>
+          <p>한 장의 표지에서,<br />다시 시작되는 이야기.</p>
+        </div>
+        <a class="hero-scroll-hint" href="#collection"><span>책장 펼쳐보기</span><span class="scroll-indicator" aria-hidden="true"></span></a>
       </section>
 
       <section id="collection" class="collection" aria-labelledby="collection-title">
-        <div class="collection-heading">
-          <div class="collection-title-wrap"><h2 id="collection-title" tabindex="-1">모아둔 작품</h2><span id="total-count" class="total-count"></span></div>
+        <div class="collection-heading" data-reveal>
+          <div class="collection-title-wrap"><h2 id="collection-title" tabindex="-1">나의 책장.</h2><span id="total-count" class="total-count"></span></div>
           <p class="collection-hint"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m11 3 5 5M9 17l-5-5M16 3v5h-5M4 17v-5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>카드를 누르면 크게 볼 수 있어요</p>
         </div>
         <div class="browse-controls">
