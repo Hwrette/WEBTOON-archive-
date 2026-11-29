@@ -60,11 +60,11 @@ function configured(files) {
   vm.runInNewContext(coverScript, { window }, { filename: 'covers.js' });
   return window.SHELF_COVERS;
 }
-for (const filename of ['', '   ', '../cover.jpg', 'folder/cover.jpg', 'folder\\cover.jpg', 'https://example.com/cover.jpg', 'cover.svg', 'cover.jpg?x=1']) {
+for (const filename of ['', '   ', './covers/', './covers/   ', 'cover.jpg', '../cover.jpg', './covers/../cover.jpg', './covers/folder/cover.jpg', './covers/folder\\cover.jpg', 'https://example.com/cover.jpg', './covers/cover.svg', './covers/cover.jpg?x=1']) {
   assert.equal(configured({ [slotTitle]: filename })[slotTitle], undefined, `Invalid or empty filename must stay unregistered: ${filename}`);
 }
-const filename = '내 표지 #1.JPG';
-const manualManifest = configured({ [slotTitle]: `  ${filename}  ` });
+const filename = '내 표지 #1%원본.JPG';
+const manualManifest = configured({ [slotTitle]: `./covers/  ${filename}  ` });
 const manual = manualManifest[slotTitle];
 assert.equal(manual.url, './covers/' + encodeURIComponent(filename), 'Filename should be trimmed and URL encoded');
 assert.equal(manual.filenameOnly, true);
@@ -78,18 +78,18 @@ assert.equal(manualDevice.currentCover(slotItem), null, 'A missing configured fi
 // A user can replace or clear an existing selection without modifying its preserved original.
 const selectedItem = data.items.find(item => item.title === selections[0].title);
 const original = metadata[selectedItem.title];
-const replacementManifest = configured({ [selectedItem.title]: 'replacement.JPG' });
+const replacementManifest = configured({ [selectedItem.title]: './covers/replacement.JPG' });
 const replacement = replacementManifest[selectedItem.title];
 assert.equal(replacement.url, './covers/replacement.JPG');
 assert.equal(replacement.filenameOnly, true);
 assert.equal(replacement.shared, true);
 const replacementDevice = device([[selectedItem.id, 'blob:old-private-cover']], replacementManifest);
 assert.equal(replacementDevice.currentCover(selectedItem).url, replacement.url, 'An explicit filename edit must replace the old shared selection');
-const clearedManifest = configured({ [selectedItem.title]: '' });
+const clearedManifest = configured({ [selectedItem.title]: './covers/' });
 assert.equal(clearedManifest[selectedItem.title], undefined, 'An empty filename must clear an existing cover');
 assert.equal(device([], clearedManifest).currentCover(selectedItem), null, 'A cleared cover should show its title card');
 assert.equal(device([[selectedItem.id, 'blob:private-image']], clearedManifest).currentCover(selectedItem).url, 'blob:private-image', 'Clearing a shared cover must preserve independent private images');
-const originalFilename = decodeURIComponent(original.url.slice('./covers/'.length));
-assert.equal(JSON.stringify(configured({ [selectedItem.title]: originalFilename })[selectedItem.title]), JSON.stringify(original), 'Restoring the original filename must restore its recorded dimensions, revision, and shared policy');
+const originalPath = './covers/' + decodeURIComponent(original.url.slice('./covers/'.length));
+assert.equal(JSON.stringify(configured({ [selectedItem.title]: originalPath })[selectedItem.title]), JSON.stringify(original), 'Restoring the original filename must restore its recorded dimensions, revision, and shared policy');
 assert.equal(JSON.stringify(metadata), metadataSnapshot, 'Filename edits must never mutate stored original metadata');
 console.log(`Filename settings verified: ${data.items.length} works; additions, replacements, clearing, filename encoding, shared priority, and preserved metadata.`);

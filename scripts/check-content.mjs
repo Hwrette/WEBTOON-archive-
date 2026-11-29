@@ -26,10 +26,12 @@ for (const item of data.items) {
 }
 for (const group of data.groups) assert.equal(data.groupCounts[group.id], data.items.filter(item => item.groups.includes(group.id)).length, `Stale group count: ${group.id}`);
 assert.equal(Object.keys(filenameSlots).length, data.items.length, 'Every work must have exactly one filename slot');
-for (const [title, filename] of Object.entries(filenameSlots)) {
+for (const [title, path] of Object.entries(filenameSlots)) {
   assert(itemByTitle.has(title), `Unknown filename slot: ${title}`);
-  assert.equal(typeof filename, 'string', `Filename must be text: ${title}`);
-  if (!filename.trim()) {
+  assert.equal(typeof path, 'string', `Cover path must be text: ${title}`);
+  assert(!path.trim() || path.startsWith('./covers/'), `Keep the ./covers/ prefix: ${title}`);
+  const filename = path.startsWith('./covers/') ? path.slice('./covers/'.length).trim() : '';
+  if (!filename) {
     assert(!Object.hasOwn(covers, title), `An empty filename must leave the work unregistered: ${title}`);
     continue;
   }
@@ -75,7 +77,7 @@ for (const [title, cover] of Object.entries(metadata)) {
 for (const [title, cover] of Object.entries(covers)) {
   assert(itemByTitle.has(title), `Active cover title is absent from catalogue: ${title}`);
   assert(filenameSlots[title]?.trim(), `Missing configured filename: ${title}`);
-  const url = './covers/' + encodeURIComponent(filenameSlots[title].trim());
+  const url = './covers/' + encodeURIComponent(filenameSlots[title].slice('./covers/'.length).trim());
   assert.equal(cover.url, url, `Unexpected filename path: ${title}`);
   if (metadata[title]?.url === url) {
     assert.deepEqual(cover, metadata[title], `The original filename must retain its recorded metadata: ${title}`);
