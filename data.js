@@ -735,7 +735,7 @@
     {
       id: 'book-109',
       title: '그놈은 공이었다',
-      groups: ['unclassified'],
+      groups: ['paused'],
       sourceTitles: ['그놈은 공이었다'],
       aliases: ['그놈은 공이었다', 'Topsy-Turvy'],
       titleVerified: true,
