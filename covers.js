@@ -416,6 +416,14 @@ window.SHELF_COVERS = Object.freeze({
     "height": 800,
     "revision": "e3cb210d0788"
   },
+  "녹색전상": {
+    "url": "./covers/book-063.jpg",
+    "source": "Goodreads · 녹색전상 웹툰 단행본 1권 표지",
+    "type": "webtoon",
+    "width": 500,
+    "height": 702,
+    "revision": "5b1c312e685d"
+  },
   "패션": {
     "url": "./covers/book-064.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지 (시즌1)",
@@ -551,6 +559,14 @@ window.SHELF_COVERS = Object.freeze({
     "width": 151,
     "height": 216,
     "revision": "0bfa15efacec"
+  },
+  "킬링스토킹": {
+    "url": "./covers/book-092.jpg",
+    "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
+    "type": "webtoon",
+    "width": 840,
+    "height": 1120,
+    "revision": "f0a2acdf8e9b"
   },
   "귀태": {
     "url": "./covers/book-093.jpg",

@@ -728,6 +728,20 @@
     "verification": "[웹툰/만화] 여름 하늘 소낙비 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
   },
   {
+    "id": "book-063",
+    "title": "녹색전상",
+    "canonicalTitle": "녹색전상",
+    "url": "./covers/book-063.jpg",
+    "source": "Goodreads · 녹색전상 웹툰 단행본 1권 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1676965406i/122781547.jpg",
+    "width": 500,
+    "height": 702,
+    "revision": "5b1c312e685d",
+    "format": "portrait",
+    "verification": "Goodreads 도서명 녹색전상 1 (Under the Greenlight, Vol.1), 저자 JAXX로 확인된 웹툰 단행본 앞표지. Lezhin 소개판이 아닌 만화 단행본 판본 후보."
+  },
+  {
     "id": "book-064",
     "title": "패션",
     "canonicalTitle": "패션",
@@ -964,6 +978,20 @@
     "revision": "0bfa15efacec",
     "format": "portrait",
     "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-092",
+    "title": "킬링스토킹",
+    "canonicalTitle": "킬링스토킹",
+    "url": "./covers/book-092.jpg",
+    "source": "레진 글로벌 · 웹툰 소개판 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/4855242624139264/images/tall.jpg?updated=1709787447194&width=840",
+    "width": 840,
+    "height": 1120,
+    "revision": "f0a2acdf8e9b",
+    "format": "portrait",
+    "verification": "공식 쿠기(koogi) 작가 목록의 Killing Stalking(Introduction), alias killingstalkingintro, adult:false 확인; 공개 공식 작품 페이지의 tall 원본 URL과 대조. 육안 확인: 외투/셔츠를 입은 인물의 비성적 스릴러 초상, 노출/성적 구도/유혈 없음. 배너 크롭/소설판 아님"
   },
   {
     "id": "book-093",
