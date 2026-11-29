@@ -208,3 +208,7 @@ h2 { margin: 0; font-size: 1.4rem; letter-spacing: -.05em; }
 .upload-label:hover, .clear-cover:hover { background: #f0eff8; }
 .detail-storage-hint { color: var(--muted); font-size: .73rem; line-height: 1.65; margin: 12px 0 0; }
 @media (max-width: 480px) { .card-work-title { font-size: .85rem; } .cover-options { font-size: .76rem; } .detail-cover-actions { margin-top: 10px; } }
+
+.sort-label { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+.sort-select { border: 1px solid var(--line); border-radius: 7px; background: white; color: var(--ink); font-size: .78rem; padding: 7px 8px; max-width: 180px; }
+@media (max-width: 480px) { .sort-select { max-width: 150px; font-size: .72rem; } }
