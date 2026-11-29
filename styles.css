@@ -202,7 +202,9 @@ h2 { margin: 0; font-size: 1.4rem; letter-spacing: -.05em; }
 .detail-art .card-art.has-cover { padding: 0; }
 .detail-cover-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .upload-label, .clear-cover { display: inline-flex; justify-content: center; align-items: center; border: 1px solid #d8d7e5; color: #53546b; font-size: .82rem; font-weight: 650; border-radius: 9px; padding: 10px 13px; background: #f9f9fd; cursor: pointer; }
-.upload-label input { display: none; }
+.upload-label { position: relative; }
+.upload-label input { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; pointer-events: none; }
+.upload-label:focus-within { outline: 3px solid var(--purple); outline-offset: 3px; }
 .upload-label:hover, .clear-cover:hover { background: #f0eff8; }
 .detail-storage-hint { color: var(--muted); font-size: .73rem; line-height: 1.65; margin: 12px 0 0; }
 @media (max-width: 480px) { .card-work-title { font-size: .85rem; } .cover-options { font-size: .76rem; } .detail-cover-actions { margin-top: 10px; } }
