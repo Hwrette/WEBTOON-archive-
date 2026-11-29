@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "description": "사용자가 제공한 공통 표지. 임의 재수집이나 업데이트로 덮어쓰지 않습니다.",
+  "items": [
+    {
+      "id": "book-004",
+      "title": "야화첩",
+      "url": "./covers/book-004.jpg",
+      "sha256": "cfdaa86cc20f805c12d2baca44399d2fe144abdaeb0e848f54616e7db224ddca",
+      "width": 720,
+      "height": 960
+    },
+    {
+      "id": "book-015",
+      "title": "식후경",
+      "url": "./covers/book-015.jpg",
+      "sha256": "39f5b97d2befe4b91e4bd92f353a352459dbbb250c357290866574eac243648d",
+      "width": 1280,
+      "height": 1092
+    }
+  ]
+}

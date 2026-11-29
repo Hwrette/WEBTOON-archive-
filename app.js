@@ -80,21 +80,31 @@
   }
 
   function currentCover(item) {
+    const cover = coverManifest[item.title];
+    if (cover?.shared === true) {
+      return typeof cover.url === 'string' && !failedCoverUrls.has(cover.url) ? cover : null;
+    }
     const ownUrl = customCoverUrls.get(item.id);
     if (ownUrl && !failedCoverUrls.has(ownUrl)) {
       return { url: ownUrl, source: '내 기기에 저장한 이미지', type: 'custom' };
     }
-    const cover = coverManifest[item.title];
     return cover && typeof cover.url === 'string' && !failedCoverUrls.has(cover.url) ? cover : null;
   }
 
   function updateCoverInfo() {
     if (!selectedItem) return;
     const cover = currentCover(selectedItem);
+    const shared = coverManifest[selectedItem.title]?.shared === true;
     document.querySelector('#cover-source').textContent = cover
       ? '표지: ' + cover.source
-      : '아직 표지를 등록하지 않은 작품이에요.';
-    document.querySelector('#clear-cover').hidden = !customCoverUrls.has(selectedItem.id);
+      : shared ? '공통 표지를 불러오지 못했어요. 페이지를 새로고침해 주세요.' : '아직 표지를 등록하지 않은 작품이에요.';
+    document.querySelector('.detail-cover-actions').hidden = shared;
+    document.querySelector('.detail-storage-hint').textContent = shared
+      ? '이 작품은 폰과 패드에서 같은 공통 표지를 사용해요.'
+      : '선택한 사진은 이 브라우저에만 저장돼요. GitHub 저장소에는 자동 업로드되지 않아요.';
+    document.querySelector('#cover-upload').disabled = shared;
+    document.querySelector('#clear-cover').hidden = shared || !customCoverUrls.has(selectedItem.id);
+    document.querySelector('#clear-cover').disabled = shared;
   }
 
   function updateDetailArt() {
@@ -506,6 +516,7 @@
     event.target.value = '';
     if (!file || !selectedItem) return;
     const item = selectedItem;
+    if (coverManifest[item.title]?.shared === true) return;
     if (!file.type.startsWith('image/') || file.size > 8 * 1024 * 1024) {
       notify('8MB 이하 이미지 파일만 선택해 주세요.', 'error');
       return;
@@ -533,6 +544,7 @@
   document.querySelector('#clear-cover').addEventListener('click', async () => {
     if (!selectedItem) return;
     const item = selectedItem;
+    if (coverManifest[item.title]?.shared === true) return;
     uploadRequests.set(item.id, (uploadRequests.get(item.id) || 0) + 1);
     await databaseReady;
     const version = nextMutation(item.id);

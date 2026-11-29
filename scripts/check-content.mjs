@@ -53,4 +53,20 @@ for (const [title, cover] of Object.entries(covers)) {
 for (const name of await readdir(coverRoot)) {
   if (/^book-\d{3}\./.test(name)) assert(files.has(resolve(coverRoot, name)), `Unreferenced image: ${name}`);
 }
+const selections = JSON.parse(await readFile(new URL('covers/user-selections.json', root), 'utf8'));
+assert.equal(selections.version, 1, 'Unknown shared selection format');
+assert(Array.isArray(selections.items) && selections.items.length > 0, 'Shared selections are missing');
+assert.equal(new Set(selections.items.map(selection => selection.id)).size, selections.items.length, 'Duplicate shared selections');
+for (const selection of selections.items) {
+  const item = data.items.find(candidate => candidate.id === selection.id);
+  assert(item, `Shared selection item is missing: ${selection.id}`);
+  const cover = covers[item.title];
+  assert.equal(cover?.shared, true, `User-selected cover must have shared priority: ${item.title}`);
+  assert.equal(cover.url, selection.url, `User-selected cover path changed: ${item.title}`);
+  assert.equal(cover.width, selection.width, `User-selected cover width changed: ${item.title}`);
+  assert.equal(cover.height, selection.height, `User-selected cover height changed: ${item.title}`);
+  const bytes = await readFile(new URL(selection.url, root));
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), selection.sha256, `User-selected original image was replaced: ${item.title}`);
+}
 console.log(`Content verified: ${data.items.length} titles; ${files.size} local webtoon images with original dimensions; no external image URLs.`);
+console.log(`User selections verified: ${selections.items.length} unchanged original files with shared priority.`);

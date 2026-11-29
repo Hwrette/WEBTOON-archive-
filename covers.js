@@ -1,4 +1,4 @@
-/* 웹툰 이미지 원본 파일·실제 크기·내용 해시. 외부 이미지 서버를 호출하지 않습니다. */
+/* 로컬 웹툰 이미지. shared=true는 사용자 지정 공통 표지로 개인 선택보다 우선합니다. */
 window.SHELF_COVERS = Object.freeze({
   "마이크 없이도 들려": {
     "url": "./covers/book-001.jpg",
@@ -26,11 +26,12 @@ window.SHELF_COVERS = Object.freeze({
   },
   "야화첩": {
     "url": "./covers/book-004.jpg",
-    "source": "웹툰가이드 · 웹툰 표지 · 일반판",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
     "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "fa9411965154"
+    "width": 720,
+    "height": 960,
+    "revision": "cfdaa86cc20f",
+    "shared": true
   },
   "헌터는 조용히 살고 싶다": {
     "url": "./covers/book-005.jpg",
@@ -105,12 +106,13 @@ window.SHELF_COVERS = Object.freeze({
     "revision": "d369f8ba630e"
   },
   "식후경": {
-    "url": "./covers/book-015.webp",
-    "source": "봄툰 · 웹툰 대표 이미지",
+    "url": "./covers/book-015.jpg",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
     "type": "webtoon",
-    "width": 720,
-    "height": 330,
-    "revision": "47cbccd59f21"
+    "width": 1280,
+    "height": 1092,
+    "revision": "39f5b97d2bef",
+    "shared": true
   },
   "심연에서는 양을 따라가세요": {
     "url": "./covers/book-016.jpg",
