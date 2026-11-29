@@ -19,6 +19,7 @@ const files = new Map([
   ['/styles.css', ['styles.css', 'text/css; charset=utf-8']],
   ['/app.js', ['app.js', 'text/javascript; charset=utf-8']],
   ['/data.js', ['data.js', 'text/javascript; charset=utf-8']],
+  ['/covers.js', ['covers.js', 'text/javascript; charset=utf-8']],
   ['/favicon.svg', ['favicon.svg', 'image/svg+xml']],
 ]);
 
@@ -27,14 +28,17 @@ const server = createServer(async (request, response) => {
     response.writeHead(405, { Allow: 'GET, HEAD' }).end();
     return;
   }
-  const file = files.get(new URL(request.url, 'http://localhost').pathname);
+  const pathname = new URL(request.url, 'http://localhost').pathname;
+  const assetMatch = /^\/covers\/(book-\d{3}\.(jpg|jpeg|png|webp|avif|gif))$/.exec(pathname);
+  const imageTypes = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', avif: 'image/avif', gif: 'image/gif' };
+  const file = files.get(pathname) || (assetMatch ? [`covers/${assetMatch[1]}`, imageTypes[assetMatch[2]]] : null);
   if (!file) { response.writeHead(404).end('Not found'); return; }
   try {
     const body = await readFile(fileURLToPath(new URL(file[0], root)));
     response.writeHead(200, { 'Content-Type': file[1], 'Cache-Control': 'no-store' });
     response.end(request.method === 'HEAD' ? undefined : body);
-  } catch {
-    response.writeHead(500).end('Could not read file');
+  } catch (error) {
+    response.writeHead(error.code === 'ENOENT' ? 404 : 500).end('Could not read file');
   }
 });
 server.on('error', error => { console.error(error.message); process.exitCode = 1; });

@@ -1,0 +1,49 @@
+import { readFile, readdir, realpath } from 'node:fs/promises';
+import { resolve, sep } from 'node:path';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const root = new URL('../', import.meta.url);
+const context = vm.createContext({ window: {} });
+for (const filename of ['data.js', 'covers.js']) {
+  vm.runInContext(await readFile(new URL(filename, root), 'utf8'), context, { filename });
+}
+const { SHELF_DATA: data, SHELF_COVERS: covers } = context.window;
+assert(data && covers, 'Catalogue and cover manifest must load');
+assert.equal(new Set(data.items.map(item => item.id)).size, data.items.length, 'Duplicate item IDs');
+assert.equal(new Set(data.items.map(item => item.title)).size, data.items.length, 'Duplicate titles');
+assert.equal(data.uniqueTitleCount, data.items.length, 'Catalogue count is stale');
+const groups = new Set(data.groups.map(group => group.id));
+for (const item of data.items) {
+  assert(item.title.trim(), `Missing title for ${item.id}`);
+  assert(item.groups.length && item.groups.every(group => groups.has(group)), `Invalid group for ${item.id}`);
+}
+const files = new Set();
+const coverRoot = await realpath(new URL('covers/', root));
+for (const [title, cover] of Object.entries(covers)) {
+  const item = data.items.find(candidate => candidate.title === title);
+  assert(item, `Cover title is absent from catalogue: ${title}`);
+  assert.equal(cover.type, 'webtoon', `Cover must be a verified webtoon: ${title}`);
+  assert(cover.source?.trim(), `Cover source is missing: ${title}`);
+  assert(new RegExp(`^\\./covers/${item.id}\\.(jpg|jpeg|png|webp|avif|gif)$`).test(cover.url), `Cover must use its local item filename: ${title}`);
+  const path = await realpath(new URL(cover.url, root));
+  assert(path.startsWith(coverRoot + sep), `Cover path escapes directory: ${title}`);
+  assert(!files.has(path), `Duplicate cover path: ${title}`);
+  files.add(path);
+  const bytes = await readFile(path);
+  assert(bytes.length >= 100 && bytes.length < 12 * 1024 * 1024, `Invalid image size: ${title}`);
+  const extension = cover.url.split('.').at(-1);
+  const signatures = {
+    jpg: bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff,
+    jpeg: bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff,
+    png: bytes.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])),
+    webp: bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP',
+    gif: ['GIF87a', 'GIF89a'].includes(bytes.toString('ascii', 0, 6)),
+    avif: bytes.toString('ascii', 4, 8) === 'ftyp' && bytes.toString('ascii', 8, 32).includes('avif'),
+  };
+  assert(signatures[extension], `Image format does not match extension: ${title}`);
+}
+for (const name of await readdir(coverRoot)) {
+  if (/^book-\d{3}\./.test(name)) assert(files.has(resolve(coverRoot, name)), `Unreferenced image: ${name}`);
+}
+console.log(`Content verified: ${data.items.length} titles; ${files.size} local webtoon covers; no external image URLs.`);

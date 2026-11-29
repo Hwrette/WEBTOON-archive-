@@ -1,0 +1,707 @@
+[
+  {
+    "id": "book-001",
+    "title": "마이크 없이도 들려",
+    "url": "./covers/book-001.jpg",
+    "source": "레진 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5951472391618560/images/tall.jpg?updated=1785905000555&width=720",
+    "verification": "마이크 없이도 들려 [개정판] - 알버트/양은지 - 웹툰 - 레진코믹스; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "마이크 없이도 들려",
+    "width": 720,
+    "height": 960
+  },
+  {
+    "id": "book-002",
+    "title": "죽이는 관계",
+    "url": "./covers/book-002.jpg",
+    "source": "웹툰가이드 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/7f/5f/8d2597d6863a964e4fcc0228b467",
+    "verification": "[웹툰/만화] 죽이는 관계 [BL] -  웹툰의 모든 것! 웹툰가이드 ; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "죽이는 관계",
+    "width": 152,
+    "height": 211
+  },
+  {
+    "id": "book-003",
+    "title": "물가의 밤",
+    "url": "./covers/book-003.webp",
+    "source": "봄툰 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/BOMTOON_COM/co_thumbnail/night_of_W_ALL/1735031464893.webp",
+    "verification": "물가의 밤 [개정판] - 으자 - 웹툰 - 봄툰; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "물가의 밤",
+    "width": 720,
+    "height": 330
+  },
+  {
+    "id": "book-004",
+    "title": "야화첩",
+    "url": "./covers/book-004.jpg",
+    "source": "웹툰가이드 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/78/37/a51eaf11ee5e77a5b8aae0195014",
+    "verification": "[웹툰/만화] 야화첩 [개정판] -  웹툰의 모든 것! 웹툰가이드 ; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "야화첩",
+    "width": 600,
+    "height": 800
+  },
+  {
+    "id": "book-005",
+    "title": "헌터는 조용히 살고 싶다",
+    "url": "./covers/book-005.jpg",
+    "source": "리디 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/2404039861/xxlarge#1",
+    "verification": "헌터는 조용히 살고 싶다 - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "헌터는 조용히 살고 싶다",
+    "width": 480,
+    "height": 696
+  },
+  {
+    "id": "book-006",
+    "title": "유언 때문에 죽는 건 잠깐 미뤘습니다",
+    "url": "./covers/book-006.jpg",
+    "source": "리디 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/5093000197/xxlarge#1",
+    "verification": "유언 때문에 죽는 건 잠깐 미뤘습니다 [일반판] - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "유언 때문에 죽는 건 잠깐 미뤘습니다",
+    "width": 480,
+    "height": 696
+  },
+  {
+    "id": "book-007",
+    "title": "꿈자리가 이상한데요",
+    "url": "./covers/book-007.jpg",
+    "source": "교보ebook · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/4832111190013.jpg",
+    "verification": "꿈자리가 이상한데요 · 웹툰 이미지; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "꿈자리가 이상한데요",
+    "width": 458,
+    "height": 664
+  },
+  {
+    "id": "book-008",
+    "title": "해의 흔적",
+    "url": "./covers/book-008.jpg",
+    "source": "리디 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/4773000001/xxlarge#1",
+    "verification": "해의 흔적 - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "해의 흔적",
+    "width": 480,
+    "height": 696
+  },
+  {
+    "id": "book-009",
+    "title": "연애지상주의구역",
+    "url": "./covers/book-009.jpg",
+    "source": "리디 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/297055354/xxlarge#1",
+    "verification": "연애 지상주의 구역; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "연애 지상주의 구역",
+    "width": 480,
+    "height": 679
+  },
+  {
+    "id": "book-010",
+    "title": "원룸조교님",
+    "url": "./covers/book-010.jpg",
+    "source": "여성신문 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://cdn.womennews.co.kr/news/photo/202406/249152_409420_013.jpg",
+    "verification": "원룸조교님 · 여성신문 작품 소개 이미지; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "원룸조교님",
+    "width": 600,
+    "height": 424
+  },
+  {
+    "id": "book-011",
+    "title": "시금치꽃다발",
+    "canonicalTitle": "시금치 꽃다발",
+    "url": "./covers/book-011.webp",
+    "source": "봄툰 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/ko/co_thumbnail/18147/18147_1652339106.8178.webp",
+    "verification": "시금치 꽃다발 - TERRA - 웹툰 - 봄툰; 공식 페이지 og:title에 웹툰 명시, 성적 묘사 없는 일반 이미지 직접 시각 확인",
+    "width": 720,
+    "height": 330
+  },
+  {
+    "id": "book-014",
+    "title": "해피투게더",
+    "canonicalTitle": "해피투게더",
+    "url": "./covers/book-014.jpg",
+    "source": "예스24 · 해피투게더 웹툰 단행본 1권 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/60/cf/158dbbe4c45f5b85eefe86f2f4ca",
+    "verification": "웹툰가이드 날파리헌터 작가 공개 작품 목록에서 해피투게더 1/YES24/content-info5654079로 대조한 웹툰 단행본 1권 표지. 원작 소설 표지 아님. Root가 성적 묘사 없는 완전 착의 극적 이미지로 직접 시각 검토 승인.",
+    "width": 845,
+    "height": 1200
+  },
+  {
+    "id": "book-015",
+    "title": "식후경",
+    "canonicalTitle": "식후경",
+    "url": "./covers/book-015.webp",
+    "source": "봄툰 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/BOMTOON_COM/co_thumbnail/SHK/1782089460441.webp",
+    "verification": "식후경 - 수마 - 웹툰 - 봄툰; 공식 페이지 og:title에 웹툰 명시, 성적 묘사 없는 일반 이미지 직접 시각 확인",
+    "width": 720,
+    "height": 330
+  },
+  {
+    "id": "book-019",
+    "title": "좋아하는 강아지 있어?",
+    "canonicalTitle": "좋아하는 강아지 있어?",
+    "url": "./covers/book-019.jpg",
+    "source": "웹툰가이드 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/64/10/33090d88ab0b5309e95eccb5e74c",
+    "verification": "작가 시저의 웹툰가이드 공개 작품 목록에서 카카오페이지/카카오웹툰 작품명 일치, content-info4823803; 성적 묘사 없는 일반 표지 직접 시각 확인",
+    "width": 720,
+    "height": 1030
+  },
+  {
+    "id": "book-020",
+    "title": "알파트라우마",
+    "url": "./covers/book-020.jpg",
+    "source": "리디 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/3093004247/xxlarge#1",
+    "verification": "알파 트라우마(개정판) - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "알파 트라우마",
+    "width": 480,
+    "height": 696
+  },
+  {
+    "id": "book-021",
+    "title": "수화",
+    "canonicalTitle": "수화",
+    "url": "./covers/book-021.jpg",
+    "source": "웹툰가이드 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/bd/f2/1c86ba94b14f9078e7090a092f16",
+    "verification": "작가 커의 웹툰가이드 공개 작품 목록에서 레진코믹스 수화 [제3회 세계만화공모전 수상작] 일치, content-info298431; 성적 묘사 없는 일반 표지 직접 시각 확인",
+    "width": 600,
+    "height": 800
+  },
+  {
+    "id": "book-024",
+    "title": "범을 길들이는 요령",
+    "url": "./covers/book-024.webp",
+    "source": "봄툰 · 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/ko/co_thumbnail/12879/12879_1683094659.0169.webp",
+    "verification": "범을 길들이는 요령 - 콤 - 웹툰 - 봄툰; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지",
+    "canonicalTitle": "범을 길들이는 요령",
+    "width": 720,
+    "height": 330
+  },
+  {
+    "id": "book-025",
+    "title": "플레이어로 살아남는 방법",
+    "url": "./covers/book-025.jpg",
+    "source": "리디 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/5922000216/xxlarge#1",
+    "verification": "플레이어로 살아남는 방법 [개정판] - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "플레이어로 살아남는 방법",
+    "width": 480,
+    "height": 679
+  },
+  {
+    "id": "book-026",
+    "title": "내 쥐는 s급 각성자",
+    "url": "./covers/book-026.jpg",
+    "source": "리디 · 웹툰 표지 · 일반판",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/297081398/xxlarge#1",
+    "verification": "내 쥐는 S급 각성자(일반판) - 리디에만 있는 독점 작품!; 다운로드 이미지 직접 시각 확인: 성적 묘사 없는 일반 표지; 리디 공개 검색 결과가 BL 웹툰으로 분류한 작품의 시리즈 표지(웹소설 아님)",
+    "canonicalTitle": "내 쥐는 S급 각성자",
+    "width": 480,
+    "height": 679
+  },
+  {
+    "id": "book-029",
+    "title": "하이펄스",
+    "url": "./covers/book-029.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/120084996/xxlarge",
+    "verification": "리디 작품 메타데이터의 BL 웹툰 분류 및 공개 og:image 대조"
+  },
+  {
+    "id": "book-031",
+    "title": "망령이부르는저택",
+    "url": "./covers/book-031.jpg",
+    "source": "미스터블루 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/wt_000069987/thumb_sq.jpg",
+    "verification": "미스터블루 /webtoon/wt_000069987 작품명의 띄어쓰기 대조. 공개 대표 이미지"
+  },
+  {
+    "id": "book-032",
+    "title": "드라이버스 하이",
+    "url": "./covers/book-032.jpg",
+    "source": "레진코믹스 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5155001719783424/images/tall.jpg?updated=1719911311739&width=840",
+    "verification": "기존 등록 공식 웹툰 이미지, 레이싱 복장 일러스트 직접 확인"
+  },
+  {
+    "id": "book-033",
+    "title": "그 귀족가 형제들의 사정",
+    "url": "./covers/book-033.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/4946000484/xxlarge",
+    "verification": "공식 작품 ID4946000484 검색 결과가 BL 웹툰으로 분류되며 웹툰 각색 사실을 명시. 동일 작품 공개 /cover 이미지와 인물·제목 일치. 부모 에이전트가 일반 옷차림의 비성적 인물 표지로 시각 재검토"
+  },
+  {
+    "id": "book-036",
+    "title": "안티피티",
+    "url": "./covers/book-036.jpg",
+    "source": "레진코믹스 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/4706772223328256/images/tall.jpg?updated=1704768248000",
+    "verification": "공식 개정판 페이지 og:image의 comic ID와 tall 표지 대조"
+  },
+  {
+    "id": "book-037",
+    "title": "도깨비도 수풀이 있어야 모인다",
+    "url": "./covers/book-037.jpg",
+    "source": "레진코믹스 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5612748599263232/images/tall.jpg?updated=1769160038601",
+    "verification": "공식 개정판 페이지 og:image의 comic ID와 tall 표지 대조"
+  },
+  {
+    "id": "book-038",
+    "title": "곽하준 관찰일지",
+    "url": "./covers/book-038.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/5981000001/xxlarge",
+    "verification": "리디 BL 웹툰 작품명 및 공개 og:image 대조. 파일을 직접 시각 확인"
+  },
+  {
+    "id": "book-039",
+    "title": "다이러브",
+    "url": "./covers/book-039.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/6004000002/xxlarge",
+    "verification": "리디 BL 웹툰 작품명 및 공개 og:image 대조. 파일을 직접 시각 확인"
+  },
+  {
+    "id": "book-040",
+    "title": "서버1위 힐러지만 힐은 못합니다",
+    "url": "./covers/book-040.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/845043844/xxlarge",
+    "verification": "리디 BL 웹툰으로 분류된 작품 ID845043844 공개 cover 이미지. 기존 회차 이미지 교체"
+  },
+  {
+    "id": "book-041",
+    "title": "징크스",
+    "url": "./covers/book-041.jpg",
+    "source": "레진코믹스 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5967111838826496/images/tall.jpg?updated=1704777647144",
+    "verification": "공식 jinx_15 페이지 og:title이 징크스 [개정판] - 밍과 - 웹툰이며 og:image의 comic ID5967111838826496와 tall 표지가 일치. 부모 에이전트가 일반 옷차림의 비성적 얼굴 클로즈업으로 시각 재검토"
+  },
+  {
+    "id": "book-042",
+    "title": "채귀",
+    "url": "./covers/book-042.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/39/43/7b9dee82e17ce986a551116a3a16",
+    "verification": "웹툰/만화 카테고리 content-info/2884391의 채귀 썸네일과 제목 대조. 소설판과 구분; 일반 옷차림의 코믹 일러스트 직접 확인"
+  },
+  {
+    "id": "book-044",
+    "title": "옆집 동생이 뱀파이어면 어떡하죠?",
+    "url": "./covers/book-044.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/25/15/6e7009992966b9a780e27c9d3356",
+    "verification": "웹툰가이드 웹툰/만화 카테고리 제목과 이미지 alt 대조"
+  },
+  {
+    "id": "book-045",
+    "title": "그놈이 그놈이다",
+    "url": "./covers/book-045.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/1746027081/xxlarge",
+    "verification": "리디 BL 웹툰 분류 및 공개 og:image 대조. 기존 교보 이미지 대신 웹툰 cover 사용"
+  },
+  {
+    "id": "book-046",
+    "title": "창건너창",
+    "url": "./covers/book-046.webp",
+    "source": "봄툰 · 창 너머 창 웹툰 개정판 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/ko/co_thumbnail/20199/20199_1633427544.5982.webp",
+    "verification": "원제 표기 창 너머 창과 사용자 표기 창건너창 대조. 봄툰 개정판 og:image"
+  },
+  {
+    "id": "book-047",
+    "title": "오류탐구영역",
+    "url": "./covers/book-047.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/30/03/ec3a6b33428d660d6a730042cd3a",
+    "verification": "웹툰가이드 웹툰/만화 분류 제목과 이미지 alt 대조"
+  },
+  {
+    "id": "book-049",
+    "title": "멍멍냥냥",
+    "url": "./covers/book-049.png",
+    "source": "웹툰가이드 · 웹툰 개정판 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/46/89/1c5b3a614e2b7a62dc88757517cc",
+    "verification": "웹툰가이드 개정판 웹툰/만화 분류 제목과 이미지 alt 대조"
+  },
+  {
+    "id": "book-050",
+    "title": "우렁강도",
+    "url": "./covers/book-050.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/505016140/xxlarge",
+    "verification": "리디 BL 웹툰 작품명 및 공개 og:image 대조. 파일을 직접 시각 확인"
+  },
+  {
+    "id": "book-051",
+    "title": "조개소년",
+    "url": "./covers/book-051.jpg",
+    "source": "웹툰가이드 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/f5/be/dc8a4e29d88394b1e30522d41914",
+    "verification": "웹툰가이드 content-info/215839의 웹툰/만화 분류 조개소년 [개정판] 표지. 이미지 alt/title 일치. 부모 에이전트가 성적 부위·행위가 없는 수중 얼굴/어깨 일러스트로 시각 재검토"
+  },
+  {
+    "id": "book-052",
+    "title": "4주애인",
+    "url": "./covers/book-052.jpg",
+    "source": "웹툰가이드 · 웹툰 시즌1·2 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/9d/4f/262515f021d7419e26bdb350c9eb",
+    "verification": "웹툰/만화 카테고리의 [특별세트] 4주애인 시즌1,2 표지. 글/그림 마로론 일치; 일반 옷차림 캐릭터 그림 직접 확인"
+  },
+  {
+    "id": "book-053",
+    "title": "남의BL 만화",
+    "url": "./covers/book-053.jpg",
+    "source": "리디 · 웹툰 공식 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/120044082/xxlarge",
+    "verification": "기존 웹툰 ID120044082 /thumbnail 회차 그림을 공식 /cover 대표 표지로 교체"
+  },
+  {
+    "id": "book-054",
+    "title": "허상의 관계",
+    "url": "./covers/book-054.webp",
+    "source": "봄툰 · 웹툰 공식 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://image.balcony.studio/BOMTOON_COM/co_thumbnail/huh_sang/1706657617442.webp",
+    "verification": "봄툰 공식 웹툰 제목과 공개 og:image 대조. 일반적인 옷차림의 인물 포스터"
+  },
+  {
+    "id": "book-056",
+    "title": "위아영",
+    "url": "./covers/book-056.jpg",
+    "source": "카카오웹툰 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://kr-a.kakaopagecdn.com/P/C/4229/sharing/2x/dad3b610-2eb8-46cd-94c2-1959f8e95c8b.jpg",
+    "verification": "위아영 | 카카오웹툰 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-057",
+    "title": "비엘로 빌런탈출",
+    "url": "./covers/book-057.jpg",
+    "source": "Toonvia · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.toonvia.kr/7a16aa47-f6f0-4688-8cf2-97afec2b5bc6.jpg",
+    "verification": "비엘로 빌런 탈출 비슷한 웹툰 추천 · 볼 수 있는 곳 | Toonvia — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-058",
+    "title": "피그말리온",
+    "url": "./covers/book-058.jpg",
+    "source": "네이버 시리즈 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://comicthumb-phinf.pstatic.net/20241205_71/pocket_17333759786579my9m_JPEG/%EF%BF%BD%C7%B1%D7%B8%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD_1440.jpg",
+    "verification": "피그말리온 [개정판] 웹툰, 기존 표지 확인 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-059",
+    "title": "빙의한소설의분위기가위기",
+    "url": "./covers/book-059.jpg",
+    "source": "리디 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/505112104/xxlarge#1",
+    "verification": "빙의한 소설의 분위기가 위기 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-060",
+    "title": "오컬트로맨틱코미디!",
+    "url": "./covers/book-060.jpg",
+    "source": "Tapas · 공식 영문 웹툰 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://us-a.tapas.io/sa/2a/d4fa83cb-a0f2-42fc-adec-58284f08f00a_z.jpg",
+    "verification": "공식 Tapas Web Comics의 시리즈 대표 이미지이며 원제 오컬트 로맨틱 코미디!와 창작자 일치. 소설판 아님. 육안 검토: 성적 행위·성적 부위가 없는 비성적 인물 삽화."
+  },
+  {
+    "id": "book-061",
+    "title": "피자배달부와 골드팰리스",
+    "url": "./covers/book-061.jpg",
+    "source": "웹툰가이드 · 웹툰 시즌1 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/e7/19/c0fed43dec046d396236c66c26a3",
+    "verification": "[웹툰/만화] 피자배달부와 골드팰리스 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-062",
+    "title": "여름하늘소낙비",
+    "url": "./covers/book-062.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/e6/d3/c1b2e5e6fea132994d11f2fd0dc8",
+    "verification": "[웹툰/만화] 여름 하늘 소낙비 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-064",
+    "title": "패션",
+    "url": "./covers/book-064.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지 (시즌1)",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/0a/60/a58f5c0111a9f711a57bf0049b93",
+    "verification": "[웹툰/만화] [특별세트] 패션(PASSION) 시즌1 (프롤로그~28화) -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-065",
+    "title": "뿌리없는나무",
+    "url": "./covers/book-065.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/28/3f/03afd0b21eddd65daa76bf4ee970",
+    "verification": "[웹툰/만화] 뿌리 없는 나무 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-066",
+    "title": "엔네아드",
+    "url": "./covers/book-066.jpg",
+    "source": "미스터블루 · 엔네아드 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/C000045835/visual_w720.jpg",
+    "verification": "미스터블루의 웹툰 엔네아드(ENNEAD) 공개 대표 이미지이며 리디 개정판 대표 이미지와 일치. 소설판 아님. 육안 검토: 성적 행위·성적 부위가 없는 비성적 인물 삽화."
+  },
+  {
+    "id": "book-067",
+    "title": "플라시보",
+    "url": "./covers/book-067.jpg",
+    "source": "레진코믹스 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5944825465733120/images/tall.jpg?updated=1707891303585&width=840",
+    "verification": "플라시보 [개정판] - 오이비누 - 웹툰 - 레진코믹스 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-068",
+    "title": "개나리가 떨어진 길",
+    "url": "./covers/book-068.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/69/42/a76d28f74263017b350e1c19d816",
+    "verification": "[웹툰/만화] 개나리가 떨어진 길 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-069",
+    "title": "일간알바",
+    "url": "./covers/book-069.jpg",
+    "source": "리디 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/5485000090/xxlarge#1",
+    "verification": "[개정판] 일간알바 - BL 웹툰 - 리디에만 있는 독점 작품! - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-073",
+    "title": "자두사탕러브",
+    "url": "./covers/book-073.jpg",
+    "source": "미스터블루 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/wt_000056334/visual_w720.jpg",
+    "verification": "자두사탕러브 - 웹툰 - 미스터블루뷰수 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-074",
+    "title": "시멘틱에러",
+    "url": "./covers/book-074.jpg",
+    "source": "리디 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/3392000097/xxlarge#1",
+    "verification": "[개정판] 시맨틱 에러 - BL 웹툰 - 리디에만 있는 독점 작품! - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-075",
+    "title": "시나브로",
+    "url": "./covers/book-075.jpg",
+    "source": "리디 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/6018000002/xxlarge#1",
+    "verification": "시나브로 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-076",
+    "title": "데드맨스위치",
+    "url": "./covers/book-076.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/c9/91/a414d294485096d2ed1a7943cb73",
+    "verification": "[웹툰/만화] 데드맨 스위치 [BL] -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-079",
+    "title": "주의 평화",
+    "url": "./covers/book-079.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/e7/a8/e70eae04b76df0953552b62c838a",
+    "verification": "[웹툰/만화] 주의 평화 -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-080",
+    "title": "체험xx의현장",
+    "url": "./covers/book-080.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/28/3c/c1c597cf4a36b1caf08c08c4e898",
+    "verification": "[웹툰/만화] 체험! XX의 현장 [19세 완전판] -  웹툰의 모든 것! 웹툰가이드  — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 성적 묘사 없는 일반 삽화."
+  },
+  {
+    "id": "book-081",
+    "title": "악역 나 못하겠어",
+    "url": "./covers/book-081.jpg",
+    "source": "리디 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/4644005624/xxlarge#1",
+    "verification": "악역, 나 못 하겠어 - BL 웹툰 - 리디 — 공개 작품 메타데이터로 웹툰판 확인, 이미지 육안 검토: 일반적인 비성적 인물 삽화."
+  },
+  {
+    "id": "book-082",
+    "title": "등처먹는 연애",
+    "url": "./covers/book-082.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/10/61/d25c30dc355c406a45458ae51864",
+    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-086",
+    "title": "집사랑",
+    "url": "./covers/book-086.jpg",
+    "source": "레진코믹스 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/6456906317627392/images/tall.jpg?updated=1792116245494&width=840",
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-090",
+    "title": "오싹한베이비",
+    "url": "./covers/book-090.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/ad/03/ba1316d6a604b3e3c135217ed6be",
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-091",
+    "title": "위험한 편의점",
+    "url": "./covers/book-091.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/8d/60/46dc3f22ce8929f5e659732b36da",
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-093",
+    "title": "귀태",
+    "url": "./covers/book-093.jpg",
+    "source": "레진코믹스 · 웹툰 개정판 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5804591450095616/images/tall.jpg?updated=1720706186770&width=840",
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-101",
+    "title": "최애가 소꿉친구라 덕질 난이도 최악",
+    "url": "./covers/book-101.jpg",
+    "source": "미스터블루 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/wt_000081368/detail_original.jpg",
+    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-102",
+    "title": "호랑이생일떡",
+    "url": "./covers/book-102.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/07/c0/66cb7782da88bfff4357657b7ba9",
+    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 로맨스 표지"
+  },
+  {
+    "id": "book-103",
+    "title": "엔젤버디",
+    "url": "./covers/book-103.jpg",
+    "source": "카카오페이지 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://page-images.kakaoentcdn.com/download/resource?filename=o1%2Fdims%2Fresize%2F384&kid=bDB7Er%2FhywgzCA7L1%2FtC2M5gEqQrZaXh3KYMyrQ1",
+    "verification": "공식 작품 페이지에 웹툰으로 명시됨; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-104",
+    "title": "하사님 비누좀주워주시겠습니까",
+    "url": "./covers/book-104.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/81/d3/220bb7fe83261686b070b1de179a",
+    "verification": "공개 페이지에서 웹툰으로 분류하고 작품명/표지를 대조함; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-105",
+    "title": "농담이진담된다",
+    "url": "./covers/book-105.jpg",
+    "source": "미스터블루 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.mrblue.com/prod_img/comics/wt_000076751/detail_original.jpg",
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-106",
+    "title": "문제적 선도활동",
+    "url": "./covers/book-106.jpg",
+    "source": "웹툰가이드 · 웹툰 대표 이미지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://conist-cdn.com/py_c/ac/0b/dc1b1a3bbcda61f4b88972fff8c8",
+    "verification": "웹툰으로 분류된 공개 작품 소개에 수록된 대표 이미지; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  },
+  {
+    "id": "book-107",
+    "title": "설공찬전",
+    "url": "./covers/book-107.jpg",
+    "source": "리디 · 웹툰 대표 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/5958038790/xxlarge",
+    "verification": "공식 작품 페이지에 웹툰으로 명시됨; 실제 이미지 육안 확인: 옷을 입은 인물 중심의 비성적 표지"
+  }
+]

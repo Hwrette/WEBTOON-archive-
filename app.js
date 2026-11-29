@@ -3,13 +3,89 @@
 
   const data = window.SHELF_DATA;
   const coverManifest = window.SHELF_COVERS || {};
+  const groups = data.groups;
+  const groupById = new Map(groups.map(group => [group.id, group]));
+  const originalIndex = new Map(data.items.map((item, index) => [item.id, index]));
+  const itemById = new Map(data.items.map(item => [item.id, item]));
+  const shelf = document.querySelector('#shelf');
+  const filters = document.querySelector('#filters');
+  const search = document.querySelector('#search');
+  const clearSearch = document.querySelector('#clear-search');
+  const resultCount = document.querySelector('#result-count');
+  const emptyState = document.querySelector('#empty-state');
+  const dialog = document.querySelector('#detail-dialog');
+  const detailArt = document.querySelector('#detail-art');
+  const previousWork = document.querySelector('#previous-work');
+  const nextWork = document.querySelector('#next-work');
+  const zoomCover = document.querySelector('#zoom-cover');
+  const onlyCovers = document.querySelector('#only-covers');
+  const sortOrder = document.querySelector('#sort-order');
+  const backToTop = document.querySelector('#back-to-top');
+  const toast = document.querySelector('#toast');
   const customCoverUrls = new Map();
+  const failedCoverUrls = new Set();
+  const locallyTouchedIds = new Set();
+  const uploadRequests = new Map();
+  const mutationVersions = new Map();
+  const preferenceKey = 'webtoon-shelf.preferences.v1';
+  const allowedSorts = new Set(['covers', 'source', 'title']);
+  const allowedDensities = new Set(['comfortable', 'compact']);
+  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers', density: 'comfortable' };
   let coverDatabase = null;
   let selectedItem = null;
+  let visibleItems = [];
+  let detailItems = [];
+  let detailIndex = -1;
+  let focusReturnItemId = null;
+  let renderQueued = false;
+  let toastTimer;
+  let swipeStart = null;
+
+  const normalize = value => value.normalize('NFKC').toLocaleLowerCase('ko-KR').replace(/\s+/g, '');
+  const make = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+
+  function loadPreferences() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(preferenceKey));
+      if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return;
+      if (saved.group === 'all' || groupById.has(saved.group)) state.group = saved.group;
+      if (typeof saved.query === 'string') state.query = saved.query.slice(0, 500);
+      if (typeof saved.onlyCovers === 'boolean') state.onlyCovers = saved.onlyCovers;
+      if (allowedSorts.has(saved.sort)) state.sort = saved.sort;
+      if (allowedDensities.has(saved.density)) state.density = saved.density;
+    } catch (_) { /* Storage can be unavailable in private or restricted browsers. */ }
+  }
+
+  function savePreferences() {
+    try { localStorage.setItem(preferenceKey, JSON.stringify(state)); }
+    catch (_) { /* Browsing remains available without saved preferences. */ }
+  }
+
+  function notify(message, tone = 'info') {
+    if (!toast) return;
+    clearTimeout(toastTimer);
+    toast.textContent = message;
+    toast.dataset.tone = tone;
+    toast.hidden = false;
+    toast.classList.add('is-visible');
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('is-visible');
+      toast.hidden = true;
+    }, 4800);
+  }
 
   function currentCover(item) {
     const ownUrl = customCoverUrls.get(item.id);
-    return ownUrl ? { url: ownUrl, source: '내 기기에 저장한 이미지', type: 'custom' } : (coverManifest[item.title] || null);
+    if (ownUrl && !failedCoverUrls.has(ownUrl)) {
+      return { url: ownUrl, source: '내 기기에 저장한 이미지', type: 'custom' };
+    }
+    const cover = coverManifest[item.title];
+    return cover && typeof cover.url === 'string' && !failedCoverUrls.has(cover.url) ? cover : null;
   }
 
   function updateCoverInfo() {
@@ -22,67 +98,42 @@
   }
 
   function updateDetailArt() {
-    if (!selectedItem) return;
-    document.querySelector('#detail-art').replaceChildren(createArt(selectedItem, data.items.indexOf(selectedItem)));
+    if (!selectedItem || !dialog.open) return;
+    detailArt.replaceChildren(createArt(selectedItem, originalIndex.get(selectedItem.id), true));
     updateCoverInfo();
   }
 
-  function initSavedCovers() {
-    if (!('indexedDB' in window)) return;
-    const request = indexedDB.open('webtoon-shelf-local-covers', 1);
-    request.onupgradeneeded = () => {
-      if (!request.result.objectStoreNames.contains('images')) request.result.createObjectStore('images');
-    };
-    request.onsuccess = () => {
-      coverDatabase = request.result;
-      const cursorRequest = coverDatabase.transaction('images', 'readonly').objectStore('images').openCursor();
-      cursorRequest.onsuccess = event => {
-        const cursor = event.target.result;
-        if (!cursor) {
-          render();
-          updateDetailArt();
-          return;
-        }
-        if (cursor.value instanceof Blob) customCoverUrls.set(cursor.key, URL.createObjectURL(cursor.value));
-        cursor.continue();
-      };
-    };
-    request.onerror = () => { /* 개인 이미지 저장소를 사용할 수 없어도 목록은 계속 표시 */ };
+  function queueRender() {
+    if (renderQueued) return;
+    renderQueued = true;
+    requestAnimationFrame(() => {
+      renderQueued = false;
+      render();
+      updateDetailArt();
+    });
   }
 
-  const shelf = document.querySelector('#shelf');
-  const filters = document.querySelector('#filters');
-  const search = document.querySelector('#search');
-  const resultCount = document.querySelector('#result-count');
-  const emptyState = document.querySelector('#empty-state');
-  const dialog = document.querySelector('#detail-dialog');
-  const groups = data.groups;
-  const groupById = new Map(groups.map(group => [group.id, group]));
-  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers' };
-  let lastOpenedButton = null;
+  function handleImageError(event) {
+    const image = event.target;
+    if (image.tagName !== 'IMG' || !image.dataset.coverUrl) return;
+    const url = image.dataset.coverUrl;
+    image.closest('.card-art')?.classList.remove('has-cover');
+    image.remove();
+    if (failedCoverUrls.has(url)) return;
+    failedCoverUrls.add(url);
+    queueRender();
+  }
 
-  const normalize = value => value.normalize('NFKC').toLocaleLowerCase('ko-KR').replace(/\s+/g, '');
-  const make = (tag, className, text) => {
-    const node = document.createElement(tag);
-    if (className) node.className = className;
-    if (text !== undefined) node.textContent = text;
-    return node;
-  };
-
-  function createArt(item, index) {
+  function createArt(item, index, detail = false) {
     const art = make('div', `card-art palette-${index % 8}${item.title.length > 17 ? ' long-title' : ''}`);
     const cover = currentCover(item);
     if (cover) {
       const image = make('img', 'cover-img');
       image.alt = '';
-      image.loading = 'lazy';
+      image.loading = detail ? 'eager' : 'lazy';
       image.decoding = 'async';
-      image.referrerPolicy = 'no-referrer';
+      image.dataset.coverUrl = cover.url;
       image.src = cover.url;
-      image.addEventListener('error', () => {
-        image.remove();
-        art.classList.remove('has-cover');
-      });
       art.classList.add('has-cover');
       art.append(image);
     }
@@ -106,14 +157,15 @@
   }
 
   function createCard(item) {
-    const index = data.items.indexOf(item);
     const article = make('article', 'shelf-item');
     const button = make('button', 'card-button');
     button.type = 'button';
+    button.dataset.itemId = item.id;
+    button.title = item.title;
     button.setAttribute('aria-label', `${item.title}, 크게 보기`);
     button.setAttribute('aria-haspopup', 'dialog');
-    button.append(createArt(item, index));
-    button.addEventListener('click', () => showDetail(item, index, button));
+    button.append(createArt(item, originalIndex.get(item.id)));
+    button.addEventListener('click', () => showDetail(item));
     const caption = make('div', 'card-caption');
     caption.append(make('strong', 'card-work-title', item.title));
     caption.append(make('span', 'status-label', item.groups.map(id => groupById.get(id).shortLabel || groupById.get(id).label).join(' · ')));
@@ -123,8 +175,7 @@
   }
 
   function createFilters() {
-    const options = [{ id: 'all', label: '전체' }, ...groups];
-    for (const option of options) {
+    for (const option of [{ id: 'all', label: '전체' }, ...groups]) {
       const count = option.id === 'all' ? data.items.length : data.items.filter(item => item.groups.includes(option.id)).length;
       const button = make('button', 'filter-button');
       button.type = 'button';
@@ -133,107 +184,362 @@
       button.append(make('span', '', option.label), make('span', 'filter-count', String(count)));
       button.addEventListener('click', () => {
         state.group = option.id;
+        savePreferences();
         render();
       });
       filters.append(button);
     }
   }
 
+  function cardForId(id) {
+    return Array.from(shelf.querySelectorAll('.card-button')).find(button => button.dataset.itemId === id);
+  }
+
   function render() {
+    const focusedId = document.activeElement?.closest('.card-button')?.dataset.itemId;
     const query = normalize(state.query);
-    const visible = data.items.filter(item =>
-      (state.group === 'all' || item.groups.includes(state.group)) && (!state.onlyCovers || Boolean(currentCover(item))) && normalize(item.title).includes(query)
+    visibleItems = data.items.filter(item =>
+      (state.group === 'all' || item.groups.includes(state.group)) &&
+      (!state.onlyCovers || Boolean(currentCover(item))) && normalize(item.title).includes(query)
     );
-    if (state.sort === 'covers') visible.sort((a, b) => Number(Boolean(currentCover(b))) - Number(Boolean(currentCover(a))));
-    shelf.replaceChildren(...visible.map(createCard));
-    emptyState.hidden = visible.length !== 0;
+    if (state.sort === 'covers') {
+      visibleItems.sort((a, b) => Number(Boolean(currentCover(b))) - Number(Boolean(currentCover(a))) || originalIndex.get(a.id) - originalIndex.get(b.id));
+    } else if (state.sort === 'title') {
+      visibleItems.sort((a, b) => a.title.localeCompare(b.title, 'ko-KR', { numeric: true }) || originalIndex.get(a.id) - originalIndex.get(b.id));
+    }
+    shelf.replaceChildren(...visibleItems.map(createCard));
+    if (focusedId) (cardForId(focusedId) || search).focus({ preventScroll: true });
+    emptyState.hidden = visibleItems.length !== 0;
     const label = state.group === 'all' ? '전체' : groupById.get(state.group).label;
-    resultCount.replaceChildren(document.createTextNode(`${label} `), make('strong', '', `${visible.length}편`));
+    resultCount.replaceChildren(document.createTextNode(`${label} `), make('strong', '', `${visibleItems.length}편`));
     if (state.query.trim()) resultCount.append(document.createTextNode(' · 검색 결과'));
     document.querySelector('#cover-count').textContent = '등록된 표지 ' + data.items.filter(item => Boolean(currentCover(item))).length + ' / ' + data.items.length + '편';
     for (const button of filters.children) button.setAttribute('aria-pressed', String(button.dataset.group === state.group));
+    if (clearSearch) clearSearch.hidden = !state.query;
   }
 
-  function showDetail(item, index, button) {
-    lastOpenedButton = button;
-    selectedItem = item;
-    document.querySelector('#detail-art').replaceChildren(createArt(item, index));
-    document.querySelector('#detail-title').textContent = item.title;
-    document.querySelector('#detail-groups').replaceChildren(...item.groups.map(id => make('span', 'detail-badge', groupById.get(id).label)));
+  function setZoom(zoomed) {
+    dialog.classList.toggle('is-zoomed', zoomed);
+    if (zoomCover) {
+      zoomCover.setAttribute('aria-pressed', String(zoomed));
+      zoomCover.textContent = zoomed ? '기본 크기' : '크게 보기';
+    }
+  }
+
+  function selectDetail(index) {
+    if (index < 0 || index >= detailItems.length) return;
+    detailIndex = index;
+    selectedItem = detailItems[index];
+    focusReturnItemId = selectedItem.id;
+    detailArt.replaceChildren(createArt(selectedItem, originalIndex.get(selectedItem.id), true));
+    document.querySelector('#detail-title').textContent = selectedItem.title;
+    document.querySelector('#detail-groups').replaceChildren(...selectedItem.groups.map(id => make('span', 'detail-badge', groupById.get(id).label)));
     const note = document.querySelector('#detail-note');
-    note.textContent = item.note || '';
-    note.hidden = !item.note;
+    note.textContent = selectedItem.note || '';
+    note.hidden = !selectedItem.note;
+    document.querySelector('#cover-upload').value = '';
+    const focusedNavigation = document.activeElement;
+    if (previousWork) previousWork.disabled = detailIndex === 0;
+    if (nextWork) nextWork.disabled = detailIndex === detailItems.length - 1;
+    if (focusedNavigation === previousWork && previousWork.disabled) {
+      (nextWork && !nextWork.disabled ? nextWork : document.querySelector('#close-dialog')).focus({ preventScroll: true });
+    } else if (focusedNavigation === nextWork && nextWork.disabled) {
+      (previousWork && !previousWork.disabled ? previousWork : document.querySelector('#close-dialog')).focus({ preventScroll: true });
+    }
+    dialog.scrollTop = 0;
+    const position = document.querySelector('#detail-position');
+    if (position) position.textContent = `${detailIndex + 1} / ${detailItems.length}`;
     updateCoverInfo();
+  }
+
+  function showDetail(item) {
+    detailItems = visibleItems.slice();
+    selectDetail(detailItems.findIndex(candidate => candidate.id === item.id));
+    setZoom(false);
     dialog.showModal();
     document.body.classList.add('dialog-open');
-    document.querySelector('#close-dialog').focus();
+    document.querySelector('#close-dialog').focus({ preventScroll: true });
   }
 
+  function resetFilters() {
+    state.group = 'all';
+    state.query = '';
+    state.onlyCovers = false;
+    search.value = '';
+    onlyCovers.checked = false;
+    savePreferences();
+    render();
+  }
+
+  function setDensity(density) {
+    if (!allowedDensities.has(density)) return;
+    state.density = density;
+    document.documentElement.dataset.density = density;
+    for (const button of document.querySelectorAll('[data-density]')) {
+      if (button === document.documentElement) continue;
+      button.setAttribute('aria-pressed', String(button.dataset.density === density));
+    }
+  }
+
+  function nextMutation(id) {
+    const version = (mutationVersions.get(id) || 0) + 1;
+    mutationVersions.set(id, version);
+    locallyTouchedIds.add(id);
+    return version;
+  }
+
+  function applyCustomCover(id, url) {
+    const old = customCoverUrls.get(id);
+    if (url) customCoverUrls.set(id, url);
+    else customCoverUrls.delete(id);
+    if (old && old !== url) {
+      URL.revokeObjectURL(old);
+      failedCoverUrls.delete(old);
+    }
+    render();
+    updateDetailArt();
+  }
+
+  function initSavedCovers() {
+    return new Promise(resolve => {
+      if (!('indexedDB' in window)) { resolve(null); return; }
+      let request;
+      try { request = indexedDB.open('webtoon-shelf-local-covers', 1); }
+      catch (_) { resolve(null); return; }
+      let settled = false;
+      const settle = value => {
+        if (!settled) { settled = true; resolve(value); }
+      };
+      request.onupgradeneeded = () => {
+        if (!request.result.objectStoreNames.contains('images')) request.result.createObjectStore('images');
+      };
+      request.onblocked = () => settle(null);
+      request.onerror = () => settle(null);
+      request.onsuccess = () => {
+        coverDatabase = request.result;
+        coverDatabase.onversionchange = () => {
+          coverDatabase.close();
+          coverDatabase = null;
+        };
+        settle(coverDatabase);
+        let transaction;
+        try { transaction = coverDatabase.transaction('images', 'readonly'); }
+        catch (_) { return; }
+        const cursorRequest = transaction.objectStore('images').openCursor();
+        cursorRequest.onsuccess = event => {
+          const cursor = event.target.result;
+          if (!cursor) return;
+          const id = String(cursor.key);
+          if (itemById.has(id) && !locallyTouchedIds.has(id) && !customCoverUrls.has(id) && cursor.value instanceof Blob) {
+            customCoverUrls.set(id, URL.createObjectURL(cursor.value));
+          }
+          cursor.continue();
+        };
+        transaction.oncomplete = () => { render(); updateDetailArt(); };
+      };
+    });
+  }
+
+  function writeStoredCover(id, file) {
+    return new Promise((resolve, reject) => {
+      if (!coverDatabase) { resolve(false); return; }
+      let transaction;
+      try {
+        transaction = coverDatabase.transaction('images', 'readwrite');
+        const store = transaction.objectStore('images');
+        if (file) store.put(file, id);
+        else store.delete(id);
+      } catch (error) { reject(error); return; }
+      transaction.oncomplete = () => resolve(true);
+      transaction.onabort = () => reject(transaction.error || new Error('Storage transaction aborted'));
+      transaction.onerror = () => { /* The abort event reports the final failed transaction. */ };
+    });
+  }
+
+  async function decodedImageUrl(file) {
+    const url = URL.createObjectURL(file);
+    const image = new Image();
+    try {
+      if (typeof image.decode === 'function') {
+        image.src = url;
+        await image.decode();
+      } else {
+        await new Promise((resolve, reject) => {
+          image.onload = resolve;
+          image.onerror = reject;
+          image.src = url;
+        });
+      }
+      if (!image.naturalWidth || !image.naturalHeight) throw new Error('Empty image');
+      return url;
+    } catch (error) {
+      URL.revokeObjectURL(url);
+      throw error;
+    }
+  }
+
+  loadPreferences();
+  search.value = state.query;
+  search.maxLength = 500;
+  onlyCovers.checked = state.onlyCovers;
+  sortOrder.value = state.sort;
+  setDensity(state.density);
+
+  shelf.addEventListener('error', handleImageError, true);
+  detailArt.addEventListener('error', handleImageError, true);
   document.querySelector('#close-dialog').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
+    if (event.target !== dialog || event.detail === 0) return;
     const rect = dialog.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   });
   dialog.addEventListener('close', () => {
     document.body.classList.remove('dialog-open');
-    if (lastOpenedButton?.isConnected) lastOpenedButton.focus();
+    setZoom(false);
+    selectedItem = null;
+    detailItems = [];
+    detailIndex = -1;
+    requestAnimationFrame(() => (cardForId(focusReturnItemId) || search).focus({ preventScroll: true }));
   });
+  previousWork?.addEventListener('click', () => selectDetail(detailIndex - 1));
+  nextWork?.addEventListener('click', () => selectDetail(detailIndex + 1));
+  zoomCover?.addEventListener('click', () => setZoom(!dialog.classList.contains('is-zoomed')));
+
+  detailArt.style.touchAction = 'pan-y pinch-zoom';
+  detailArt.addEventListener('touchstart', event => {
+    if (event.touches.length !== 1) { swipeStart = null; return; }
+    const touch = event.touches[0];
+    swipeStart = { x: touch.clientX, y: touch.clientY, time: performance.now() };
+  }, { passive: true });
+  detailArt.addEventListener('touchend', event => {
+    if (!swipeStart || event.changedTouches.length !== 1) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - swipeStart.x;
+    const dy = touch.clientY - swipeStart.y;
+    const duration = performance.now() - swipeStart.time;
+    swipeStart = null;
+    if (duration < 900 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) selectDetail(detailIndex + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  detailArt.addEventListener('touchcancel', () => { swipeStart = null; }, { passive: true });
+
   search.addEventListener('input', () => {
     state.query = search.value;
+    savePreferences();
     render();
   });
-  document.querySelector('#reset-search').addEventListener('click', () => {
-    state.group = 'all';
+  clearSearch?.addEventListener('click', () => {
     state.query = '';
     search.value = '';
+    savePreferences();
     render();
-    search.focus();
+    search.focus({ preventScroll: true });
   });
-  document.querySelector('#sort-order').addEventListener('change', event => {
+  search.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || dialog.open || !state.query) return;
+    event.preventDefault();
+    state.query = '';
+    search.value = '';
+    savePreferences();
+    render();
+  });
+  for (const id of ['#reset-search', '#reset-filters']) {
+    document.querySelector(id)?.addEventListener('click', () => {
+      resetFilters();
+      search.focus({ preventScroll: true });
+    });
+  }
+  sortOrder.addEventListener('change', event => {
+    if (!allowedSorts.has(event.target.value)) return;
     state.sort = event.target.value;
+    savePreferences();
     render();
   });
-
-  document.querySelector('#only-covers').addEventListener('change', event => {
+  onlyCovers.addEventListener('change', event => {
     state.onlyCovers = event.target.checked;
+    savePreferences();
     render();
   });
+  for (const button of document.querySelectorAll('button[data-density]')) {
+    button.addEventListener('click', () => { setDensity(button.dataset.density); savePreferences(); });
+  }
 
-  document.querySelector('#cover-upload').addEventListener('change', event => {
-    const file = event.target.files && event.target.files[0];
-    if (!file || !selectedItem) return;
-    if (!file.type.startsWith('image/') || file.size > 8 * 1024 * 1024) {
-      window.alert('8MB 이하 이미지 파일만 선택해 주세요.');
-      event.target.value = '';
+  document.addEventListener('keydown', event => {
+    const target = event.target;
+    const editable = target instanceof Element && (target.isContentEditable || Boolean(target.closest('input, textarea, select, [contenteditable="true"]')));
+    if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || editable) return;
+    if (dialog.open) {
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        selectDetail(detailIndex + (event.key === 'ArrowRight' ? 1 : -1));
+      }
       return;
     }
-    const old = customCoverUrls.get(selectedItem.id);
-    if (old) URL.revokeObjectURL(old);
-    customCoverUrls.set(selectedItem.id, URL.createObjectURL(file));
-    if (coverDatabase) {
-      const tx = coverDatabase.transaction('images', 'readwrite');
-      tx.objectStore('images').put(file, selectedItem.id);
-      tx.onerror = () => window.alert('브라우저에 이미지를 저장하지 못했어요. 새로고침하면 없어질 수 있어요.');
-    } else {
-      window.alert('현재 브라우저에서는 이미지가 임시로만 표시될 수 있어요.');
+    if (event.key === '/') {
+      event.preventDefault();
+      search.focus();
     }
-    event.target.value = '';
-    updateDetailArt();
-    render();
   });
 
-  document.querySelector('#clear-cover').addEventListener('click', () => {
+  function updateBackToTop() {
+    if (backToTop) backToTop.hidden = window.scrollY < 650;
+  }
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  backToTop?.addEventListener('click', () => {
+    const collection = document.querySelector('#collection');
+    const top = collection.getBoundingClientRect().top + window.scrollY - 20;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelector('#collection-title').focus({ preventScroll: true });
+    window.scrollTo({ top: Math.max(0, top), behavior: reducedMotion ? 'auto' : 'smooth' });
+  });
+
+  const databaseReady = initSavedCovers();
+  document.querySelector('#cover-upload').addEventListener('change', async event => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file || !selectedItem) return;
+    const item = selectedItem;
+    if (!file.type.startsWith('image/') || file.size > 8 * 1024 * 1024) {
+      notify('8MB 이하 이미지 파일만 선택해 주세요.', 'error');
+      return;
+    }
+    const requestVersion = (uploadRequests.get(item.id) || 0) + 1;
+    uploadRequests.set(item.id, requestVersion);
+    let url;
+    try { url = await decodedImageUrl(file); }
+    catch (_) { notify('이미지를 열 수 없어요. 다른 이미지 파일을 선택해 주세요.', 'error'); return; }
+    if (uploadRequests.get(item.id) !== requestVersion) { URL.revokeObjectURL(url); return; }
+    await databaseReady;
+    if (uploadRequests.get(item.id) !== requestVersion) { URL.revokeObjectURL(url); return; }
+    const version = nextMutation(item.id);
+    try {
+      const persisted = await writeStoredCover(item.id, file);
+      if (mutationVersions.get(item.id) !== version) { URL.revokeObjectURL(url); return; }
+      applyCustomCover(item.id, url);
+      notify(persisted ? '이 브라우저에 이미지를 저장했어요.' : '이미지를 임시로 표시했어요. 이 브라우저에서는 저장할 수 없어요.', persisted ? 'success' : 'info');
+    } catch (_) {
+      URL.revokeObjectURL(url);
+      notify('이미지를 저장하지 못했어요. 기존 이미지는 그대로 유지했어요.', 'error');
+    }
+  });
+
+  document.querySelector('#clear-cover').addEventListener('click', async () => {
     if (!selectedItem) return;
-    const current = customCoverUrls.get(selectedItem.id);
-    if (current) URL.revokeObjectURL(current);
-    customCoverUrls.delete(selectedItem.id);
-    if (coverDatabase) coverDatabase.transaction('images', 'readwrite').objectStore('images').delete(selectedItem.id);
-    updateDetailArt();
-    render();
+    const item = selectedItem;
+    uploadRequests.set(item.id, (uploadRequests.get(item.id) || 0) + 1);
+    await databaseReady;
+    const version = nextMutation(item.id);
+    try {
+      const persisted = await writeStoredCover(item.id, null);
+      if (mutationVersions.get(item.id) !== version) return;
+      applyCustomCover(item.id, null);
+      notify(persisted ? '내 이미지를 지웠어요.' : '임시 이미지를 지웠어요.', 'success');
+    } catch (_) {
+      notify('저장된 이미지를 지우지 못했어요. 다시 시도해 주세요.', 'error');
+    }
   });
 
   document.querySelector('#total-count').textContent = `${data.items.length}편`;
   createFilters();
   render();
-  initSavedCovers();
+  updateBackToTop();
 })();

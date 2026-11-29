@@ -7,10 +7,10 @@
     <meta name="description" content="읽어온 웹툰을 한눈에 둘러보는 나의 작은 책장." />
     <title>책갈피 · 나의 웹툰 책장</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./styles.css" />
-    <script src="./data.js" defer></script>
-    <script src="./covers.js" defer></script>
-    <script src="./app.js" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=local-covers-2" />
+    <script src="./data.js?v=local-covers-2" defer></script>
+    <script src="./covers.js?v=local-covers-2" defer></script>
+    <script src="./app.js?v=local-covers-2" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
@@ -39,19 +39,22 @@
 
       <section id="collection" class="collection" aria-labelledby="collection-title">
         <div class="collection-heading">
-          <div class="collection-title-wrap"><h2 id="collection-title">모아둔 작품</h2><span id="total-count" class="total-count"></span></div>
+          <div class="collection-title-wrap"><h2 id="collection-title" tabindex="-1">모아둔 작품</h2><span id="total-count" class="total-count"></span></div>
           <p class="collection-hint"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m11 3 5 5M9 17l-5-5M16 3v5h-5M4 17v-5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>카드를 누르면 크게 볼 수 있어요</p>
         </div>
+        <div class="browse-controls">
         <div class="toolbar">
           <div id="filters" class="filters" role="group" aria-label="읽기 기록 필터"></div>
           <div class="search-wrap">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             <label class="sr-only" for="search">작품 제목 검색</label>
             <input type="search" id="search" placeholder="어떤 작품을 찾고 있나요?" autocomplete="off" spellcheck="false" />
+            <button id="clear-search" class="clear-search" type="button" aria-label="검색어 지우기" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 6 8 8M14 6l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
           </div>
         </div>
-        <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 표지 있는 작품만 보기</label><span id="cover-count" aria-live="polite"></span></div>
-        <div class="results-meta"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p><label class="sort-label" for="sort-order">정렬 <select id="sort-order" class="sort-select"><option value="covers">표지 있는 작품 먼저</option><option value="source">내가 적은 순서</option></select></label></div>
+        <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 표지 있는 작품만</label><div class="density-control" role="group" aria-label="카드 표시 크기"><button type="button" data-density="comfortable" aria-pressed="true">기본</button><button type="button" data-density="compact" aria-pressed="false">촘촘</button></div><span id="cover-count" aria-live="polite"></span></div>
+        </div>
+        <div class="results-meta"><div class="results-left"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p><button type="button" id="reset-filters" class="reset-filters">초기화</button></div><label class="sort-label" for="sort-order"><span class="sr-only">작품 정렬</span><select id="sort-order" class="sort-select"><option value="covers">표지 있는 작품 먼저</option><option value="source">내가 적은 순서</option><option value="title">제목 가나다순</option></select></label></div>
         <div id="shelf" class="shelf"></div>
         <div id="empty-state" class="empty-state" hidden>
           <span class="empty-symbol" aria-hidden="true">⌕</span>
@@ -64,12 +67,20 @@
     </main>
 
     <footer class="site-footer page-width"><a class="footer-brand" href="./index.html">책갈피</a><p>좋아했던 이야기를 잊지 않도록.</p><span>MY PERSONAL COLLECTION</span></footer>
+    <button type="button" id="back-to-top" class="back-to-top" hidden>책장 처음으로</button>
 
     <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title">
       <div class="detail-content">
+        <div class="viewer-topbar"><span id="detail-position" class="detail-position"></span><span class="viewer-hint">표지 둘러보기</span>
         <button class="close-button" id="close-dialog" aria-label="크게 보기 닫기" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        </div>
+        <div class="detail-main">
         <div id="detail-art" class="detail-art" aria-hidden="true"></div>
         <div class="detail-info"><p class="eyebrow">나의 책장에 담긴 이야기</p><h2 id="detail-title"></h2><div id="detail-groups" class="detail-groups"></div><p id="detail-note" class="detail-note" hidden></p><p id="cover-source" class="detail-footnote" aria-live="polite">표지 확인 중</p><div class="detail-cover-actions"><label class="upload-label">내 이미지 선택<input id="cover-upload" type="file" accept="image/*" /></label><button id="clear-cover" class="clear-cover" type="button" hidden>내 이미지 지우기</button></div><p class="detail-storage-hint">선택한 사진은 이 브라우저에만 저장돼요. GitHub 저장소에는 자동 업로드되지 않아요.</p></div>
+        </div>
+        <div class="viewer-navigation"><button id="previous-work" class="viewer-button" type="button">이전 작품</button><button id="zoom-cover" class="zoom-button" type="button" aria-pressed="false">크게 보기</button><button id="next-work" class="viewer-button" type="button">다음 작품</button></div>
+        <p class="keyboard-hint">키보드 방향키로 작품 이동 · Esc로 닫기</p>
+        <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
       </div>
     </dialog>
   </body>
