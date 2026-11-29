@@ -58,7 +58,7 @@
   const dialog = document.querySelector('#detail-dialog');
   const groups = data.groups;
   const groupById = new Map(groups.map(group => [group.id, group]));
-  const state = { group: 'all', query: '', onlyCovers: false };
+  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers' };
   let lastOpenedButton = null;
 
   const normalize = value => value.normalize('NFKC').toLocaleLowerCase('ko-KR').replace(/\s+/g, '');
@@ -144,6 +144,7 @@
     const visible = data.items.filter(item =>
       (state.group === 'all' || item.groups.includes(state.group)) && (!state.onlyCovers || Boolean(currentCover(item))) && normalize(item.title).includes(query)
     );
+    if (state.sort === 'covers') visible.sort((a, b) => Number(Boolean(currentCover(b))) - Number(Boolean(currentCover(a))));
     shelf.replaceChildren(...visible.map(createCard));
     emptyState.hidden = visible.length !== 0;
     const label = state.group === 'all' ? '전체' : groupById.get(state.group).label;
@@ -188,6 +189,11 @@
     render();
     search.focus();
   });
+  document.querySelector('#sort-order').addEventListener('change', event => {
+    state.sort = event.target.value;
+    render();
+  });
+
   document.querySelector('#only-covers').addEventListener('change', event => {
     state.onlyCovers = event.target.checked;
     render();
