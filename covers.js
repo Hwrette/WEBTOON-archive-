@@ -148,11 +148,12 @@ window.SHELF_COVERS = Object.freeze({
   },
   "수화": {
     "url": "./covers/book-021.jpg",
-    "source": "웹툰가이드 · 웹툰 표지",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
     "type": "webtoon",
-    "width": 600,
-    "height": 800,
-    "revision": "1c95292f42ff"
+    "width": 720,
+    "height": 972,
+    "revision": "d630ee9c2e6e",
+    "shared": true
   },
   "아기 삵을 낳아줘, 나 미치는 꼴 보기 싫으면!": {
     "url": "./covers/book-023.webp",

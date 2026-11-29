@@ -19,6 +19,14 @@
       "height": 1092
     },
     {
+      "id": "book-021",
+      "title": "수화",
+      "url": "./covers/book-021.jpg",
+      "sha256": "d630ee9c2e6e264f4fa18f5a7e0f4feecbd3fbbc59de817457eaf129fff278a0",
+      "width": 720,
+      "height": 972
+    },
+    {
       "id": "book-094",
       "title": "부서진 소년",
       "url": "./covers/book-094.jpg",
