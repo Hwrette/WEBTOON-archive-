@@ -196,12 +196,13 @@ window.SHELF_COVERS = Object.freeze({
     "revision": "5d4c3defa77b"
   },
   "홍실퀘스트": {
-    "url": "./covers/book-028.webp",
-    "source": "공개 작품 DB · 웹툰 시즌 표지",
+    "url": "./covers/book-028.jpg",
+    "source": "사용자 제공 · 모든 기기 공통 표지",
     "type": "webtoon",
-    "width": 768,
-    "height": 1024,
-    "revision": "a6b6d1c8273f"
+    "width": 1024,
+    "height": 1280,
+    "revision": "9b401230329a",
+    "shared": true
   },
   "하이펄스": {
     "url": "./covers/book-029.jpg",

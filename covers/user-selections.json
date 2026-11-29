@@ -27,6 +27,14 @@
       "height": 972
     },
     {
+      "id": "book-028",
+      "title": "홍실퀘스트",
+      "url": "./covers/book-028.jpg",
+      "sha256": "9b401230329ae726d18e2bbd45ccba37b351be0423c4b62ebc99d70983ed900f",
+      "width": 1024,
+      "height": 1280
+    },
+    {
       "id": "book-094",
       "title": "부서진 소년",
       "url": "./covers/book-094.jpg",
