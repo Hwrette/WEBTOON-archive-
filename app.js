@@ -3,6 +3,7 @@
 
   const data = window.SHELF_DATA;
   const coverManifest = window.SHELF_COVERS || {};
+  const profiles = window.SHELF_PROFILES || {};
   const groups = data.groups;
   const groupById = new Map(groups.map(group => [group.id, group]));
   const originalIndex = new Map(data.items.map((item, index) => [item.id, index]));
@@ -251,6 +252,51 @@
     }
   }
 
+  function renderProfile(item) {
+    const container = document.querySelector('#detail-profile');
+    if (!container) return;
+    const profile = profiles[item.id];
+    container.replaceChildren();
+    container.hidden = !profile;
+    if (!profile) return;
+
+    const tags = make('div', 'profile-tags');
+    for (const tag of profile.tags || []) tags.append(make('span', 'profile-tag', tag));
+    const introduction = make('div', 'profile-introduction');
+    introduction.append(make('h3', '', '이야기 소개'), make('p', '', profile.synopsis));
+
+    const characters = make('div', 'profile-block');
+    const characterList = make('ul', 'profile-characters');
+    for (const character of profile.characters || []) {
+      const row = make('li', '');
+      row.append(make('strong', '', character.name), make('span', '', character.role));
+      characterList.append(row);
+    }
+    characters.append(make('h3', '', '주요 인물'), characterList);
+    const setting = make('div', 'profile-block');
+    setting.append(make('h3', '', '배경과 설정'), make('p', '', profile.setting));
+
+    const plot = make('details', 'profile-plot');
+    plot.append(make('summary', '', '줄거리 더 보기'), make('p', '', profile.plot));
+    container.append(tags, introduction, characters, setting, plot);
+    if (profile.researchNote && profile.confidence === 'limited') {
+      container.append(make('p', 'profile-research-note', profile.researchNote));
+    }
+
+    const attribution = make('details', 'profile-sources');
+    attribution.append(make('summary', '', '소개 출처'));
+    const sourceList = make('ul', '');
+    for (const source of profile.sources || []) {
+      const row = make('li', '');
+      const label = source.label.includes(source.site) ? source.label : `${source.site} · ${source.label}`;
+      row.append(make('span', '', label));
+      row.append(make('small', 'profile-source-reference', source.domain + (source.documentId ? ` · ${source.documentId}` : '')));
+      sourceList.append(row);
+    }
+    attribution.append(sourceList, make('p', 'profile-checked', `공개 작품 소개 기준 · ${profile.checkedAt}`));
+    container.append(attribution);
+  }
+
   function selectDetail(index) {
     if (index < 0 || index >= detailItems.length) return;
     const wasOpen = dialog.open;
@@ -263,6 +309,7 @@
     const note = document.querySelector('#detail-note');
     note.textContent = selectedItem.note || '';
     note.hidden = !selectedItem.note;
+    renderProfile(selectedItem);
     document.querySelector('#cover-upload').value = '';
     const focusedNavigation = document.activeElement;
     if (previousWork) previousWork.disabled = detailIndex === 0;

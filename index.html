@@ -9,11 +9,13 @@
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css?v=missing-works-13" />
     <link rel="stylesheet" href="./experience.css?v=interactive-bookshelf-16" />
+    <link rel="stylesheet" href="./profiles.css?v=story-profiles-17" />
     <script src="./data.js?v=paused-gong-15" defer></script>
+    <script src="./profiles.js?v=story-profiles-17" defer></script>
     <script src="./cover-metadata.js?v=unified-cover-list-14" defer></script>
     <script src="./covers.js?v=cover-prefix-15" defer></script>
     <script src="./motion.js?v=interactive-bookshelf-16" defer></script>
-    <script src="./app.js?v=interactive-bookshelf-16" defer></script>
+    <script src="./app.js?v=story-profiles-17" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
@@ -50,7 +52,7 @@
       <section id="collection" class="collection" aria-labelledby="collection-title">
         <div class="collection-heading" data-reveal>
           <div class="collection-title-wrap"><h2 id="collection-title" tabindex="-1">나의 책장.</h2><span id="total-count" class="total-count"></span></div>
-          <p class="collection-hint"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m11 3 5 5M9 17l-5-5M16 3v5h-5M4 17v-5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>카드를 누르면 크게 볼 수 있어요</p>
+          <p class="collection-hint"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m11 3 5 5M9 17l-5-5M16 3v5h-5M4 17v-5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>표지를 누르면 작품 소개도 볼 수 있어요</p>
         </div>
         <div class="browse-controls">
         <div class="toolbar">
@@ -81,12 +83,12 @@
 
     <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title">
       <div class="detail-content">
-        <div class="viewer-topbar"><span id="detail-position" class="detail-position"></span><span class="viewer-hint">표지 둘러보기</span>
-        <button class="close-button" id="close-dialog" aria-label="크게 보기 닫기" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <div class="viewer-topbar"><span id="detail-position" class="detail-position"></span><span class="viewer-hint">작품 둘러보기</span>
+        <button class="close-button" id="close-dialog" aria-label="작품 상세 닫기" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
         </div>
         <div class="detail-main">
         <div id="detail-art" class="detail-art" aria-hidden="true"></div>
-        <div class="detail-info"><p class="eyebrow">나의 책장에 담긴 이야기</p><h2 id="detail-title"></h2><div id="detail-groups" class="detail-groups"></div><p id="detail-note" class="detail-note" hidden></p><p id="cover-source" class="detail-footnote" aria-live="polite">표지 확인 중</p><div class="detail-cover-actions"><label class="upload-label">내 이미지 선택<input id="cover-upload" type="file" accept="image/*" /></label><button id="clear-cover" class="clear-cover" type="button" hidden>내 이미지 지우기</button></div><p class="detail-storage-hint">선택한 사진은 이 브라우저에만 저장돼요. GitHub 저장소에는 자동 업로드되지 않아요.</p></div>
+        <div class="detail-info"><p class="eyebrow">나의 책장에 담긴 이야기</p><h2 id="detail-title"></h2><div id="detail-groups" class="detail-groups"></div><p id="detail-note" class="detail-note" hidden></p><section id="detail-profile" class="detail-profile" aria-label="작품 소개" hidden></section><p id="cover-source" class="detail-footnote" aria-live="polite">표지 확인 중</p><div class="detail-cover-actions"><label class="upload-label">내 이미지 선택<input id="cover-upload" type="file" accept="image/*" /></label><button id="clear-cover" class="clear-cover" type="button" hidden>내 이미지 지우기</button></div><p class="detail-storage-hint">선택한 사진은 이 브라우저에만 저장돼요. GitHub 저장소에는 자동 업로드되지 않아요.</p></div>
         </div>
         <div class="viewer-navigation"><button id="previous-work" class="viewer-button" type="button">이전 작품</button><button id="zoom-cover" class="zoom-button" type="button" aria-pressed="false">크게 보기</button><button id="next-work" class="viewer-button" type="button">다음 작품</button></div>
         <p class="keyboard-hint">키보드 방향키로 작품 이동 · Esc로 닫기</p>

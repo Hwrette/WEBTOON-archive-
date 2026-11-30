@@ -21,6 +21,8 @@ const files = new Map([
   ['/motion.js', ['motion.js', 'text/javascript; charset=utf-8']],
   ['/app.js', ['app.js', 'text/javascript; charset=utf-8']],
   ['/data.js', ['data.js', 'text/javascript; charset=utf-8']],
+  ['/profiles.js', ['profiles.js', 'text/javascript; charset=utf-8']],
+  ['/profiles.css', ['profiles.css', 'text/css; charset=utf-8']],
   ['/covers.js', ['covers.js', 'text/javascript; charset=utf-8']],
   ['/cover-metadata.js', ['cover-metadata.js', 'text/javascript; charset=utf-8']],
   ['/favicon.svg', ['favicon.svg', 'image/svg+xml']],

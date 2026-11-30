@@ -1,0 +1,40 @@
+/* Story information lives in the viewer; the cover gallery keeps its layout. */
+.detail-main { align-items: start; }
+.detail-profile { margin-top: 24px; color: #34384c; text-align: left; }
+.detail-profile[hidden] { display: none; }
+.detail-profile h3 { margin: 0 0 9px; font-size: .875rem; font-weight: 700; color: #747391; letter-spacing: 0; }
+.detail-profile p { margin: 0; font-size: 1rem; line-height: 1.85; word-break: keep-all; overflow-wrap: anywhere; }
+.profile-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+.profile-tag { display: inline-block; padding: 5px 9px; border: 1px solid #e6e4ef; border-radius: 20px; color: #73718f; font-size: .875rem; line-height: 1.5; }
+.profile-introduction { padding: 18px 19px; background: #f5f4fa; border-radius: 13px; }
+.profile-introduction p { color: #4b4669; }
+.profile-block { margin-top: 22px; }
+.profile-characters { display: grid; gap: 12px; list-style: none; padding: 0; margin: 0; }
+.profile-characters li { display: grid; gap: 3px; font-size: 1rem; line-height: 1.7; }
+.profile-characters strong { font-size: 1rem; font-weight: 650; color: #46415e; }
+.profile-characters span { color: #626879; }
+.profile-plot { border-top: 1px solid #ecebf2; border-bottom: 1px solid #ecebf2; margin-top: 24px; padding: 14px 0; }
+.profile-plot summary, .profile-sources summary { cursor: pointer; min-height: 36px; padding: 4px 0; font-size: .9375rem; line-height: 1.5; color: #696080; }
+.profile-plot summary:focus-visible, .profile-sources summary:focus-visible { outline: 3px solid #b8addb; outline-offset: 4px; border-radius: 3px; }
+.profile-plot[open] summary { margin-bottom: 10px; }
+.profile-plot p { padding-block: 2px 5px; }
+.profile-sources { margin-top: 14px; }
+.profile-sources summary { font-size: .875rem; color: #6f7182; }
+.profile-sources ul { display: grid; gap: 7px; margin: 8px 0 12px; padding-left: 19px; font-size: .875rem; line-height: 1.7; color: #6f7182; }
+.profile-source-reference { display: block; font-size: .875rem; color: #727383; overflow-wrap: anywhere; }
+.profile-sources .profile-checked, .detail-profile .profile-research-note { color: #737587; font-size: .875rem; line-height: 1.7; }
+.detail-profile .profile-research-note { margin-top: 13px; }
+.detail-info .detail-footnote { border-top: 1px solid #ecebf2; padding-top: 16px; }
+@media (min-width: 801px) {
+  .detail-dialog:not(.is-zoomed) .detail-art { position: sticky; top: 98px; }
+}
+@media (max-width: 800px) and (min-width: 561px) {
+  .detail-main { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 23px; }
+}
+@media (max-width: 560px) {
+  .detail-profile { margin-top: 20px; }
+  .profile-introduction { padding: 16px; }
+}
+.is-zoomed .detail-art { position: static; }
+.is-zoomed .detail-main { grid-template-columns: 1fr; }
+.is-zoomed .detail-info { text-align: center; }
