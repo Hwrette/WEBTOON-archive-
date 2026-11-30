@@ -53,9 +53,11 @@ class Element {
   addEventListener(name, handler) { (this.events ||= {})[name] = handler; }
 }
 const container = new Element('section');
+let scrolledToCollection = 0;
+const collection = { scrollIntoView: () => { scrolledToCollection += 1; } };
 const document = {
   createElement: tag => new Element(tag),
-  querySelector: selector => selector === '#detail-profile' ? container : null,
+  querySelector: selector => selector === '#detail-profile' ? container : selector === '#collection' ? collection : null,
 };
 const app = await readFile(new URL('app.js', root), 'utf8');
 const make = app.slice(app.indexOf('  const make = '), app.indexOf('\n\n  function loadPreferences'));
@@ -77,6 +79,29 @@ for (const item of data.items) {
   assert(text.includes(classification.items[item.id].serialization.state), `Publication state not rendered: ${item.title}`);
   assert.equal(container.children.filter(node => node.tagName === 'details').length, 2, `Disclosure controls must reset: ${item.title}`);
 }
+const example = data.items.find(item => classification.items[item.id].tags.length > 0);
+const metadata = classification.items[example.id];
+const status = facetModel.keyOf(metadata.serialization.state);
+let saved = 0;
+let rendered = 0;
+let closed = 0;
+ui.state = { facets: { status: [status] } };
+ui.savePreferences = () => { saved += 1; };
+ui.render = () => { rendered += 1; };
+ui.dialog = { close: () => { closed += 1; } };
+ui.requestAnimationFrame = callback => callback();
+ui.focusReturnItemId = example.id;
+ui.renderProfile(example);
+const tagButton = container.children.find(node => node.className === 'profile-tags').children[0];
+tagButton.events.click();
+const firstTag = metadata.tags[0];
+assert(ui.state.facets[firstTag.category].includes(facetModel.keyOf(firstTag.label)), 'Detail tag must select its catalogue condition');
+assert.equal(ui.state.facets.status[0], status, 'Detail tag must preserve other selected categories');
+assert.equal(saved, 1);
+assert.equal(rendered, 1);
+assert.equal(closed, 1);
+assert.equal(scrolledToCollection, 1);
+assert.equal(ui.focusReturnItemId, null, 'New catalogue context should return focus to search, not an offscreen origin card');
 ui.renderProfile({ id: 'missing-profile' });
 assert.equal(container.hidden, true, 'Absent data should hide the section');
 assert.equal(container.children.length, 0, 'Absent data must not leave a previous story visible');

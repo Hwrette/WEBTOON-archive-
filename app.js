@@ -413,6 +413,7 @@
           if (!state.facets[tag.category]?.includes(value)) state.facets = facetModel.toggle(state.facets, tag.category, value);
           savePreferences();
           render();
+          focusReturnItemId = null;
           dialog.close();
           requestAnimationFrame(() => document.querySelector('#collection').scrollIntoView({ block: 'start', behavior: 'auto' }));
         });
