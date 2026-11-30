@@ -10,12 +10,15 @@
     <link rel="stylesheet" href="./styles.css?v=missing-works-13" />
     <link rel="stylesheet" href="./experience.css?v=interactive-bookshelf-16" />
     <link rel="stylesheet" href="./profiles.css?v=story-profiles-17" />
+    <link rel="stylesheet" href="./filters.css?v=classified-filters-18" />
     <script src="./data.js?v=paused-gong-15" defer></script>
     <script src="./profiles.js?v=story-profiles-17" defer></script>
+    <script src="./classification.js?v=classified-filters-18" defer></script>
+    <script src="./filters.js?v=classified-filters-18" defer></script>
     <script src="./cover-metadata.js?v=unified-cover-list-14" defer></script>
     <script src="./covers.js?v=cover-prefix-15" defer></script>
     <script src="./motion.js?v=interactive-bookshelf-16" defer></script>
-    <script src="./app.js?v=story-profiles-17" defer></script>
+    <script src="./app.js?v=classified-filters-18" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
@@ -59,19 +62,31 @@
           <div id="filters" class="filters" role="group" aria-label="읽기 기록 필터"></div>
           <div class="search-wrap">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-            <label class="sr-only" for="search">작품 제목 검색</label>
-            <input type="search" id="search" placeholder="어떤 작품을 찾고 있나요?" autocomplete="off" spellcheck="false" />
+            <label class="sr-only" for="search">제목·작가·태그 검색</label>
+            <input type="search" id="search" placeholder="제목·작가·태그 검색" autocomplete="off" spellcheck="false" />
             <button id="clear-search" class="clear-search" type="button" aria-label="검색어 지우기" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 6 8 8M14 6l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
           </div>
         </div>
         <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 이미지 있는 작품만</label><div class="density-control" role="group" aria-label="카드 표시 크기"><button type="button" data-density="comfortable" aria-pressed="true">기본</button><button type="button" data-density="compact" aria-pressed="false">촘촘</button></div><span id="cover-count" aria-live="polite"></span></div>
         </div>
+        <details id="facet-panel" class="facet-panel">
+          <summary>태그·작가·연재 현황으로 찾기<span id="facet-selection-count" class="facet-selection-count"></span></summary>
+          <div class="facet-content">
+            <p class="facet-help">같은 항목에서 고른 조건은 하나라도, 서로 다른 항목의 조건은 모두 맞는 작품을 보여줘요.</p>
+            <p id="facet-verification-note" class="facet-help"></p>
+            <div id="facet-selects" class="facet-selects"></div>
+            <label class="facet-search-label" for="facet-search">태그 이름 찾기<input id="facet-search" type="search" placeholder="예: 캠퍼스, 재회, 다정한 인물" autocomplete="off" /></label>
+            <div id="facet-groups" class="facet-groups"></div>
+            <p id="facet-no-tags" class="facet-none" hidden>해당 이름의 태그가 없어요.</p>
+          </div>
+        </details>
+        <div id="selected-facets" class="selected-facets" aria-label="선택한 분류 조건" hidden></div>
         <div class="results-meta"><div class="results-left"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p></div><label class="sort-label" for="sort-order"><span class="sr-only">작품 정렬</span><select id="sort-order" class="sort-select"><option value="covers">표지 있는 작품 먼저</option><option value="source">내가 적은 순서</option><option value="title">제목 가나다순</option></select></label></div>
         <div id="shelf" class="shelf"></div>
         <div id="empty-state" class="empty-state" hidden>
           <span class="empty-symbol" aria-hidden="true">⌕</span>
           <h3>아직 이 책장에는 없어요</h3>
-          <p>다른 제목으로 검색하거나 전체 작품을 확인해보세요.</p>
+          <p>다른 검색어를 입력하거나 선택한 분류 조건을 하나씩 빼보세요.</p>
           <button class="reset-button" id="reset-search" type="button">전체 작품 보기</button>
         </div>
         <noscript><p class="noscript-notice">책장을 보려면 브라우저에서 JavaScript를 켜주세요.</p></noscript>

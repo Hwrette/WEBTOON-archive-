@@ -5,6 +5,6 @@
   "description": "A small Korean webtoon reading shelf built with HTML, CSS, and JavaScript.",
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "check": "node --check motion.js && node --check app.js && node --check data.js && node --check profiles.js && node --check cover-metadata.js && node --check covers.js && node --check scripts/dev.mjs && node scripts/check-content.mjs && node scripts/check-cover-policy.mjs && node scripts/check-profiles.mjs"
+    "check": "node --check motion.js && node --check app.js && node --check data.js && node --check profiles.js && node --check classification.js && node --check filters.js && node --check cover-metadata.js && node --check covers.js && node --check scripts/dev.mjs && node scripts/check-content.mjs && node scripts/check-cover-policy.mjs && node scripts/check-filters.mjs && node scripts/check-profiles.mjs"
   }
 }

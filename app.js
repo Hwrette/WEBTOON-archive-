@@ -4,6 +4,8 @@
   const data = window.SHELF_DATA;
   const coverManifest = window.SHELF_COVERS || {};
   const profiles = window.SHELF_PROFILES || {};
+  const classification = window.SHELF_CLASSIFICATION || { items: {} };
+  const facetModel = window.ShelfFacets?.create(classification);
   const groups = data.groups;
   const groupById = new Map(groups.map(group => [group.id, group]));
   const originalIndex = new Map(data.items.map((item, index) => [item.id, index]));
@@ -23,6 +25,12 @@
   const sortOrder = document.querySelector('#sort-order');
   const backToTop = document.querySelector('#back-to-top');
   const toast = document.querySelector('#toast');
+  const facetPanel = document.querySelector('#facet-panel');
+  const facetSearch = document.querySelector('#facet-search');
+  const selectedFacets = document.querySelector('#selected-facets');
+  const facetButtons = [];
+  const facetSelects = [];
+  const facetGroups = [];
   const customCoverUrls = new Map();
   const failedCoverUrls = new Set();
   const locallyTouchedIds = new Set();
@@ -31,7 +39,7 @@
   const preferenceKey = 'webtoon-shelf.preferences.v1';
   const allowedSorts = new Set(['covers', 'source', 'title']);
   const allowedDensities = new Set(['comfortable', 'compact']);
-  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers', density: 'comfortable' };
+  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers', density: 'comfortable', facets: {} };
   let coverDatabase = null;
   let selectedItem = null;
   let visibleItems = [];
@@ -64,6 +72,7 @@
       if (typeof saved.onlyCovers === 'boolean') state.onlyCovers = saved.onlyCovers;
       if (allowedSorts.has(saved.sort)) state.sort = saved.sort;
       if (allowedDensities.has(saved.density)) state.density = saved.density;
+      state.facets = facetModel?.clean(saved.facets) || {};
     } catch (_) { /* Storage can be unavailable in private or restricted browsers. */ }
   }
 
@@ -215,18 +224,132 @@
     return Array.from(shelf.querySelectorAll('.card-button')).find(button => button.dataset.itemId === id);
   }
 
+  function matchesBasicFilters(item) {
+    const query = normalize(state.query);
+    const metadata = classification.items[item.id];
+    const terms = [item.title, ...(item.aliases || []),
+      ...(metadata?.creators || []).map(author => author.name),
+      ...(metadata?.tags || []).map(tag => tag.label),
+      ...(metadata?.brands || []).map(brand => brand.name)];
+    return (state.group === 'all' || item.groups.includes(state.group)) &&
+      (!state.onlyCovers || Boolean(currentCover(item))) &&
+      (terms.some(term => normalize(term).includes(query)) ||
+        (item.exactAliases || []).some(term => normalize(term) === query));
+  }
+
+  function changeFacet(category, value, single = false) {
+    if (!facetModel) return;
+    state.facets = single ? facetModel.select(state.facets, category, value) : facetModel.toggle(state.facets, category, value);
+    savePreferences();
+    render();
+  }
+
+  function createFacetControls() {
+    if (!facetPanel || !facetModel || !Object.keys(classification.items).length) {
+      if (facetPanel) facetPanel.hidden = true;
+      return;
+    }
+    document.querySelector('#facet-verification-note').textContent = `연재 현황은 ${classification.checkedAt} 확인 기준이에요. 본편·외전과 참고자료 기준은 작품 상세에서 볼 수 있어요.`;
+    for (const category of facetModel.categories) {
+      const options = facetModel.optionsFor(category.id);
+      if (!options.length) continue;
+      if (category.kind === 'select') {
+        const label = make('label', 'facet-select-label', category.label);
+        const select = make('select', '');
+        select.setAttribute('aria-label', category.label);
+        const all = make('option', '', '전체');
+        all.value = '';
+        select.append(all);
+        for (const option of options) {
+          const node = make('option', '', option.label);
+          node.value = option.value;
+          select.append(node);
+        }
+        select.addEventListener('change', () => changeFacet(category.id, select.value, true));
+        label.append(select);
+        document.querySelector('#facet-selects').append(label);
+        facetSelects.push({ category: category.id, select });
+      } else {
+        const group = make('section', 'facet-group');
+        const heading = make('h3', '', category.label);
+        heading.id = `facet-heading-${category.id}`;
+        group.setAttribute('aria-labelledby', heading.id);
+        const list = make('div', 'facet-options');
+        for (const option of options) {
+          const button = make('button', 'facet-option', option.label);
+          button.type = 'button';
+          button.setAttribute('aria-pressed', 'false');
+          const count = make('span', '', String(option.count));
+          button.append(count);
+          button.addEventListener('click', () => changeFacet(category.id, option.value));
+          list.append(button);
+          facetButtons.push({ category: category.id, option, button, count });
+        }
+        group.append(heading, list);
+        document.querySelector('#facet-groups').append(group);
+        facetGroups.push({ category: category.id, group });
+      }
+    }
+    facetSearch?.addEventListener('input', updateFacetControls);
+  }
+
+  function updateFacetControls() {
+    if (!facetModel || !facetPanel || facetPanel.hidden) return;
+    const base = data.items.filter(matchesBasicFilters);
+    const counts = facetModel.counts(state.facets, base.map(item => item.id));
+    const matchingCount = (category, value) => counts[category]?.get(value) || 0;
+    const keyword = normalize(facetSearch?.value || '');
+    for (const control of facetButtons) {
+      const selected = Boolean(state.facets[control.category]?.includes(control.option.value));
+      const count = matchingCount(control.category, control.option.value);
+      control.button.setAttribute('aria-pressed', String(selected));
+      control.button.disabled = !selected && count === 0;
+      control.button.hidden = Boolean(keyword) && !normalize(control.option.label).includes(keyword);
+      control.count.textContent = String(count);
+    }
+    for (const control of facetSelects) {
+      control.select.value = state.facets[control.category]?.[0] || '';
+      for (const option of control.select.options) {
+        if (!option.value) continue;
+        const count = matchingCount(control.category, option.value);
+        option.textContent = `${facetModel.labelFor(control.category, option.value)} (${count})`;
+        option.disabled = !option.selected && count === 0;
+      }
+    }
+    let shownGroups = 0;
+    for (const { category, group } of facetGroups) {
+      group.hidden = !facetButtons.some(control => control.category === category && !control.button.hidden);
+      if (!group.hidden) shownGroups += 1;
+    }
+    document.querySelector('#facet-no-tags').hidden = Boolean(shownGroups) || !keyword;
+    const selectedCount = facetModel.count(state.facets);
+    document.querySelector('#facet-selection-count').textContent = selectedCount ? `선택 ${selectedCount}개` : '';
+    selectedFacets.replaceChildren();
+    selectedFacets.hidden = !selectedCount;
+    let index = 0;
+    for (const category of facetModel.categories) {
+      for (const value of state.facets[category.id] || []) {
+        const button = make('button', 'selected-facet', `${category.label}: ${facetModel.labelFor(category.id, value)}`);
+        const position = index++;
+        button.type = 'button';
+        button.setAttribute('aria-label', `${category.label} ${facetModel.labelFor(category.id, value)} 조건 빼기`);
+        const mark = make('span', 'remove-mark', '×');
+        mark.setAttribute('aria-hidden', 'true');
+        button.append(mark);
+        button.addEventListener('click', () => {
+          changeFacet(category.id, value);
+          const remaining = selectedFacets.querySelectorAll('button');
+          (remaining[Math.min(position, remaining.length - 1)] || facetPanel.querySelector('summary')).focus({ preventScroll: true });
+        });
+        selectedFacets.append(button);
+      }
+    }
+  }
+
   function render() {
     const motionSnapshot = motion('capture', shelf);
     const focusedId = document.activeElement?.closest('.card-button')?.dataset.itemId;
-    const query = normalize(state.query);
-    visibleItems = data.items.filter(item =>
-      (state.group === 'all' || item.groups.includes(state.group)) &&
-      (!state.onlyCovers || Boolean(currentCover(item))) &&
-      (
-        [item.title, ...(Array.isArray(item.aliases) ? item.aliases : [])].some(title => typeof title === 'string' && normalize(title).includes(query)) ||
-        (Array.isArray(item.exactAliases) ? item.exactAliases : []).some(title => typeof title === 'string' && normalize(title) === query)
-      )
-    );
+    visibleItems = data.items.filter(item => matchesBasicFilters(item) && (!facetModel || facetModel.matches(item.id, state.facets)));
     if (state.sort === 'covers') {
       visibleItems.sort((a, b) => Number(Boolean(currentCover(b))) - Number(Boolean(currentCover(a))) || originalIndex.get(a.id) - originalIndex.get(b.id));
     } else if (state.sort === 'title') {
@@ -239,9 +362,11 @@
     const label = state.group === 'all' ? '전체' : groupById.get(state.group).label;
     resultCount.replaceChildren(document.createTextNode(`${label} `), make('strong', '', `${visibleItems.length}편`));
     if (state.query.trim()) resultCount.append(document.createTextNode(' · 검색 결과'));
+    if (facetModel?.count(state.facets)) resultCount.append(document.createTextNode(` · 분류 조건 ${facetModel.count(state.facets)}개`));
     document.querySelector('#cover-count').textContent = '이미지 등록 ' + data.items.filter(item => Boolean(currentCover(item))).length + ' / ' + data.items.length + '편';
     for (const button of filters.children) button.setAttribute('aria-pressed', String(button.dataset.group === state.group));
     if (clearSearch) clearSearch.hidden = !state.query;
+    updateFacetControls();
   }
 
   function setZoom(zoomed) {
@@ -260,8 +385,42 @@
     container.hidden = !profile;
     if (!profile) return;
 
+    const metadata = classification.items[item.id];
+    if (metadata) {
+      const catalogue = make('div', 'profile-catalogue');
+      const creators = make('div', 'profile-creators');
+      for (const author of metadata.creators || []) {
+        const credit = make('span', '');
+        credit.append(make('span', 'profile-creator-role', author.role), make('strong', '', author.name));
+        if (author.scope) credit.append(make('span', 'profile-creator-role', ` (${author.scope})`));
+        creators.append(credit);
+      }
+      const serialization = metadata.serialization;
+      const statusBasis = serialization.confidence === 'reference' ? '참고자료 기준' : serialization.confidence === 'unknown' ? '현재 상태 미확인' : '공식 정보 기준';
+      catalogue.append(creators, make('span', 'profile-status', serialization.state),
+        make('p', 'profile-status-detail', serialization.detail),
+        make('p', 'profile-status-detail', `${serialization.scope} · ${serialization.checkedAt} 확인 · ${statusBasis}`));
+      container.append(catalogue);
+    }
     const tags = make('div', 'profile-tags');
-    for (const tag of profile.tags || []) tags.append(make('span', 'profile-tag', tag));
+    if (metadata && facetModel) {
+      for (const tag of metadata.tags || []) {
+        const button = make('button', 'profile-tag', tag.label);
+        button.type = 'button';
+        button.setAttribute('aria-label', `${tag.label} 분류로 책장 보기`);
+        button.addEventListener('click', () => {
+          const value = facetModel.keyOf(tag.label);
+          if (!state.facets[tag.category]?.includes(value)) state.facets = facetModel.toggle(state.facets, tag.category, value);
+          savePreferences();
+          render();
+          dialog.close();
+          requestAnimationFrame(() => document.querySelector('#collection').scrollIntoView({ block: 'start', behavior: 'auto' }));
+        });
+        tags.append(button);
+      }
+    } else {
+      for (const tag of profile.tags || []) tags.append(make('span', 'profile-tag', tag));
+    }
     const introduction = make('div', 'profile-introduction');
     introduction.append(make('h3', '', '이야기 소개'), make('p', '', profile.synopsis));
 
@@ -286,7 +445,11 @@
     const attribution = make('details', 'profile-sources');
     attribution.append(make('summary', '', '소개 출처'));
     const sourceList = make('ul', '');
-    for (const source of profile.sources || []) {
+    const sourceKeys = new Set();
+    for (const source of [...(profile.sources || []), ...(metadata?.sources || [])]) {
+      const sourceKey = `${source.domain}/${source.documentId || source.label}`;
+      if (sourceKeys.has(sourceKey)) continue;
+      sourceKeys.add(sourceKey);
       const row = make('li', '');
       const label = source.label.includes(source.site) ? source.label : `${source.site} · ${source.label}`;
       row.append(make('span', '', label));
@@ -294,6 +457,7 @@
       sourceList.append(row);
     }
     attribution.append(sourceList, make('p', 'profile-checked', `공개 작품 소개 기준 · ${profile.checkedAt}`));
+    if (metadata?.researchNote) attribution.append(make('p', 'profile-checked', metadata.researchNote));
     container.append(attribution);
   }
 
@@ -341,6 +505,7 @@
     state.group = 'all';
     state.query = '';
     state.onlyCovers = false;
+    state.facets = {};
     search.value = '';
     onlyCovers.checked = false;
     savePreferences();
@@ -618,6 +783,7 @@
 
   document.querySelector('#total-count').textContent = `${data.items.length}편`;
   createFilters();
+  createFacetControls();
   render();
   updateBackToTop();
 })();

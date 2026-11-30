@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 
 const root = new URL('../', import.meta.url);
 const context = vm.createContext({ window: {} });
-for (const file of ['data.js', 'profiles.js']) {
+for (const file of ['data.js', 'profiles.js', 'classification.js', 'filters.js']) {
   vm.runInContext(await readFile(new URL(file, root), 'utf8'), context, { filename: file });
 }
 const data = context.window.SHELF_DATA;
@@ -49,6 +49,8 @@ class Element {
   constructor(tagName) { this.tagName = tagName; this.children = []; this.textContent = ''; this.hidden = false; }
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
+  setAttribute(name, value) { (this.attributes ||= {})[name] = value; }
+  addEventListener(name, handler) { (this.events ||= {})[name] = handler; }
 }
 const container = new Element('section');
 const document = {
@@ -59,7 +61,9 @@ const app = await readFile(new URL('app.js', root), 'utf8');
 const make = app.slice(app.indexOf('  const make = '), app.indexOf('\n\n  function loadPreferences'));
 const renderer = app.slice(app.indexOf('  function renderProfile(item)'), app.indexOf('\n  function selectDetail('));
 assert(renderer.startsWith('  function renderProfile'), 'Profile renderer not found');
-const ui = vm.createContext({ document, profiles });
+const classification = context.window.SHELF_CLASSIFICATION;
+const facetModel = context.window.ShelfFacets.create(classification);
+const ui = vm.createContext({ document, profiles, classification, facetModel });
 vm.runInContext(`${make}\n${renderer}\nthis.renderProfile = renderProfile;`, ui);
 const textOf = node => node.textContent + node.children.map(textOf).join(' ');
 for (const item of data.items) {
@@ -69,6 +73,8 @@ for (const item of data.items) {
   assert(text.includes(profiles[item.id].synopsis), `Synopsis not rendered: ${item.title}`);
   assert(text.includes(profiles[item.id].plot), `Plot not rendered: ${item.title}`);
   for (const person of profiles[item.id].characters) assert(text.includes(person.name), `Character not rendered: ${item.title}`);
+  for (const creator of classification.items[item.id].creators) assert(text.includes(creator.name), `Creator not rendered: ${item.title}`);
+  assert(text.includes(classification.items[item.id].serialization.state), `Publication state not rendered: ${item.title}`);
   assert.equal(container.children.filter(node => node.tagName === 'details').length, 2, `Disclosure controls must reset: ${item.title}`);
 }
 ui.renderProfile({ id: 'missing-profile' });
