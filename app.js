@@ -249,7 +249,7 @@
       if (facetPanel) facetPanel.hidden = true;
       return;
     }
-    document.querySelector('#facet-verification-note').textContent = `연재 현황은 ${classification.checkedAt} 확인 기준이에요. 본편·외전과 참고자료 기준은 작품 상세에서 볼 수 있어요.`;
+    document.querySelector('#facet-verification-note').textContent = `최근 자료 추가·확인: ${classification.updatedAt || classification.checkedAt}. 작품별 확인일과 본편·외전 기준은 상세 정보에서 볼 수 있어요.`;
     for (const category of facetModel.categories) {
       const options = facetModel.optionsFor(category.id);
       if (!options.length) continue;

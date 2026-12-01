@@ -772,6 +772,14 @@
       aliases: ['열여덟의침대', '열여덟의 침대', '열침'],
       titleVerified: true,
     },
+    {
+      id: 'book-114',
+      title: '스케치',
+      groups: ['paused'],
+      sourceTitles: ['스케치'],
+      aliases: ['스케치', 'Sketch'],
+      titleVerified: true,
+    },
   ];
   items.push(...additions);
   const addedEntryCount = additions.length;

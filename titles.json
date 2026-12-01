@@ -1333,5 +1333,19 @@
     ],
     "proof": "미스터블루 공식 웹툰 정보의 열여덟의 침대 / 자태·청담 / 원작 문슬로 표기를 대조. 웹툰 개정판 wt_000079853과 기존 웹툰판 wt_000063186을 확인하고 동명 소설판과 구분.",
     "additionReason": "사용자가 목록 대조 후 없는 작품 추가를 요청함. 새로 추가한 네 작품만 찍먹이라고 확인해 처음만 본 작품으로 분류."
+  },
+  {
+    "id": "book-114",
+    "originalTitle": "스케치",
+    "canonicalTitle": "스케치",
+    "displayTitle": "스케치",
+    "confirmed": true,
+    "creator": "도삭",
+    "aliases": [
+      "스케치",
+      "Sketch"
+    ],
+    "proof": "레진·봄툰 공식 한국어 작품의 스케치 / 도삭 / 웹툰 표기와 레진 글로벌 Sketch (Introduction) / Dosak를 대조.",
+    "additionReason": "사용자가 스케치를 읽다 중간에 멈춘 작품에 추가하고 기존과 같은 작품 정보를 요청함."
   }
 ]

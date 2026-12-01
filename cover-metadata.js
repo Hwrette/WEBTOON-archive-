@@ -298,6 +298,14 @@ window.SHELF_COVER_METADATA = Object.freeze({
     "revision": "d630ee9c2e6e",
     "shared": true
   },
+  "스케치": {
+    "url": "./covers/book-114.jpg",
+    "source": "레진 공식 · 스케치 공개 Introduction판 웹툰 세로 표지",
+    "type": "webtoon",
+    "width": 720,
+    "height": 960,
+    "revision": "982f879f4d7f"
+  },
   "스테이지 비하인드": {
     "url": "./covers/book-027.jpg",
     "source": "웹툰가이드 · 웹툰 대표 표지",

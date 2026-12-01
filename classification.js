@@ -12532,6 +12532,121 @@ window.SHELF_CLASSIFICATION = Object.freeze({
         }
       ],
       "researchNote": "공식 작가 정보에 따라 자태 그림·청담 글·문슬로 원작을 분리했다. 별도 각색 역할은 추정하지 않았다."
+    },
+    "book-114": {
+      "id": "book-114",
+      "title": "스케치",
+      "creators": [
+        {
+          "name": "도삭",
+          "role": "글·그림",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        }
+      ],
+      "serialization": {
+        "state": "본편완결",
+        "detail": "본편 103화 최종화와 기존 외전 후기를 확인했다. 별도 AU 외전 〈S:ynchro〉는 시즌2 22화까지 공개되어 연재 중이다.",
+        "scope": "한국어 웹툰 본편·기존 외전 종료, 별도 AU 외전 연재 중",
+        "checkedAt": "2026-12-01",
+        "confidence": "official",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "tags": [
+        {
+          "category": "genre",
+          "label": "현대극",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "normalized"
+        },
+        {
+          "category": "setting",
+          "label": "학원/캠퍼스",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "normalized"
+        },
+        {
+          "category": "personality",
+          "label": "다정한 인물",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "normalized"
+        }
+      ],
+      "brands": [
+        {
+          "name": "키다리스튜디오",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "label": "스케치 웹툰 공식 작가·분류 태그·본편 최종화 및 외전 목록",
+          "site": "봄툰",
+          "kind": "official",
+          "checkedAt": "2026-12-01",
+          "supports": [
+            "creators",
+            "serialization",
+            "tags"
+          ],
+          "domain": "www.bomtoon.com",
+          "documentId": "sketch"
+        },
+        {
+          "id": "s2",
+          "label": "스케치 한국어 웹툰의 현재 연재 일정·공식 분류 태그",
+          "site": "레진코믹스",
+          "kind": "official",
+          "checkedAt": "2026-12-01",
+          "supports": [
+            "serialization",
+            "tags"
+          ],
+          "domain": "www.lezhin.com",
+          "documentId": "sketch"
+        },
+        {
+          "id": "s3",
+          "label": "도삭 작가 서지의 스케치 시리즈 글·그림 크레딧",
+          "site": "예스24",
+          "kind": "reference",
+          "checkedAt": "2026-12-01",
+          "supports": [
+            "creators"
+          ],
+          "domain": "www.yes24.com",
+          "documentId": "450086"
+        },
+        {
+          "id": "s4",
+          "label": "스케치 웹툰의 온라인 출판사 및 연재처 서지",
+          "site": "모아봄",
+          "kind": "reference",
+          "checkedAt": "2026-12-01",
+          "supports": [
+            "brands"
+          ],
+          "domain": "moabom.kr",
+          "documentId": "contents-c-16239"
+        }
+      ],
+      "researchNote": "본편·기존 외전과 현재 별도 AU 외전을 구분했다. 공개 분류에서 확인한 일반 태그만 수록했다."
     }
-  }
+  },
+  "updatedAt": "2026-12-01"
 });

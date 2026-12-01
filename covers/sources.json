@@ -1373,5 +1373,19 @@
     "url": "./covers/book-113.jpg",
     "revision": "3249cb140904",
     "format": "portrait"
+  },
+  {
+    "id": "book-114",
+    "title": "스케치",
+    "canonicalTitle": "스케치",
+    "url": "./covers/book-114.jpg",
+    "source": "레진 공식 · 스케치 공개 Introduction판 웹툰 세로 표지",
+    "type": "webtoon",
+    "remoteImageUrl": "https://ccdn.lezhin.com/v2/comics/5321696090062848/images/tall.jpg?updated=1754464415935&width=720",
+    "width": 720,
+    "height": 960,
+    "verification": "공식 Sketch (Introduction) - Dosak - Webtoons - Lezhin Comics 페이지와 도삭의 한국어 웹툰 스케치를 대조했습니다. 공개 작품 메타데이터 adult:false/isAdult:false. 원본720×960 JPEG를 다운로드하여 직접 시각 확인: 두 성인 인물이 일상복을 입고 선 일반적인 인물 삽화이며 성적 묘사가 없습니다. 크롭·합성·생성 없이 원본 비율과 이미지 전체를 보존했습니다.",
+    "revision": "982f879f4d7f",
+    "format": "portrait"
   }
 ]

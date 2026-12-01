@@ -56,6 +56,7 @@ window.SHELF_COVER_FILES = Object.freeze({
   "수화": "./covers/book-021.jpg",
   "스미르나 앤 카프리": "./covers/IMG_0789.jpeg",
   "스윗 슈가 캔디맨": "./covers/25D352B4-79DF-4FA3-AD87-A3EF54A10347.jpeg",
+  "스케치": "./covers/book-114.jpg",
   "스테이지 비하인드": "./covers/book-027.jpg",
   "시금치 꽃다발": "./covers/book-011.jpg",
   "시나브로": "./covers/book-075.jpg",
