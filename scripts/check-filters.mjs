@@ -111,4 +111,24 @@ assert.equal(counts.status.get(key('완결')), 1);
 assert.equal(counts.genre.get(key('현대극')), 1);
 assert.equal(counts.genre.get(key('판타지/SF')), 1, 'Genre count should omit its own selection');
 assert.equal(fixture.counts({}, ['a']).status.get(key('연재중')), 1, 'Counts must respect reading/search candidates');
+const allTags = actual.browse({ category: 'all' });
+assert.equal(allTags.length, actual.categories.filter(category => category.kind === 'tags').reduce((total, category) => total + actual.optionsFor(category.id).length, 0), 'Browse all must expose every sourced tag without typing');
+assert(allTags.every(tag => categories.has(tag.category)), 'Creators and publication selects are not tag-browser categories');
+const popular = actual.browse();
+assert.equal(popular.length, Math.min(12, allTags.length));
+assert(popular.every((tag, index) => index === 0 || popular[index - 1].count >= tag.count), 'Popular view ranks catalogue frequency');
+const alphabetic = actual.browse({ category: 'all', sort: 'alpha' });
+assert(alphabetic.every((tag, index) => index === 0 || alphabetic[index - 1].label.localeCompare(tag.label, 'ko-KR') <= 0), 'Alphabetical browsing must be ordered');
+const tagIds = tags => Array.from(tags, tag => `${tag.category}/${tag.value}`).sort();
+assert.deepEqual(tagIds(actual.browse({ sort: 'alpha' })), tagIds(popular), 'Reordering popular tags must preserve its fixed membership');
+assert.deepEqual(tagIds(actual.browse({ category: 'obsolete-category' })), tagIds(popular), 'Old browse preferences should fall back safely');
+for (const category of actual.categories.filter(category => category.kind === 'tags')) {
+  const options = actual.browse({ category: category.id });
+  assert.equal(options.length, actual.optionsFor(category.id).length, `Browse category must be complete: ${category.id}`);
+  assert(options.every(option => option.category === category.id));
+}
+const query = '재 회';
+const searchResult = actual.browse({ category: 'all', query });
+assert(searchResult.length > 0 && searchResult.every(option => actual.keyOf(option.label).includes(actual.keyOf(query))), 'Optional tag search must respect text normalization');
 console.log(`Classification verified: ${data.items.length} works; ${tagCount} sourced tags; ${creditCount} creator credits. Combined filters, counts, author aliases and saved-preference handling passed.`);
+console.log(`Tag browsing verified: ${allTags.length} sourced options; popular/category/all views, optional search and alphabetical order passed.`);

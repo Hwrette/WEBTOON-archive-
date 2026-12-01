@@ -90,7 +90,20 @@
     };
     const labelFor = (category, value) => options.get(category)?.get(value)?.label || value;
     const count = selection => Object.values(selection || {}).reduce((total, selected) => total + selected.length, 0);
-    return Object.freeze({ categories, optionsFor, clean, matches, toggle, select, hasValue, counts, labelFor, count, keyOf });
+    const tagCategories = categories.filter(category => category.kind === 'tags');
+    const tagOptions = tagCategories.flatMap(category => optionsFor(category.id).map(option => ({ ...option, category: category.id, categoryLabel: category.label })));
+    const popularOrder = (a, b) => b.count - a.count || a.label.localeCompare(b.label, 'ko-KR') || a.category.localeCompare(b.category);
+    const browse = ({ category = 'popular', query = '', sort = 'popular' } = {}) => {
+      const valid = category === 'all' || category === 'popular' || tagCategories.some(entry => entry.id === category);
+      const current = valid ? category : 'popular';
+      const keyword = keyOf(typeof query === 'string' ? query : '');
+      let result = tagOptions.filter(option => (current === 'popular' || current === 'all' || option.category === current) && (!keyword || keyOf(option.label).includes(keyword)));
+      result.sort(popularOrder);
+      if (current === 'popular') result = result.slice(0, 12);
+      if (sort === 'alpha') result.sort((a, b) => a.label.localeCompare(b.label, 'ko-KR') || a.category.localeCompare(b.category));
+      return result;
+    };
+    return Object.freeze({ categories, optionsFor, clean, matches, toggle, select, hasValue, counts, labelFor, count, keyOf, browse });
   }
   window.ShelfFacets = Object.freeze({ create, categories });
 })();

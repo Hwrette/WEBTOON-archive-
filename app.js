@@ -27,10 +27,12 @@
   const toast = document.querySelector('#toast');
   const facetPanel = document.querySelector('#facet-panel');
   const facetSearch = document.querySelector('#facet-search');
+  const facetSort = document.querySelector('#facet-sort');
   const selectedFacets = document.querySelector('#selected-facets');
   const facetButtons = [];
   const facetSelects = [];
-  const facetGroups = [];
+  const facetCategoryButtons = [];
+  let facetBrowseSignature = '';
   const customCoverUrls = new Map();
   const failedCoverUrls = new Set();
   const locallyTouchedIds = new Set();
@@ -39,7 +41,8 @@
   const preferenceKey = 'webtoon-shelf.preferences.v1';
   const allowedSorts = new Set(['covers', 'source', 'title']);
   const allowedDensities = new Set(['comfortable', 'compact']);
-  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers', density: 'comfortable', facets: {} };
+  const state = { group: 'all', query: '', onlyCovers: false, sort: 'covers', density: 'comfortable', facets: {}, tagBrowser: { category: 'popular', sort: 'popular', open: true } };
+  const browseCategories = new Set(['popular', 'all', ...(facetModel?.categories.filter(category => category.kind === 'tags').map(category => category.id) || [])]);
   let coverDatabase = null;
   let selectedItem = null;
   let visibleItems = [];
@@ -73,6 +76,11 @@
       if (allowedSorts.has(saved.sort)) state.sort = saved.sort;
       if (allowedDensities.has(saved.density)) state.density = saved.density;
       state.facets = facetModel?.clean(saved.facets) || {};
+      if (saved.tagBrowser && typeof saved.tagBrowser === 'object') {
+        if (browseCategories.has(saved.tagBrowser.category)) state.tagBrowser.category = saved.tagBrowser.category;
+        if (['popular', 'alpha'].includes(saved.tagBrowser.sort)) state.tagBrowser.sort = saved.tagBrowser.sort;
+        if (typeof saved.tagBrowser.open === 'boolean') state.tagBrowser.open = saved.tagBrowser.open;
+      }
     } catch (_) { /* Storage can be unavailable in private or restricted browsers. */ }
   }
 
@@ -249,7 +257,34 @@
       if (facetPanel) facetPanel.hidden = true;
       return;
     }
+    facetPanel.open = state.tagBrowser.open;
+    document.querySelector('#collection').classList.toggle('is-browsing-tags', facetPanel.open);
+    facetPanel.addEventListener('toggle', () => {
+      state.tagBrowser.open = facetPanel.open;
+      document.querySelector('#collection').classList.toggle('is-browsing-tags', facetPanel.open);
+      updateBackToTop();
+      savePreferences();
+    });
     document.querySelector('#facet-verification-note').textContent = `최근 자료 추가·확인: ${classification.updatedAt || classification.checkedAt}. 작품별 확인일과 본편·외전 기준은 상세 정보에서 볼 수 있어요.`;
+    const navigation = [
+      { id: 'popular', label: '많이 쓰인 태그' },
+      ...facetModel.categories.filter(category => category.kind === 'tags'),
+      { id: 'all', label: '모든 태그' },
+    ];
+    for (const category of navigation) {
+      const button = make('button', 'facet-category', category.label);
+      button.type = 'button';
+      button.dataset.category = category.id;
+      button.setAttribute('aria-pressed', 'false');
+      button.addEventListener('click', () => {
+        state.tagBrowser.category = category.id;
+        facetSearch.value = '';
+        savePreferences();
+        updateFacetControls();
+      });
+      document.querySelector('#facet-category-nav').append(button);
+      facetCategoryButtons.push({ category: category.id, label: category.label, button });
+    }
     for (const category of facetModel.categories) {
       const options = facetModel.optionsFor(category.id);
       if (!options.length) continue;
@@ -270,27 +305,47 @@
         document.querySelector('#facet-selects').append(label);
         facetSelects.push({ category: category.id, select });
       } else {
-        const group = make('section', 'facet-group');
-        const heading = make('h3', '', category.label);
-        heading.id = `facet-heading-${category.id}`;
-        group.setAttribute('aria-labelledby', heading.id);
-        const list = make('div', 'facet-options');
         for (const option of options) {
           const button = make('button', 'facet-option', option.label);
           button.type = 'button';
+          button.dataset.category = category.id;
+          button.dataset.value = option.value;
           button.setAttribute('aria-pressed', 'false');
-          const count = make('span', '', String(option.count));
-          button.append(count);
+          const check = make('span', 'facet-option-check', '+');
+          check.setAttribute('aria-hidden', 'true');
+          button.prepend(check);
+          const count = make('span', 'facet-option-count', String(option.count));
+          const kind = make('small', 'facet-option-kind', category.label);
+          button.append(count, kind);
           button.addEventListener('click', () => changeFacet(category.id, option.value));
-          list.append(button);
-          facetButtons.push({ category: category.id, option, button, count });
+          document.querySelector('#facet-options').append(button);
+          facetButtons.push({ category: category.id, option, button, count, kind, check });
         }
-        group.append(heading, list);
-        document.querySelector('#facet-groups').append(group);
-        facetGroups.push({ category: category.id, group });
       }
     }
-    facetSearch?.addEventListener('input', updateFacetControls);
+    facetSort.value = state.tagBrowser.sort;
+    facetSort.addEventListener('change', () => {
+      state.tagBrowser.sort = facetSort.value === 'alpha' ? 'alpha' : 'popular';
+      savePreferences();
+      updateFacetControls();
+    });
+    facetSearch.addEventListener('input', () => {
+      if (facetSearch.value.trim()) state.tagBrowser.category = 'all';
+      savePreferences();
+      updateFacetControls();
+    });
+    document.querySelector('#facet-show-results').addEventListener('click', () => {
+      facetPanel.open = false;
+      state.tagBrowser.open = false;
+      document.querySelector('#collection').classList.remove('is-browsing-tags');
+      updateBackToTop();
+      savePreferences();
+      resultCount.focus({ preventScroll: true });
+      const headerHeight = document.querySelector('.site-header')?.getBoundingClientRect().height || 0;
+      const controlsHeight = document.querySelector('.browse-controls')?.getBoundingClientRect().height || 0;
+      const resultTop = resultCount.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: Math.max(0, resultTop - headerHeight - controlsHeight - 18), behavior: 'auto' });
+    });
   }
 
   function updateFacetControls() {
@@ -298,13 +353,24 @@
     const base = data.items.filter(matchesBasicFilters);
     const counts = facetModel.counts(state.facets, base.map(item => item.id));
     const matchingCount = (category, value) => counts[category]?.get(value) || 0;
-    const keyword = normalize(facetSearch?.value || '');
+    const options = facetModel.browse({ category: state.tagBrowser.category, query: facetSearch.value, sort: state.tagBrowser.sort });
+    const signature = `${state.tagBrowser.category}/${state.tagBrowser.sort}/${facetSearch.value}`;
+    if (signature !== facetBrowseSignature) {
+      const visible = new Set(options.map(option => `${option.category}/${option.value}`));
+      const byKey = new Map(facetButtons.map(control => [`${control.category}/${control.option.value}`, control]));
+      for (const control of facetButtons) control.button.hidden = !visible.has(`${control.category}/${control.option.value}`);
+      for (const option of options) document.querySelector('#facet-options').append(byKey.get(`${option.category}/${option.value}`).button);
+      facetBrowseSignature = signature;
+    }
+    const broadView = ['popular', 'all'].includes(state.tagBrowser.category);
     for (const control of facetButtons) {
       const selected = Boolean(state.facets[control.category]?.includes(control.option.value));
       const count = matchingCount(control.category, control.option.value);
       control.button.setAttribute('aria-pressed', String(selected));
-      control.button.disabled = !selected && count === 0;
-      control.button.hidden = Boolean(keyword) && !normalize(control.option.label).includes(keyword);
+      control.button.setAttribute('aria-label', `${control.option.label}, 다른 조건에 맞는 작품 ${count}편`);
+      control.button.classList.toggle('has-no-matches', count === 0);
+      control.check.textContent = selected ? '✓' : '+';
+      control.kind.hidden = !broadView;
       control.count.textContent = String(count);
     }
     for (const control of facetSelects) {
@@ -316,14 +382,22 @@
         option.disabled = !option.selected && count === 0;
       }
     }
-    let shownGroups = 0;
-    for (const { category, group } of facetGroups) {
-      group.hidden = !facetButtons.some(control => control.category === category && !control.button.hidden);
-      if (!group.hidden) shownGroups += 1;
-    }
-    document.querySelector('#facet-no-tags').hidden = Boolean(shownGroups) || !keyword;
+    for (const control of facetCategoryButtons) control.button.setAttribute('aria-pressed', String(control.category === state.tagBrowser.category));
+    const activeCategory = facetCategoryButtons.find(control => control.category === state.tagBrowser.category);
+    document.querySelector('#facet-browse-title').textContent = facetSearch.value.trim() ? '태그 검색 결과' : activeCategory.label;
+    document.querySelector('#facet-browse-count').textContent = state.tagBrowser.category === 'popular'
+      ? `책장에 자주 쓰인 태그 ${options.length}개`
+      : `${options.length}개 태그 · 다시 누르면 선택을 해제해요`;
+    document.querySelector('#facet-no-tags').hidden = options.length > 0;
     const selectedCount = facetModel.count(state.facets);
-    document.querySelector('#facet-selection-count').textContent = selectedCount ? `선택 ${selectedCount}개` : '';
+    const extraCount = ['status', 'author', 'brand'].reduce((total, category) => total + (state.facets[category]?.length || 0), 0);
+    document.querySelector('#facet-selection-count').textContent = selectedCount ? `${selectedCount}개 조건 선택` : '';
+    document.querySelector('#facet-more-count').textContent = extraCount ? `선택 ${extraCount}개` : '';
+    document.querySelector('#facet-show-results').textContent = `${visibleItems.length}편 보기`;
+    document.querySelector('#facet-show-results').setAttribute('aria-label', `현재 조건의 작품 ${visibleItems.length}편 보기`);
+    document.querySelector('#facet-result-hint').textContent = !visibleItems.length
+      ? (selectedCount ? '함께 맞는 작품이 없어요. 선택 조건을 하나씩 빼보세요.' : '검색어나 읽기 분류를 바꾸어 다른 작품도 살펴보세요.')
+      : selectedCount ? `${selectedCount}개 조건으로 책장을 골랐어요.` : '마음에 드는 태그를 눌러보세요.';
     selectedFacets.replaceChildren();
     selectedFacets.hidden = !selectedCount;
     let index = 0;
@@ -411,6 +485,8 @@
         button.addEventListener('click', () => {
           const value = facetModel.keyOf(tag.label);
           if (!state.facets[tag.category]?.includes(value)) state.facets = facetModel.toggle(state.facets, tag.category, value);
+          state.tagBrowser.category = tag.category;
+          if (facetSearch) facetSearch.value = '';
           savePreferences();
           render();
           focusReturnItemId = null;
@@ -507,6 +583,8 @@
     state.query = '';
     state.onlyCovers = false;
     state.facets = {};
+    state.tagBrowser.category = 'popular';
+    if (facetSearch) facetSearch.value = '';
     search.value = '';
     onlyCovers.checked = false;
     savePreferences();
@@ -723,7 +801,7 @@
   });
 
   function updateBackToTop() {
-    if (backToTop) backToTop.hidden = window.scrollY < 650;
+    if (backToTop) backToTop.hidden = window.scrollY < 650 || Boolean(facetPanel?.open);
   }
   window.addEventListener('scroll', updateBackToTop, { passive: true });
   backToTop?.addEventListener('click', () => {

@@ -10,15 +10,15 @@
     <link rel="stylesheet" href="./styles.css?v=missing-works-13" />
     <link rel="stylesheet" href="./experience.css?v=interactive-bookshelf-16" />
     <link rel="stylesheet" href="./profiles.css?v=story-profiles-17" />
-    <link rel="stylesheet" href="./filters.css?v=classified-filters-18" />
+    <link rel="stylesheet" href="./filters.css?v=tag-browser-21" />
     <script src="./data.js?v=add-sketch-20" defer></script>
     <script src="./profiles.js?v=add-sketch-20" defer></script>
     <script src="./classification.js?v=add-sketch-20" defer></script>
-    <script src="./filters.js?v=classified-filters-18" defer></script>
+    <script src="./filters.js?v=tag-browser-21" defer></script>
     <script src="./cover-metadata.js?v=add-sketch-20" defer></script>
     <script src="./covers.js?v=add-sketch-20" defer></script>
     <script src="./motion.js?v=interactive-bookshelf-16" defer></script>
-    <script src="./app.js?v=add-sketch-20" defer></script>
+    <script src="./app.js?v=tag-browser-21" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#collection">책장으로 건너뛰기</a>
@@ -69,19 +69,21 @@
         </div>
         <div class="cover-options"><label for="only-covers" class="cover-filter"><input type="checkbox" id="only-covers" /> 이미지 있는 작품만</label><div class="density-control" role="group" aria-label="카드 표시 크기"><button type="button" data-density="comfortable" aria-pressed="true">기본</button><button type="button" data-density="compact" aria-pressed="false">촘촘</button></div><span id="cover-count" aria-live="polite"></span></div>
         </div>
-        <details id="facet-panel" class="facet-panel">
-          <summary>태그·작가·연재 현황으로 찾기<span id="facet-selection-count" class="facet-selection-count"></span></summary>
+        <details id="facet-panel" class="facet-panel" open>
+          <summary><span class="facet-summary-title">태그 둘러보기</span><span class="facet-summary-description">분류를 눌러 골라보세요</span><span id="facet-selection-count" class="facet-selection-count"></span></summary>
           <div class="facet-content">
-            <p class="facet-help">같은 항목에서 고른 조건은 하나라도, 서로 다른 항목의 조건은 모두 맞는 작품을 보여줘요.</p>
-            <p id="facet-verification-note" class="facet-help"></p>
-            <div id="facet-selects" class="facet-selects"></div>
-            <label class="facet-search-label" for="facet-search">태그 이름 찾기<input id="facet-search" type="search" placeholder="예: 캠퍼스, 재회, 다정한 인물" autocomplete="off" /></label>
-            <div id="facet-groups" class="facet-groups"></div>
-            <p id="facet-no-tags" class="facet-none" hidden>해당 이름의 태그가 없어요.</p>
+            <div id="facet-category-nav" class="facet-category-nav" role="group" aria-label="둘러볼 태그 분류"></div>
+            <div class="facet-browser-heading"><div><h3 id="facet-browse-title">많이 쓰인 태그</h3><p id="facet-browse-count" class="facet-browse-count" role="status" aria-live="polite"></p></div><label class="facet-sort-label" for="facet-sort"><span class="sr-only">태그 표시 순서</span><select id="facet-sort"><option value="popular">책장에 많은 순</option><option value="alpha">가나다순</option></select></label></div>
+            <div id="facet-options" class="facet-options" role="group" aria-labelledby="facet-browse-title"></div>
+            <p id="facet-no-tags" class="facet-none" hidden>해당 이름의 태그가 없어요. 분류 버튼을 눌러 다시 둘러보세요.</p>
+            <div class="facet-browser-actions"><p id="facet-result-hint" class="facet-result-hint">마음에 드는 태그를 눌러보세요.</p><button id="facet-show-results" class="facet-show-results" type="button">114편 보기</button></div>
+            <details class="facet-secondary"><summary>태그 이름으로 좁히기</summary><label class="facet-search-label" for="facet-search"><span class="sr-only">전체 태그 이름 검색</span><input id="facet-search" type="search" placeholder="전체 태그에서 이름 찾기" autocomplete="off" /></label></details>
+            <details id="facet-more-controls" class="facet-secondary"><summary>작가·연재 현황·출판사<span id="facet-more-count" class="facet-selection-count"></span></summary><div id="facet-selects" class="facet-selects"></div></details>
+            <details class="facet-explanation"><summary>분류 선택 안내</summary><p class="facet-help">같은 항목에서 고른 조건은 하나라도, 서로 다른 항목의 조건은 모두 맞는 작품을 보여줘요. 태그 옆 숫자는 다른 조건과 함께 맞는 작품 수예요.</p><p id="facet-verification-note" class="facet-help"></p></details>
           </div>
         </details>
-        <div id="selected-facets" class="selected-facets" aria-label="선택한 분류 조건" hidden></div>
-        <div class="results-meta"><div class="results-left"><p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p></div><label class="sort-label" for="sort-order"><span class="sr-only">작품 정렬</span><select id="sort-order" class="sort-select"><option value="covers">표지 있는 작품 먼저</option><option value="source">내가 적은 순서</option><option value="title">제목 가나다순</option></select></label></div>
+        <div id="selected-facets" class="selected-facets" role="group" aria-label="선택한 분류 조건" hidden></div>
+        <div class="results-meta"><div class="results-left"><p id="result-count" tabindex="-1" role="status" aria-live="polite" aria-atomic="true"></p></div><label class="sort-label" for="sort-order"><span class="sr-only">작품 정렬</span><select id="sort-order" class="sort-select"><option value="covers">표지 있는 작품 먼저</option><option value="source">내가 적은 순서</option><option value="title">제목 가나다순</option></select></label></div>
         <div id="shelf" class="shelf"></div>
         <div id="empty-state" class="empty-state" hidden>
           <span class="empty-symbol" aria-hidden="true">⌕</span>
