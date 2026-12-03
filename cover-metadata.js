@@ -559,11 +559,11 @@ window.SHELF_COVER_METADATA = Object.freeze({
   },
   "죽이는 관계": {
     "url": "./covers/book-002.jpg",
-    "source": "웹툰가이드 · 웹툰 표지",
+    "source": "레진코믹스 · 웹툰 공식 대표 이미지 원본",
     "type": "webtoon",
-    "width": 152,
-    "height": 211,
-    "revision": "94eda2b7bbe8"
+    "width": 600,
+    "height": 800,
+    "revision": "c42ca288b7ca"
   },
   "집사랑": {
     "url": "./covers/book-086.jpg",
