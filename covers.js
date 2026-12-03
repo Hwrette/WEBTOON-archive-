@@ -20,6 +20,7 @@ window.SHELF_COVER_FILES = Object.freeze({
   "그놈이 그놈이다": "./covers/book-045.jpg",
   "그래서 누가 깔린건데?": "./covers/IMG_0786.jpeg",
   "꿈자리가 이상한데요?!": "./covers/book-007.jpg",
+  "꿀 발린 S급 가이드": "./covers/book-115.jpg",
   "나만의 계약천사": "./covers/book-110.jpg",
   "남의 BL 만화": "./covers/book-053.jpg",
   "남주와 침대에서 뒹굴었다": "./covers/IMG_0792.jpeg",

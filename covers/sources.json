@@ -1387,5 +1387,19 @@
     "verification": "공식 Sketch (Introduction) - Dosak - Webtoons - Lezhin Comics 페이지와 도삭의 한국어 웹툰 스케치를 대조했습니다. 공개 작품 메타데이터 adult:false/isAdult:false. 원본720×960 JPEG를 다운로드하여 직접 시각 확인: 두 성인 인물이 일상복을 입고 선 일반적인 인물 삽화이며 성적 묘사가 없습니다. 크롭·합성·생성 없이 원본 비율과 이미지 전체를 보존했습니다.",
     "revision": "982f879f4d7f",
     "format": "portrait"
+  },
+  {
+    "id": "book-115",
+    "title": "꿀 발린 S급 가이드",
+    "canonicalTitle": "꿀 발린 S급 가이드",
+    "url": "./covers/book-115.jpg",
+    "source": "리디 · 꿀 발린 S급 가이드 웹툰 개정판 공식 표지",
+    "type": "webtoon",
+    "width": 960,
+    "height": 1440,
+    "revision": "e3c4e675b2f2",
+    "remoteImageUrl": "https://img.ridicdn.net/cover/4443002499/xxlarge?dpi=xxhdpi#1",
+    "format": "portrait",
+    "verification": "리디 공개 작품 4443002499의 제목 꿀 발린 S급 가이드 [개정판]·BL 웹툰 분류와 표지의 Dalpi 그림·sua 각색·카닙스 원작 크레딧을 대조. 공식 페이지 imageSrcSet에 명시된 960px JPEG를 원본 그대로 저장. 직접 시각 확인: 일상복을 입고 안은 두 인물의 일반 로맨스 표지이며 성적 행위가 없음. 동명 웹소설 표지가 아님."
   }
 ]

@@ -80,6 +80,14 @@ window.SHELF_COVER_METADATA = Object.freeze({
     "height": 664,
     "revision": "9ec3955ec3b9"
   },
+  "꿀 발린 S급 가이드": {
+    "url": "./covers/book-115.jpg",
+    "source": "리디 · 꿀 발린 S급 가이드 웹툰 개정판 공식 표지",
+    "type": "webtoon",
+    "width": 960,
+    "height": 1440,
+    "revision": "e3c4e675b2f2"
+  },
   "나만의 계약천사": {
     "url": "./covers/book-110.jpg",
     "source": "미스터블루 공식 모바일 웹툰 표지",

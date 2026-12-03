@@ -780,6 +780,14 @@
       aliases: ['스케치', 'Sketch'],
       titleVerified: true,
     },
+    {
+      id: 'book-115',
+      title: '꿀 발린 S급 가이드',
+      groups: ['caught-up'],
+      sourceTitles: ['꿀발린s급가이드'],
+      aliases: ['꿀발린s급가이드', '꿀 발린 S급 가이드', '꿀 발린 S급 가이드 [개정판]'],
+      titleVerified: true,
+    },
   ];
   items.push(...additions);
   const addedEntryCount = additions.length;

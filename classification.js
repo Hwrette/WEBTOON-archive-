@@ -12646,7 +12646,177 @@ window.SHELF_CLASSIFICATION = Object.freeze({
         }
       ],
       "researchNote": "본편·기존 외전과 현재 별도 AU 외전을 구분했다. 공개 분류에서 확인한 일반 태그만 수록했다."
+    },
+    "book-115": {
+      "id": "book-115",
+      "title": "꿀 발린 S급 가이드",
+      "creators": [
+        {
+          "name": "Dalpi",
+          "role": "그림",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "name": "sua",
+          "role": "각색",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "name": "카닙스",
+          "role": "원작",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "serialization": {
+        "state": "완결",
+        "detail": "2026-12-03 현재 공식 개정 웹툰 페이지의 연재완결 키워드와 총 80화 표기를 확인했다.",
+        "scope": "리디 한국어 개정 웹툰판",
+        "checkedAt": "2026-12-03",
+        "confidence": "official",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "tags": [
+        {
+          "category": "genre",
+          "label": "BL",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "genre",
+          "label": "판타지/SF",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "다정한 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "집착하는 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "능청스러운 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "후회하는 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "계략적인 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "무심한 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "순진한 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "소심한 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "category": "personality",
+          "label": "상처 있는 인물",
+          "basis": "normalized",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "brands": [
+        {
+          "name": "디앤씨미디어-문식스",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "label": "꿀 발린 S급 가이드 개정 웹툰 공식 소개·분류·표지 크레딧",
+          "site": "리디",
+          "domain": "ridibooks.com",
+          "documentId": "4443002499",
+          "kind": "official",
+          "checkedAt": "2026-12-03",
+          "supports": [
+            "creators",
+            "serialization",
+            "tags",
+            "brands",
+            "characters",
+            "setting",
+            "synopsis",
+            "plot"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": "꿀 발린 S급 가이드 원본 웹툰 공식 검색 색인",
+          "site": "리디",
+          "domain": "ridibooks.com",
+          "documentId": "4443002434",
+          "kind": "official",
+          "checkedAt": "2026-12-03",
+          "supports": [
+            "serialization",
+            "editionVerification"
+          ]
+        }
+      ],
+      "researchNote": "sua는 공식 표지의 구체적인 각색 크레딧을 따랐다. 페이지 목록의 글 표기와 동일 담당자다. 플랫폼의 성격 분류는 기존 책장의 중립 표기로 정규화했다. 특정 세계관 태그는 소설판의 분류만으로 웹툰에 추가하지 않았다."
     }
   },
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-03"
 });
